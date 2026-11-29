@@ -1,0 +1,500 @@
+// Canon protestante, orden de libros y capítulos según numeración habitual de RV1909.
+// Los pasajes se registran por investigación; status: preliminary | analyzed.
+// No añadir conexiones como analyzed hasta justificar su fundamento y sus límites.
+// Los rangos se sitúan por el versículo inicial. No representa un corpus de versículos.
+// Para capítulos completos se utiliza el versículo inicial.
+export const books = [
+  [
+    "Gn",
+    "Génesis",
+    50
+  ],
+  [
+    "Ex",
+    "Éxodo",
+    40
+  ],
+  [
+    "Lv",
+    "Levítico",
+    27
+  ],
+  [
+    "Nm",
+    "Números",
+    36
+  ],
+  [
+    "Dt",
+    "Deuteronomio",
+    34
+  ],
+  [
+    "Jos",
+    "Josué",
+    24
+  ],
+  [
+    "Jue",
+    "Jueces",
+    21
+  ],
+  [
+    "Rt",
+    "Rut",
+    4
+  ],
+  [
+    "1 S",
+    "1 Samuel",
+    31
+  ],
+  [
+    "2 S",
+    "2 Samuel",
+    24
+  ],
+  [
+    "1 R",
+    "1 Reyes",
+    22
+  ],
+  [
+    "2 R",
+    "2 Reyes",
+    25
+  ],
+  [
+    "1 Cr",
+    "1 Crónicas",
+    29
+  ],
+  [
+    "2 Cr",
+    "2 Crónicas",
+    36
+  ],
+  [
+    "Esd",
+    "Esdras",
+    10
+  ],
+  [
+    "Neh",
+    "Nehemías",
+    13
+  ],
+  [
+    "Est",
+    "Ester",
+    10
+  ],
+  [
+    "Job",
+    "Job",
+    42
+  ],
+  [
+    "Sal",
+    "Salmos",
+    150
+  ],
+  [
+    "Pr",
+    "Proverbios",
+    31
+  ],
+  [
+    "Ec",
+    "Eclesiastés",
+    12
+  ],
+  [
+    "Cnt",
+    "Cantares",
+    8
+  ],
+  [
+    "Is",
+    "Isaías",
+    66
+  ],
+  [
+    "Jer",
+    "Jeremías",
+    52
+  ],
+  [
+    "Lm",
+    "Lamentaciones",
+    5
+  ],
+  [
+    "Ez",
+    "Ezequiel",
+    48
+  ],
+  [
+    "Dn",
+    "Daniel",
+    12
+  ],
+  [
+    "Os",
+    "Oseas",
+    14
+  ],
+  [
+    "Jl",
+    "Joel",
+    3
+  ],
+  [
+    "Am",
+    "Amós",
+    9
+  ],
+  [
+    "Abd",
+    "Abdías",
+    1
+  ],
+  [
+    "Jon",
+    "Jonás",
+    4
+  ],
+  [
+    "Mi",
+    "Miqueas",
+    7
+  ],
+  [
+    "Nah",
+    "Nahúm",
+    3
+  ],
+  [
+    "Hab",
+    "Habacuc",
+    3
+  ],
+  [
+    "Sof",
+    "Sofonías",
+    3
+  ],
+  [
+    "Hag",
+    "Hageo",
+    2
+  ],
+  [
+    "Zac",
+    "Zacarías",
+    14
+  ],
+  [
+    "Mal",
+    "Malaquías",
+    4
+  ],
+  [
+    "Mt",
+    "Mateo",
+    28
+  ],
+  [
+    "Mr",
+    "Marcos",
+    16
+  ],
+  [
+    "Lc",
+    "Lucas",
+    24
+  ],
+  [
+    "Jn",
+    "Juan",
+    21
+  ],
+  [
+    "Hch",
+    "Hechos",
+    28
+  ],
+  [
+    "Ro",
+    "Romanos",
+    16
+  ],
+  [
+    "1 Co",
+    "1 Corintios",
+    16
+  ],
+  [
+    "2 Co",
+    "2 Corintios",
+    13
+  ],
+  [
+    "Gá",
+    "Gálatas",
+    6
+  ],
+  [
+    "Ef",
+    "Efesios",
+    6
+  ],
+  [
+    "Fil",
+    "Filipenses",
+    4
+  ],
+  [
+    "Col",
+    "Colosenses",
+    4
+  ],
+  [
+    "1 Ts",
+    "1 Tesalonicenses",
+    5
+  ],
+  [
+    "2 Ts",
+    "2 Tesalonicenses",
+    3
+  ],
+  [
+    "1 Ti",
+    "1 Timoteo",
+    6
+  ],
+  [
+    "2 Ti",
+    "2 Timoteo",
+    4
+  ],
+  [
+    "Tit",
+    "Tito",
+    3
+  ],
+  [
+    "Flm",
+    "Filemón",
+    1
+  ],
+  [
+    "He",
+    "Hebreos",
+    13
+  ],
+  [
+    "Stg",
+    "Santiago",
+    5
+  ],
+  [
+    "1 P",
+    "1 Pedro",
+    5
+  ],
+  [
+    "2 P",
+    "2 Pedro",
+    3
+  ],
+  [
+    "1 Jn",
+    "1 Juan",
+    5
+  ],
+  [
+    "2 Jn",
+    "2 Juan",
+    1
+  ],
+  [
+    "3 Jn",
+    "3 Juan",
+    1
+  ],
+  [
+    "Jud",
+    "Judas",
+    1
+  ],
+  [
+    "Ap",
+    "Apocalipsis",
+    22
+  ]
+];
+export const references = [
+  {
+    "id": "SN-001-R01",
+    "study": "SN-001",
+    "type": "direct",
+    "status": "preliminary",
+    "from": {
+      "book": "Lv",
+      "chapter": 19,
+      "verse": 28,
+      "chapterVerses": 37,
+      "label": "Levítico 19:28"
+    },
+    "to": {
+      "book": "Dt",
+      "chapter": 14,
+      "verse": 1,
+      "chapterVerses": 29,
+      "label": "Deuteronomio 14:1-2"
+    },
+    "reason": "Incisiones corporales por los muertos y santidad de Israel.",
+    "limit": "La cercanía temática no demuestra que ambas cláusulas de Levítico tengan idéntico alcance ritual.",
+    "section": "biblical"
+  },
+  {
+    "id": "SN-001-R02",
+    "study": "SN-001",
+    "type": "indirect",
+    "status": "preliminary",
+    "from": {
+      "book": "Lv",
+      "chapter": 19,
+      "verse": 28,
+      "chapterVerses": 37,
+      "label": "Levítico 19:28"
+    },
+    "to": {
+      "book": "Mt",
+      "chapter": 5,
+      "verse": 17,
+      "chapterVerses": 48,
+      "label": "Mateo 5:17-20"
+    },
+    "reason": "Relación de Jesús con la Ley.",
+    "limit": "No determina por sí solo la continuidad de cada precepto.",
+    "section": "hermeneutics"
+  },
+  {
+    "id": "SN-001-R03",
+    "study": "SN-001",
+    "type": "indirect",
+    "status": "preliminary",
+    "from": {
+      "book": "Lv",
+      "chapter": 19,
+      "verse": 28,
+      "chapterVerses": 37,
+      "label": "Levítico 19:28"
+    },
+    "to": {
+      "book": "Hch",
+      "chapter": 15,
+      "verse": 19,
+      "chapterVerses": 41,
+      "label": "Hechos 15:19-29"
+    },
+    "reason": "Decisiones relativas a creyentes gentiles.",
+    "limit": "No constituye un inventario exhaustivo de toda conducta moral.",
+    "section": "hermeneutics"
+  },
+  {
+    "id": "SN-001-R04",
+    "study": "SN-001",
+    "type": "indirect",
+    "status": "preliminary",
+    "from": {
+      "book": "Lv",
+      "chapter": 19,
+      "verse": 28,
+      "chapterVerses": 37,
+      "label": "Levítico 19:28"
+    },
+    "to": {
+      "book": "Ro",
+      "chapter": 14,
+      "verse": 1,
+      "chapterVerses": 23,
+      "label": "Romanos 14"
+    },
+    "reason": "Conciencia y trato recíproco en cuestiones discutidas.",
+    "limit": "Debe justificarse que la práctica estudiada pertenece al ámbito de estas cuestiones.",
+    "section": "hermeneutics"
+  },
+  {
+    "id": "SN-001-R05",
+    "study": "SN-001",
+    "type": "indirect",
+    "status": "preliminary",
+    "from": {
+      "book": "Lv",
+      "chapter": 19,
+      "verse": 28,
+      "chapterVerses": 37,
+      "label": "Levítico 19:28"
+    },
+    "to": {
+      "book": "1 Co",
+      "chapter": 6,
+      "verse": 12,
+      "chapterVerses": 20,
+      "label": "1 Corintios 6:12-20"
+    },
+    "reason": "Libertad, dominio y pertenencia del cuerpo a Dios.",
+    "limit": "El contexto inmediato aborda la inmoralidad sexual; no menciona tatuajes.",
+    "section": "hermeneutics"
+  },
+  {
+    "id": "SN-001-R06",
+    "study": "SN-001",
+    "type": "indirect",
+    "status": "preliminary",
+    "from": {
+      "book": "Lv",
+      "chapter": 19,
+      "verse": 28,
+      "chapterVerses": 37,
+      "label": "Levítico 19:28"
+    },
+    "to": {
+      "book": "1 Co",
+      "chapter": 10,
+      "verse": 23,
+      "chapterVerses": 33,
+      "label": "1 Corintios 10:23-33"
+    },
+    "reason": "Conveniencia, edificación, responsabilidad y gloria de Dios.",
+    "limit": "La aplicación a los tatuajes requiere una inferencia contextual.",
+    "section": "hermeneutics"
+  },
+  {
+    "id": "SN-001-R07",
+    "study": "SN-001",
+    "type": "indirect",
+    "status": "preliminary",
+    "from": {
+      "book": "Lv",
+      "chapter": 19,
+      "verse": 28,
+      "chapterVerses": 37,
+      "label": "Levítico 19:28"
+    },
+    "to": {
+      "book": "Gá",
+      "chapter": 5,
+      "verse": 13,
+      "chapterVerses": 26,
+      "label": "Gálatas 5:13-26"
+    },
+    "reason": "Libertad responsable, amor y vida según el Espíritu.",
+    "limit": "No equivale a una autorización explícita de los tatuajes.",
+    "section": "hermeneutics"
+  }
+];

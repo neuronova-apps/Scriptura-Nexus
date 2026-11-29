@@ -18,6 +18,10 @@ Cada pregunta conservará su identificador, título y pregunta orientadora origi
 
 Los estudios pendientes se identificarán expresamente como tales; no se publicarán conclusiones ficticias ni se asignarán grados de respaldo antes de investigar.
 
+## Mapa de conexiones bíblicas
+
+La portada muestra dos rectas independientes del canon protestante de 66 libros: referencias cruzadas directas y referencias cruzadas indirectas acumuladas de todas las investigaciones. Cada subacceso muestra ambas clases en una sola recta, con arcos continuos verdes y discontinuos azules. Los enlaces conservan su justificación, límites interpretativos y procedencia. Los rangos se sitúan por su versículo inicial; la escala asigna igual anchura a cada libro, no representa cada versículo como una división visible. Las conexiones idénticas se agrupan sin perder las investigaciones que las sustentan. Las referencias preliminares se distinguen de las analizadas y pueden ocultarse. El componente compartido y los datos se encuentran en estudios/mapa.js, estudios/mapa.css y estudios/referencias.js. Los estudios pendientes no generan conexiones inventadas.
+
 ## Metodología de investigación
 
 1. Delimitar la pregunta y los conceptos relevantes.

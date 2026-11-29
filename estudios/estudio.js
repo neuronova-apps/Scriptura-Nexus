@@ -20,3 +20,6 @@
  function openSection(){const key=location.hash.slice(1);const card=cards.find(c=>c.id===key);if(card){card.open=true;card.scrollIntoView({block:"start"});}}
  window.addEventListener("hashchange",openSection);openSection();
 })();
+
+// Componente compartido por los 80 subaccesos, sin duplicar las páginas.
+import("./mapa.js").catch(error=>console.error("No se pudo cargar el mapa bíblico",error));
