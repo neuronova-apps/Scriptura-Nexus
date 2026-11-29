@@ -335,6 +335,8 @@ export const books = [
     22
   ]
 ];
+// nature describe la relación; role distingue textos centrales de complementarios.
+// chapterUrl enlaza a una edición autorizada. support y text son opcionales y requieren fuente verificable.
 export const references = [
   {
     "id": "SN-001-R01",
@@ -346,18 +348,23 @@ export const references = [
       "chapter": 19,
       "verse": 28,
       "chapterVerses": 37,
-      "label": "Levítico 19:28"
+      "label": "Levítico 19:28",
+      "chapterUrl": "https://ebible.org/spaRV1909/LEV19.htm",
+      "role": "principal"
     },
     "to": {
       "book": "Dt",
       "chapter": 14,
       "verse": 1,
       "chapterVerses": 29,
-      "label": "Deuteronomio 14:1-2"
+      "label": "Deuteronomio 14:1-2",
+      "chapterUrl": "https://ebible.org/spaRV1909/DEU14.htm",
+      "role": "complementary"
     },
     "reason": "Incisiones corporales por los muertos y santidad de Israel.",
     "limit": "La cercanía temática no demuestra que ambas cláusulas de Levítico tengan idéntico alcance ritual.",
-    "section": "biblical"
+    "section": "biblical",
+    "nature": "Paralelismo temático inmediato"
   },
   {
     "id": "SN-001-R02",
@@ -369,18 +376,23 @@ export const references = [
       "chapter": 19,
       "verse": 28,
       "chapterVerses": 37,
-      "label": "Levítico 19:28"
+      "label": "Levítico 19:28",
+      "chapterUrl": "https://ebible.org/spaRV1909/LEV19.htm",
+      "role": "principal"
     },
     "to": {
       "book": "Mt",
       "chapter": 5,
       "verse": 17,
       "chapterVerses": 48,
-      "label": "Mateo 5:17-20"
+      "label": "Mateo 5:17-20",
+      "chapterUrl": "https://ebible.org/spaRV1909/MAT05.htm",
+      "role": "complementary"
     },
     "reason": "Relación de Jesús con la Ley.",
     "limit": "No determina por sí solo la continuidad de cada precepto.",
-    "section": "hermeneutics"
+    "section": "hermeneutics",
+    "nature": "Relación doctrinal entre pactos"
   },
   {
     "id": "SN-001-R03",
@@ -392,18 +404,23 @@ export const references = [
       "chapter": 19,
       "verse": 28,
       "chapterVerses": 37,
-      "label": "Levítico 19:28"
+      "label": "Levítico 19:28",
+      "chapterUrl": "https://ebible.org/spaRV1909/LEV19.htm",
+      "role": "principal"
     },
     "to": {
       "book": "Hch",
       "chapter": 15,
       "verse": 19,
       "chapterVerses": 41,
-      "label": "Hechos 15:19-29"
+      "label": "Hechos 15:19-29",
+      "chapterUrl": "https://ebible.org/spaRV1909/ACT15.htm",
+      "role": "complementary"
     },
     "reason": "Decisiones relativas a creyentes gentiles.",
     "limit": "No constituye un inventario exhaustivo de toda conducta moral.",
-    "section": "hermeneutics"
+    "section": "hermeneutics",
+    "nature": "Contexto apostólico y aplicación de la Ley"
   },
   {
     "id": "SN-001-R04",
@@ -415,18 +432,23 @@ export const references = [
       "chapter": 19,
       "verse": 28,
       "chapterVerses": 37,
-      "label": "Levítico 19:28"
+      "label": "Levítico 19:28",
+      "chapterUrl": "https://ebible.org/spaRV1909/LEV19.htm",
+      "role": "principal"
     },
     "to": {
       "book": "Ro",
       "chapter": 14,
       "verse": 1,
       "chapterVerses": 23,
-      "label": "Romanos 14"
+      "label": "Romanos 14",
+      "chapterUrl": "https://ebible.org/spaRV1909/ROM14.htm",
+      "role": "complementary"
     },
     "reason": "Conciencia y trato recíproco en cuestiones discutidas.",
     "limit": "Debe justificarse que la práctica estudiada pertenece al ámbito de estas cuestiones.",
-    "section": "hermeneutics"
+    "section": "hermeneutics",
+    "nature": "Principio de conciencia cristiana"
   },
   {
     "id": "SN-001-R05",
@@ -438,18 +460,23 @@ export const references = [
       "chapter": 19,
       "verse": 28,
       "chapterVerses": 37,
-      "label": "Levítico 19:28"
+      "label": "Levítico 19:28",
+      "chapterUrl": "https://ebible.org/spaRV1909/LEV19.htm",
+      "role": "principal"
     },
     "to": {
       "book": "1 Co",
       "chapter": 6,
       "verse": 12,
       "chapterVerses": 20,
-      "label": "1 Corintios 6:12-20"
+      "label": "1 Corintios 6:12-20",
+      "chapterUrl": "https://ebible.org/spaRV1909/1CO06.htm",
+      "role": "complementary"
     },
     "reason": "Libertad, dominio y pertenencia del cuerpo a Dios.",
     "limit": "El contexto inmediato aborda la inmoralidad sexual; no menciona tatuajes.",
-    "section": "hermeneutics"
+    "section": "hermeneutics",
+    "nature": "Principio teológico complementario"
   },
   {
     "id": "SN-001-R06",
@@ -461,18 +488,23 @@ export const references = [
       "chapter": 19,
       "verse": 28,
       "chapterVerses": 37,
-      "label": "Levítico 19:28"
+      "label": "Levítico 19:28",
+      "chapterUrl": "https://ebible.org/spaRV1909/LEV19.htm",
+      "role": "principal"
     },
     "to": {
       "book": "1 Co",
       "chapter": 10,
       "verse": 23,
       "chapterVerses": 33,
-      "label": "1 Corintios 10:23-33"
+      "label": "1 Corintios 10:23-33",
+      "chapterUrl": "https://ebible.org/spaRV1909/1CO10.htm",
+      "role": "complementary"
     },
     "reason": "Conveniencia, edificación, responsabilidad y gloria de Dios.",
     "limit": "La aplicación a los tatuajes requiere una inferencia contextual.",
-    "section": "hermeneutics"
+    "section": "hermeneutics",
+    "nature": "Principio de responsabilidad y edificación"
   },
   {
     "id": "SN-001-R07",
@@ -484,17 +516,22 @@ export const references = [
       "chapter": 19,
       "verse": 28,
       "chapterVerses": 37,
-      "label": "Levítico 19:28"
+      "label": "Levítico 19:28",
+      "chapterUrl": "https://ebible.org/spaRV1909/LEV19.htm",
+      "role": "principal"
     },
     "to": {
       "book": "Gá",
       "chapter": 5,
       "verse": 13,
       "chapterVerses": 26,
-      "label": "Gálatas 5:13-26"
+      "label": "Gálatas 5:13-26",
+      "chapterUrl": "https://ebible.org/spaRV1909/GAL05.htm",
+      "role": "complementary"
     },
     "reason": "Libertad responsable, amor y vida según el Espíritu.",
     "limit": "No equivale a una autorización explícita de los tatuajes.",
-    "section": "hermeneutics"
+    "section": "hermeneutics",
+    "nature": "Principio de libertad cristiana"
   }
 ];
