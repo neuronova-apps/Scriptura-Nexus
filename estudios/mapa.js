@@ -23,7 +23,7 @@ if(mount){
  let typeFilter=null;
  if(studyId){const filterLabel=el("label",null,"Tipo de conexión:");typeFilter=document.createElement("select");for(const [value,label] of [["all","Ambas"],["direct","Directas"],["indirect","Indirectas"]]){const o=el("option",null,label);o.value=value;typeFilter.append(o);}filterLabel.append(typeFilter);tools.append(filterLabel);}
  const makeSelect=(labelText,options)=>{const label=el("label",null,labelText);const input=document.createElement("select");for(const [value,labelText] of options){const option=el("option",null,labelText);option.value=value;input.append(option);}label.append(input);tools.append(label);return input;};
- const studyFilter=studyId?null:makeSelect("Investigación:",[["all","Todas las investigaciones"],...Array.from(studyNames,([id,title])=>[id,id+" · "+title])]);
+ const studyFilter=studyId?null:makeSelect("Investigación:",[["all","Todas las investigaciones"],...Array.from(studyNames,([id,title])=>[id,id+" · "+title]).sort((a,b)=>a[0].localeCompare(b[0]))]);
  const testamentFilter=makeSelect("Testamento:",[["all","Ambos"],["ot","Antiguo Testamento"],["nt","Nuevo Testamento"],["cross","Entre ambos Testamentos"]]);
  const bookFilter=makeSelect("Libro:",[["all","Todos los libros"],...books.map(([code,name])=>[code,name])]);
  const zoomFilter=makeSelect("Ampliación:",[["1","Canon completo"],["2","2×"],["4","4×"],["8","8×"]]);
@@ -31,7 +31,7 @@ if(mount){
  box.append(tools);
  const legend=el("div","map-legend");for(const [kind,label] of [["direct","Directa · línea continua"],["indirect","Indirecta · línea discontinua"]]){const item=el("span"), mark=el("i",kind);mark.setAttribute("aria-hidden","true");item.append(mark,document.createTextNode(label));legend.append(item);}const primary=el("span");const dot=el("b","map-primary-dot");dot.setAttribute("aria-hidden","true");primary.append(dot,document.createTextNode("Pasaje principal"));legend.append(primary);box.append(legend);
  const tally=el("p","map-count");tally.setAttribute("aria-live","polite");box.append(tally);
- box.append(el("p","map-note","66 libros · La posición indica libro, capítulo y comienzo del versículo o rango registrado. La escala da igual anchura a cada libro; no equivale a un índice completo de versículos. Amplía o selecciona un libro para explorar sus conexiones. El filtro conserva las relaciones que tocan el libro elegido. Las conexiones preliminares no son conclusiones."));
+ box.append(el("p","map-note","66 libros del canon protestante exclusivamente · No se incluyen lecturas complementarias no canónicas. La posición indica libro, capítulo y comienzo del versículo o rango registrado. La escala da igual anchura a cada libro; no equivale a un índice completo de versículos. Amplía o selecciona un libro para explorar sus conexiones. El filtro conserva las relaciones que tocan el libro elegido. Las conexiones preliminares no son conclusiones."));
  const panels=el("div");box.append(panels);mount.before(box);
  const keyOf=p=>[p.book,p.chapter,p.verse,p.endChapter||p.chapter,p.endVerse||p.verse,p.label].join("|");
  function group(rows){const m=new Map();for(const r of rows){const pair=[keyOf(r.from),keyOf(r.to)].sort().join("~");const k=r.type+":"+pair;let g=m.get(k);if(!g){g={type:r.type,from:r.from,to:r.to,rows:[]};m.set(k,g);}g.rows.push(r);}return [...m.values()];}

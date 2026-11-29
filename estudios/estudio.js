@@ -3,6 +3,7 @@
  const id=document.body.dataset.study;
  const research=window.SN_STUDIES?.[id];
  const cards=Array.from(document.querySelectorAll(".analysis-card"));
+ const plan=window.SN_RESEARCH_PLAN?.[id];
  const node=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=String(text);return n;};
  function renderBlock(block){
   if(!block||typeof block!=="object")return null;
@@ -17,6 +18,17 @@
    const list=node("ul");for(const item of block.items){if(!item||typeof item.url!=="string"||!(/^(https:\/\/|\.\.\/|#)/i.test(item.url)))continue;const li=node("li"),a=node("a",item.title||item.url);a.href=item.url;if(item.url.startsWith("https://")){a.target="_blank";a.rel="noopener noreferrer";}li.append(a);list.append(li);}wrap.append(list);
   }else return null;
   return wrap;
+ }
+ // Declaración común visible en todos los subaccesos.
+ const norm=node("p","Fundamento normativo: 66 libros del canon protestante. Las fuentes complementarias no poseen autoridad canónica dentro de SN. ");
+ norm.className="canon-note";const method=node("a","Consultar metodología");method.href="../../#metodologia";norm.append(method);document.querySelector("#study-status").before(norm);
+ // Las lecturas de partida son insumos, no conclusiones ni conexiones analizadas.
+ if(plan){
+  function appendPlan(key,title,lines){const card=cards.find(c=>c.id===key);if(!card||!lines.length)return;const block=node("section");block.className="editorial-block research-plan";block.append(node("h3",title));for(const line of lines)block.append(node("p",line));card.querySelector(".card-content").append(block);}
+  if(plan.initialPassages)appendPlan("biblical","Pasajes bíblicos iniciales",[plan.initialPassages,"Puntos de partida para investigar; todavía no constituyen resultados ni referencias cruzadas analizadas."]);
+  if(plan.scopeNote)appendPlan("question","Delimitación de la investigación",[plan.scopeNote]);
+  if(plan.comparisonPassages?.length)appendPlan("biblical","Pasajes del canon protestante para contrastar", [...plan.comparisonPassages,"Referencias de trabajo pendientes de análisis."]);
+  if(plan.complementary?.length)appendPlan("sources","Lecturas complementarias no canónicas para SN",[...plan.complementary,"Se consultan únicamente para comprender antecedentes, preguntas y posturas de otras tradiciones. No pertenecen al canon de SN, no tienen autoridad normativa y no se incorporan a los mapas bíblicos. La respuesta se fundamentará en los 66 libros."]);
  }
  if(research){
   const status=document.getElementById("study-status");
@@ -38,5 +50,5 @@
  window.addEventListener("hashchange",openSection);openSection();
 })();
 
-// Componente compartido por los 80 subaccesos, sin duplicar las páginas.
+// Componente compartido por los 118 subaccesos, sin duplicar las páginas.
 import("./mapa.js").catch(error=>console.error("No se pudo cargar el mapa bíblico",error));

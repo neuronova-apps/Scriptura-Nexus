@@ -288,8 +288,8 @@ Las siguientes lecturas podrán considerarse para comprender antecedentes y post
 ## Implementación simplificada
 
 - Mantener este repositorio y reutilizar recursos existentes que sean pertinentes y cuenten con autorización de uso.
-- Ampliar el catálogo funcional de 80 a 118 preguntas, manteniendo las rutas existentes y añadiendo los 38 subaccesos nuevos. Cada investigación contará con doce tarjetas, con estilos, comportamiento y contenido editorial compartidos. No se requieren nuevos ejes ni nuevas fases de infraestructura.
+- Mantener el catálogo funcional ampliado a 118 preguntas, con las 80 rutas originales y los 38 subaccesos nuevos. Cada investigación contará con doce tarjetas, con estilos, comportamiento y contenido editorial compartidos. No se requieren nuevos ejes ni nuevas fases de infraestructura.
 - Incorporar y publicar investigaciones progresivamente, con verificación del contenido, referencias, funcionamiento y licencias, sin multiplicar fases, aprobaciones o procedimientos repetitivos.
 - Priorizar el contenido bíblico sobre la infraestructura. No crear módulos independientes como requisito previo para responder las preguntas.
 
-Estado: documento rector actualizado con 118 investigaciones aprobadas (80 originales y 38 adicionales). La interfaz existente mantiene 80 subaccesos y 960 tarjetas; queda pendiente incorporar las 38 nuevas investigaciones a la página y ampliar la formulación de SN-030. Una vez realizada esa actualización funcional, el catálogo tendrá 118 subaccesos y 1 416 tarjetas. Los contenidos se incorporarán progresivamente en estudios/contenido.js, sin confundir la estructura con investigaciones concluidas.
+Estado: documento rector y catálogo funcional ampliados a 118 investigaciones (80 originales y 38 adicionales), con 118 subaccesos y 1 416 tarjetas. SN-030 incorpora su alcance ampliado. Las lecturas complementarias están separadas del canon y los mapas, y los pasajes iniciales se distinguen de los resultados. Los contenidos se incorporarán progresivamente en estudios/contenido.js, sin confundir la estructura con investigaciones concluidas.
