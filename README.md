@@ -12,7 +12,7 @@ No pretende imponer una respuesta denominacional ni convertir una inferencia hum
 
 ## Página principal y experiencia de consulta
 
-La página de inicio será el catálogo directo de las 80 investigaciones SN-001 a SN-080, agrupadas en sus diez ejes temáticos. Las preguntas serán visibles sin pasar por módulos, portadas intermedias ni menús obligatorios. Cada pregunta se podrá desplegar en la misma página para consultar su investigación, con apartados internos de lectura general y profundización. Un buscador o filtro por eje podrá facilitar la navegación sin ocultar el catálogo por defecto.
+La página de inicio será el catálogo directo de las 80 investigaciones SN-001 a SN-080, agrupadas en sus diez ejes temáticos. Las preguntas serán visibles sin pasar por módulos, portadas intermedias ni menús obligatorios. Cada pregunta tendrá un subacceso independiente en estudios/sn-NNN/ para consultar su investigación. Dentro de cada subacceso, los doce apartados se presentarán como tarjetas individuales desplegables, con enlaces directos por apartado y retorno al catálogo. Un buscador o filtro por eje podrá facilitar la navegación sin ocultar el catálogo por defecto.
 
 Cada pregunta conservará su identificador, título y pregunta orientadora original. Se utilizará una plantilla común y datos reutilizables, sin generar estructuras diferentes para cada estudio. Los enlaces directos a cada pregunta y las referencias cruzadas entre investigaciones permitirán compartir y relacionar contenidos.
 
@@ -193,8 +193,8 @@ Los apartados se adaptarán a la naturaleza de cada pregunta. La lectura general
 ## Implementación simplificada
 
 - Mantener este repositorio y reutilizar recursos existentes que sean pertinentes y cuenten con autorización de uso.
-- Implementar directamente la página principal, el catálogo completo con las preguntas orientadoras originales y un componente reutilizable de despliegue de investigaciones.
+- Mantener la página principal y el catálogo completo con las preguntas orientadoras originales. Cada investigación dispone de una ruta individual y doce tarjetas, con estilos, comportamiento y contenido editorial compartidos.
 - Incorporar y publicar investigaciones progresivamente, con verificación del contenido, referencias, funcionamiento y licencias, sin multiplicar fases, aprobaciones o procedimientos repetitivos.
 - Priorizar el contenido bíblico sobre la infraestructura. No crear módulos independientes como requisito previo para responder las preguntas.
 
-Estado: documento rector inicial. Este README define la nueva implementación; no certifica que la interfaz o las 80 investigaciones estén desarrolladas.
+Estado: documento rector y estructura de navegación implementados. Las 80 investigaciones tienen su subacceso; su contenido se incorporará progresivamente en estudios/contenido.js, sin confundir la estructura con investigaciones concluidas.
