@@ -72,18 +72,33 @@ window.SN_STUDIES = {
               "Contexto de lectura; estos versículos no se presentan como análisis exegéticos individuales."
             ],
             [
-              "Levítico 21:5; Deuteronomio 14:1; 1 Reyes 18:28",
-              "Pasajes señalados por las notas de estudio como referencias relacionadas con cortes corporales y prácticas de duelo o adoración.",
-              "Pendientes de análisis individual en unidades posteriores."
+              "Levítico 21:5",
+              "Paralelo sacerdotal de la prohibición de sajaduras; comparte la familia léxica שרט con Levítico 19:28.",
+              "Analizado en esta unidad comparativa. No incluye la cláusula sobre כתבת קעקע."
+            ],
+            [
+              "Deuteronomio 14:1; 1 Reyes 18:28",
+              "Pasajes relacionados con cortes corporales, duelo e invocación religiosa.",
+              "Pendientes de análisis individual."
             ]
           ]
         },
         {
           "kind": "text",
           "label": "Referencias cruzadas del mapa",
-          "text": "Las conexiones de SN-001 que ya figuran en el mapa de Scriptura Nexus conservan el estado «preliminary». No se consideran resultados exegéticos ni se contabilizan como versículos analizados hasta que cada pasaje sea estudiado. La presente unidad registra como abordado únicamente Levítico 19:28."
+          "text": "Las conexiones del mapa conservan su estado preliminary salvo cuando existe análisis individual documentado. Levítico 21:5 ya fue examinado en comparación directa con Levítico 19:28 y se registra como analizado. Deuteronomio 14:1, 1 Reyes 18:28 y las referencias del Nuevo Testamento continúan pendientes."
+        },
+        {
+          "kind": "text",
+          "label": "Contexto literario de Levítico 21:1-6",
+          "text": "Levítico 21:1-4 regula la contaminación ritual de los sacerdotes por contacto con un muerto y establece excepciones para determinados familiares. El versículo 5 reúne tres restricciones sobre la cabeza, la barba y las incisiones en la carne. El versículo 6 explica que los sacerdotes deben ser santos para su Dios porque presentan las ofrendas del Señor. La secuencia sitúa las restricciones corporales dentro de la consagración sacerdotal; no demuestra por sí sola que cada una tenga exactamente la misma finalidad."
+        },
+        {
+          "kind": "text",
+          "label": "Relación entre los destinatarios",
+          "text": "Levítico 19 se introduce como una comunicación dirigida a toda la congregación de Israel (19:1-2). Levítico 21:1 dirige estas disposiciones a los sacerdotes, hijos de Aarón. Por tanto, Levítico 21:5 vuelve a formular para el grupo sacerdotal una prohibición de incisiones que ya aparece en la legislación dirigida a Israel en general. La repetición confirma el alcance de la norma sobre las sajaduras, pero no convierte a Levítico 21:5 en una repetición de la prohibición de marcas o inscripciones de Levítico 19:28."
         }
-      ],
+],
       "linguistic": [
         {
           "kind": "text",
@@ -241,8 +256,105 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Límites del análisis lingüístico",
           "text": "El interlineal de Logos muestra los términos, lemas, identificadores y etiquetas morfológicas aquí consignados. La edición exacta de la Septuaginta y de la Vulgata todavía no ha sido identificada. También queda pendiente confirmar la versión española usada como texto de superficie en la captura del interlineal. La captura de la nota explicativa sí fue identificada por el usuario como perteneciente a la Biblia de Estudio NBLA."
+        },
+        {
+          "kind": "text",
+          "label": "Texto hebreo masorético de Levítico 21:5",
+          "text": "לֹא־יִקְרְחוּ קָרְחָה בְּרֹאשָׁם וּפְאַת זְקָנָם לֹא יְגַלֵּחוּ וּבִבְשָׂרָם לֹא יִשְׂרְטוּ שָׂרָטֶת׃"
+        },
+        {
+          "kind": "table",
+          "label": "Términos hebreos relevantes para la comparación",
+          "headers": [
+            "Forma",
+            "Transliteración",
+            "Strong",
+            "Identificación"
+          ],
+          "rows": [
+            [
+              "יִשְׂרְטוּ",
+              "yiśreṭû",
+              "H8295",
+              "Verbo qal imperfecto, tercera persona masculina plural: hacer una incisión o sajadura."
+            ],
+            [
+              "שָׂרָטֶת",
+              "śārāṭeṯ",
+              "H8296",
+              "Sustantivo femenino singular: incisión o corte."
+            ],
+            [
+              "בִּבְשָׂרָם",
+              "bivśārām",
+              "H1320",
+              "En su carne; incluye el sufijo pronominal de tercera persona plural."
+            ],
+            [
+              "שֶׂרֶט",
+              "śereṭ",
+              "H8296",
+              "Sustantivo de Levítico 19:28: corte o sajadura."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Correspondencia léxica con Levítico 19:28",
+          "text": "Levítico 19:28 utiliza שֶׂרֶט (śereṭ), mientras que Levítico 21:5 presenta el verbo יִשְׂרְטוּ (yiśreṭû) y el sustantivo שָׂרָטֶת (śārāṭeṯ). Los términos pertenecen a la misma familia léxica: el verbo deriva de la raíz שרט y los sustantivos expresan la incisión. Ambos versículos mencionan la carne mediante בשר. En Levítico 19:28 se habla de «vuestra carne»; en 21:5, de «su carne», referida a los sacerdotes."
+        },
+        {
+          "kind": "text",
+          "label": "Septuaginta de Levítico 21:5",
+          "text": "καὶ φαλάκρωμα οὐ ξυρηθήσεσθε τὴν κεφαλὴν ἐπὶ νεκρῷ καὶ τὴν ὄψιν τοῦ πώγωνος οὐ ξυρήσονται καὶ ἐπὶ τὰς σάρκας αὐτῶν οὐ κατατεμοῦσιν ἐντομίδας."
+        },
+        {
+          "kind": "text",
+          "label": "Vulgata de Levítico 21:5",
+          "text": "Non radent caput, nec barbam, neque in carnibus suis facient incisuras."
+        },
+        {
+          "kind": "table",
+          "label": "Comparación de las expresiones sobre el muerto",
+          "headers": [
+            "Testimonio",
+            "Ubicación de la referencia funeraria",
+            "Alcance observado"
+          ],
+          "rows": [
+            [
+              "Texto masorético de Levítico 19:28",
+              "לָנֶפֶשׁ aparece en la primera cláusula, junto a la sajadura.",
+              "La segunda cláusula, כְּתֹבֶת קַעֲקַע, no repite expresamente esa referencia."
+            ],
+            [
+              "Texto masorético de Levítico 21:5",
+              "No aparece una expresión equivalente a לָנֶפֶשׁ en el versículo.",
+              "La finalidad funeraria de las incisiones no se expresa de forma explícita en esta oración."
+            ],
+            [
+              "Septuaginta de Levítico 21:5",
+              "ἐπὶ νεκρῷ aparece en la cláusula sobre rapar la cabeza.",
+              "La expresión no se repite en la cláusula de las incisiones en la carne."
+            ],
+            [
+              "Vulgata de Levítico 21:5",
+              "No contiene super mortuo ni otra expresión equivalente.",
+              "Traduce las tres restricciones sin explicitar en el versículo la finalidad funeraria."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Observación sobre las versiones antiguas",
+          "text": "La Septuaginta hace explícita la relación con un muerto en la prohibición de rapar la cabeza, pero no vuelve a expresar ἐπὶ νεκρῷ junto a las incisiones. La Vulgata tampoco incorpora una referencia al muerto en Levítico 21:5. Este dato debe distinguirse del contexto general del capítulo y de la relación léxica con Levítico 19:28. No es correcto afirmar que las tres versiones atribuyen expresamente a la sajadura de Levítico 21:5 una finalidad funeraria."
+        },
+        {
+          "kind": "text",
+          "label": "Nota textual masorética",
+          "text": "En el primer verbo del versículo se registra una variante de lectura escrita y lectura tradicional (Qere/Ketiv), relacionada con la forma de «hacer calva». La variante pertenece a la primera restricción y no modifica la secuencia יִשְׂרְטוּ שָׂרָטֶת, que constituye el punto principal de comparación con Levítico 19:28."
         }
-      ],
+],
       "historical": [
         {
           "kind": "text",
@@ -289,8 +401,59 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Aplicación contemporánea del comentarista",
           "text": "Guzik propone valorar las asociaciones culturales y la percepción social de determinadas marcas, adornos o prácticas corporales. Esta es una aplicación pastoral del comentarista. No equivale al significado lingüístico del hebreo ni constituye todavía la conclusión hermenéutica de Scriptura Nexus."
+        },
+        {
+          "kind": "text",
+          "label": "Alcance de la relación con el duelo",
+          "text": "La proximidad de Levítico 21:5 a las normas sobre contacto con muertos (21:1-4), junto con el paralelismo de Levítico 19:27-28 y Deuteronomio 14:1, permite situar las incisiones dentro del conjunto de prácticas corporales asociadas al duelo. La nota de la NET Bible también interpreta el contexto de las mutilaciones como prácticas de luto. Sin embargo, en el texto masorético de 21:5 no aparece una expresión equivalente a «por un muerto» en la cláusula de las incisiones. La conexión es contextual y comparativa, no una finalidad expresada de forma independiente en esa cláusula."
+        },
+        {
+          "kind": "table",
+          "label": "Contraste de explicaciones históricas y exegéticas",
+          "headers": [
+            "Fuente",
+            "Propuesta",
+            "Alcance y reserva"
+          ],
+          "rows": [
+            [
+              "Péter-Contesse y Ellington, A Handbook on Leviticus (UBS, 1990)",
+              "Interpretan las tres acciones de Levítico 21:5 como signos de duelo por un fallecido.",
+              "Es una orientación de traducción que explicita información contextual; no es una frase que aparezca completa en el texto masorético."
+            ],
+            [
+              "Saul M. Olyan, Biblical Mourning (2004), pp. 111-123",
+              "Explica que las incisiones y el rasurado podían dejar señales visibles que no desaparecían rápidamente y que podían prolongarse más allá del periodo habitual de duelo.",
+              "Su propuesta ayuda a explicar por qué determinadas marcas de duelo podían resultar incompatibles con el servicio sacerdotal; es una explicación académica, no una afirmación explícita del versículo."
+            ],
+            [
+              "John Huehnergard y Harold Liebowitz, Vetus Testamentum 63 (2013), pp. 59-77",
+              "Sostienen que no hay evidencia extrabíblica suficiente para considerar el tatuaje una práctica de duelo y proponen estudiar las marcas corporales en relación con la esclavitud y la pertenencia a templos.",
+              "Señalan que Levítico 21:5 prohíbe las sajaduras, pero no menciona la inscripción o el tatuaje de Levítico 19:28. Su propuesta es una hipótesis histórica que debe contrastarse."
+            ],
+            [
+              "Sandra Jacobs, The Body Inscribed (2014), pp. 1-16",
+              "Examina las marcas corporales en la legislación sacerdotal y compara las explicaciones relacionadas con el duelo con la evidencia de marcas de pertenencia y servidumbre en el antiguo Cercano Oriente.",
+              "Presenta la discusión académica y reconoce que las dos clases de prácticas no deben confundirse automáticamente."
+            ],
+            [
+              "Rashi, comentario a Levítico 21:5, sobre Sifra",
+              "Relaciona expresamente la prohibición sacerdotal con Levítico 19:28 y entiende la expresión redundante «cortar una incisión» como fundamento para contar cada corte individual.",
+              "Es una interpretación rabínica jurídico-halájica sobre el alcance de la norma; no constituye por sí misma una reconstrucción histórica de la práctica."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Evidencia comparativa del antiguo Cercano Oriente",
+          "text": "Huehnergard y Liebowitz describen textos ugaríticos en los que El y Anat se hacen incisiones al lamentar la muerte de Baal (CAT 1.5 VI 11-25 y CAT 1.6 I 2-8). Estos testimonios ofrecen un paralelo antiguo para las sajaduras rituales de duelo. Los autores advierten que los textos ugaríticos citados no documentan tatuajes como práctica funeraria. En otra línea, Jacobs y Huehnergard-Liebowitz examinan registros mesopotámicos sobre marcas en manos o muñecas de personas vinculadas a templos y a relaciones de servidumbre. Esta evidencia puede contribuir al estudio de la segunda cláusula de Levítico 19:28, pero no demuestra que toda marca corporal antigua tuviera esa función."
+        },
+        {
+          "kind": "text",
+          "label": "Distinción entre evidencia bíblica y reconstrucción histórica",
+          "text": "Levítico 21:5 ofrece evidencia bíblica directa de una prohibición de incisiones para los sacerdotes. Los paralelos ugaríticos y los documentos mesopotámicos son testimonios históricos comparativos; no son textos normativos de Israel ni explican automáticamente la intención de cada cláusula de Levítico 19:28. Las propuestas de Olyan, Huehnergard, Liebowitz y Jacobs se conservan como interpretaciones académicas diferenciadas."
         }
-      ],
+],
       "exegesis": [
         {
           "kind": "table",
@@ -331,8 +494,54 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Cuestión exegética abierta",
           "text": "Debe determinarse si la segunda prohibición comparte el contexto ritual de la primera por la unidad literaria del versículo y del capítulo, si tiene un alcance propio o si ambas posibilidades pueden coexistir. La ausencia de la expresión «por un muerto» en la segunda cláusula es un dato gramatical relevante, pero no decide aisladamente el alcance semántico y cultural del precepto."
+        },
+        {
+          "kind": "table",
+          "label": "Comparación exegética entre Levítico 19:28 y 21:5",
+          "headers": [
+            "Aspecto",
+            "Levítico 19:28",
+            "Levítico 21:5"
+          ],
+          "rows": [
+            [
+              "Destinatarios",
+              "Toda la congregación de Israel, según la introducción de 19:1-2.",
+              "Los sacerdotes, hijos de Aarón, según 21:1."
+            ],
+            [
+              "Acción corporal",
+              "Prohíbe una sajadura en la carne y, en una segunda cláusula, una marca o inscripción corporal.",
+              "Prohíbe hacer incisiones en la carne, además de dos restricciones sobre cabeza y barba."
+            ],
+            [
+              "Relación léxica",
+              "Usa שֶׂרֶט (H8296) y בִּבְשַׂרְכֶם (H1320).",
+              "Usa יִשְׂרְטוּ (H8295), שָׂרָטֶת (H8296) y בִּבְשָׂרָם (H1320)."
+            ],
+            [
+              "Referencia al muerto",
+              "La expresión לָנֶפֶשׁ aparece en la primera cláusula.",
+              "El texto masorético no repite esa expresión en la cláusula de las incisiones; la Septuaginta la incorpora en la cláusula sobre la cabeza, no en la de las incisiones."
+            ],
+            [
+              "Marca o tatuaje",
+              "Incluye la cláusula כְּתֹבֶת קַעֲקַע.",
+              "No contiene esa expresión ni una segunda prohibición equivalente."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Resultado exegético de la comparación",
+          "text": "Levítico 21:5 confirma que la prohibición de realizar incisiones en la carne también se aplica a los sacerdotes. La coincidencia de la raíz שרט, del sustantivo שרט/שרטת y del término בשר establece una relación léxica directa con la primera cláusula de Levítico 19:28. El pasaje no repite la segunda cláusula sobre כְּתֹבֶת קַעֲקַע. Por ello, su valor probatorio es directo para la prohibición de sajaduras, pero no para demostrar que el tatuaje mencionado en la segunda cláusula tenga necesariamente una finalidad funeraria."
+        },
+        {
+          "kind": "text",
+          "label": "Límite interpretativo",
+          "text": "El contexto sacerdotal y las referencias paralelas hacen plausible la relación de las incisiones con prácticas de duelo. No obstante, el texto masorético de Levítico 21:5 no especifica esa causa en la cláusula final. La Septuaginta y la Vulgata tampoco la expresan allí. La relación contextual no debe convertirse en una equivalencia gramatical que los testimonios textuales no contienen."
         }
-      ],
+],
       "hermeneutics": [
         {
           "kind": "text",
@@ -391,8 +600,39 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Contraste todavía necesario",
           "text": "Las explicaciones funeraria, idolátrica y de pertenencia a una divinidad no deben fusionarse ni tratarse como equivalentes. La investigación debe comprobar qué evidencia respalda cada propuesta y si alguna explica mejor la segunda cláusula. Todavía no se ha realizado el contraste completo con las tradiciones judía, católica, ortodoxa, protestante y pentecostal."
+        },
+        {
+          "kind": "table",
+          "label": "Posiciones sobre la relación entre sajaduras, duelo y tatuajes",
+          "headers": [
+            "Posición",
+            "Argumento principal",
+            "Valor para SN-001"
+          ],
+          "rows": [
+            [
+              "Interpretación funeraria contextual (UBS; NET Bible; Olyan)",
+              "Las incisiones y determinadas modificaciones del cabello se relacionan con ritos de duelo; sus señales podían prolongarse y afectar la separación entre duelo y servicio cultual.",
+              "Apoya la lectura funeraria de las sajaduras, especialmente por el contexto de Levítico 21:1-6."
+            ],
+            [
+              "Interpretación diferenciada (Huehnergard y Liebowitz)",
+              "La prohibición de sajaduras aparece en textos de duelo, pero el tatuaje no está incluido en Levítico 21:5 ni aparece documentado en los ejemplos extrabíblicos de duelo que examinan; proponen una relación histórica con marcas de esclavitud o pertenencia.",
+              "Impide trasladar automáticamente el contexto funerario de la primera cláusula de Levítico 19:28 a la segunda."
+            ],
+            [
+              "Análisis de marcas corporales y pertenencia (Jacobs)",
+              "Examina tanto los marcadores de duelo como las marcas de pertenencia cultual y servidumbre, sin reducir todos los tipos de inscripción corporal a una única práctica.",
+              "Ayuda a mantener separadas la sajadura, la marca permanente y sus posibles funciones históricas."
+            ],
+            [
+              "Recepción rabínica (Rashi/Sifra)",
+              "Lee Levítico 21:5 en relación jurídica con Levítico 19:28 y desarrolla la responsabilidad por cada incisión.",
+              "Confirma una recepción judía antigua de la relación normativa entre ambos pasajes, sin resolver por sí sola el origen histórico del rito."
+            ]
+          ]
         }
-      ],
+],
       "evidence": [
         {
           "kind": "table",
@@ -476,8 +716,39 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Conclusión de la unidad",
           "text": "La unidad de Levítico 19:28 queda consolidada únicamente como recopilación textual, lingüística y exegética preliminar. No constituye la conclusión general de SN-001 ni determina todavía si tatuarse es pecado."
+        },
+        {
+          "kind": "table",
+          "label": "Hallazgos provisionales de Levítico 21:5",
+          "headers": [
+            "Hallazgo",
+            "Fundamento",
+            "Estado"
+          ],
+          "rows": [
+            [
+              "Levítico 21:5 repite para los sacerdotes la prohibición de realizar incisiones en la carne.",
+              "Paralelismo léxico entre שֶׂרֶט, יִשְׂרְטוּ y שָׂרָטֶת; referencia común a בשר.",
+              "Sostenido en el nivel textual."
+            ],
+            [
+              "La finalidad funeraria de las incisiones es contextual, no explícita en la cláusula final del texto masorético.",
+              "Contexto de 21:1-6, paralelos bíblicos y diferencia entre el hebreo, la Septuaginta y la Vulgata.",
+              "Interpretación contextual plausible; alcance todavía discutido."
+            ],
+            [
+              "Levítico 21:5 no repite la prohibición de כְּתֹבֶת קַעֲקַע.",
+              "Ausencia de esa expresión y de una cláusula equivalente en el versículo.",
+              "Sostenido en el nivel textual."
+            ],
+            [
+              "La relación entre la sajadura y el tatuaje contemporáneo no queda resuelta por este pasaje.",
+              "El versículo aborda incisiones y no desarrolla la segunda cláusula de Levítico 19:28.",
+              "Pendiente de investigación histórica y hermenéutica."
+            ]
+          ]
         }
-      ],
+],
       "sources": [
         {
           "kind": "table",
@@ -543,8 +814,111 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Criterio de atribución",
           "text": "Los textos griego y latino, las definiciones léxicas y las notas de estudio se registran conforme a las capturas recibidas. Las afirmaciones atribuidas por Guzik a otros autores se mantienen como citas indirectas hasta consultar sus obras originales. No se incorporan como hechos comprobados ni como conclusiones definitivas."
+        },
+        {
+          "kind": "table",
+          "label": "Fuentes incorporadas para Levítico 21:5",
+          "headers": [
+            "Fuente",
+            "Material consultado",
+            "Tipo y límite"
+          ],
+          "rows": [
+            [
+              "Interlineal hebreo de Logos",
+              "Texto, lemas, morfología y Strong H8295, H8296 y H1320; comparación con Levítico 19:28.",
+              "Fuente de trabajo del usuario; capturas previas. La bibliografía exacta de la edición sigue pendiente."
+            ],
+            [
+              "Texto masorético WLC",
+              "Texto hebreo de Levítico 21:5 y análisis morfológico.",
+              "Testimonio textual digital de consulta: OpenBible / Westminster Leningrad Codex."
+            ],
+            [
+              "Septuaginta",
+              "Texto griego de Levítico 21:5, especialmente ἐπὶ νεκρῷ y ἐντομίδας.",
+              "Consulta externa en la edición digital LXX de die-bibel.de; no procede de Logos y la edición crítica exacta debe identificarse antes de fijar una referencia bibliográfica más precisa."
+            ],
+            [
+              "Vulgata",
+              "Texto latino de Levítico 21:5: Non radent caput, nec barbam, neque in carnibus suis facient incisuras.",
+              "Texto latino digital de consulta; la captura previa de Logos se conserva como material aportado por el usuario."
+            ],
+            [
+              "NET Bible",
+              "Nota textual y contextual sobre la relación entre Levítico 21:5 y 19:28.",
+              "Nota de traducción y estudio; interpretación secundaria."
+            ],
+            [
+              "Péter-Contesse y Ellington, A Handbook on Leviticus (UBS, 1990)",
+              "Comentario de traducción sobre las tres acciones corporales de Levítico 21:5.",
+              "Fuente secundaria para traducción; explicita el duelo como información contextual."
+            ],
+            [
+              "Saul M. Olyan, Biblical Mourning: Ritual and Social Dimensions (Oxford University Press, 2004), pp. 111-123",
+              "Análisis de las restricciones sobre las prácticas de duelo, las incisiones y el rasurado.",
+              "Estudio académico; propuesta interpretativa."
+            ],
+            [
+              "John Huehnergard y Harold Liebowitz, “The Biblical Prohibition against Tattooing”, Vetus Testamentum 63 (2013), pp. 59-77",
+              "Comparación de Levítico 19:28 y 21:5, prácticas funerarias del antiguo Cercano Oriente y marcas de servidumbre.",
+              "Artículo académico; hipótesis histórica discutida."
+            ],
+            [
+              "Sandra Jacobs, “The Body Inscribed: A Priestly Initiative?” (2014), pp. 1-16",
+              "Análisis de las marcas corporales en el Código de Santidad y de los paralelos mesopotámicos.",
+              "Capítulo académico; síntesis de distintas explicaciones."
+            ],
+            [
+              "Rashi sobre Levítico 21:5, con referencia a Sifra",
+              "Recepción rabínica de la relación entre Levítico 21:5 y 19:28.",
+              "Fuente de interpretación judía; no es evidencia histórica independiente."
+            ]
+          ]
+        },
+        {
+          "kind": "links",
+          "label": "Enlaces de consulta de Levítico 21:5",
+          "items": [
+            {
+              "title": "Texto hebreo y morfología WLC, Levítico 21:5",
+              "url": "https://openbible.com/text/leviticus/21-5.htm"
+            },
+            {
+              "title": "Septuaginta, Levítico 21",
+              "url": "https://www.die-bibel.de/bibel/LXX/LEV.21"
+            },
+            {
+              "title": "Vulgata, Levítico 21",
+              "url": "https://scriptura.fsspx.org/en/vulgata/lv/21"
+            },
+            {
+              "title": "NET Bible, notas de Levítico 21",
+              "url": "https://classic.net.bible.org/bible.php/b/d/verse.php?book=Lev&chapter=21&verse=5"
+            },
+            {
+              "title": "Péter-Contesse y Ellington, comentario de traducción a Levítico 21:5",
+              "url": "https://tips.translation.bible/story/translation-commentary-on-leviticus-215-2/"
+            },
+            {
+              "title": "Huehnergard y Liebowitz, The Biblical Prohibition against Tattooing",
+              "url": "https://doi.org/10.1163/15685330-12341101"
+            },
+            {
+              "title": "Olyan, The Constraints on Mourning Rites",
+              "url": "https://doi.org/10.1093/acprof:oso/9780199264865.003.0005"
+            },
+            {
+              "title": "Sandra Jacobs, The Body Inscribed: A Priestly Initiative?",
+              "url": "https://www.academia.edu/7121052/The_Body_Inscribed_A_Priestly_Initiative_in_The_Body_in_Biblical_Christian_and_Jewish_Texts_ed_J_E_Taylor_Library_of_Second_Temple_Studies_New_York_Bloomsbury_Press_2014_1_16"
+            },
+            {
+              "title": "Rashi sobre Levítico 21:5",
+              "url": "https://www.sefaria.org/Rashi_on_Leviticus.21.5"
+            }
+          ]
         }
-      ]
+]
     }
   }
 };
