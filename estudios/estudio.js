@@ -43,6 +43,18 @@
    const blocks=research.blocks?.[card.id];if(card.id!=="question"&&Array.isArray(blocks)){const rendered=blocks.map(renderBlock).filter(Boolean);if(rendered.length){if(!(typeof value==="string"&&value.trim()))card.querySelector("[data-content]").hidden=true;card.querySelector(".card-content").append(...rendered);card.querySelector("[data-state]").textContent=research.status==="published"?"Contenido disponible":"Contenido preliminar";}}
   }
  }
+
+ // La matriz organiza cada matiz de la pregunta principal sin crear tarjetas adicionales.
+ const subquestions=window.SN_SUBQUESTIONS?.[id]||[];
+ if(subquestions.length){
+  const questionCard=cards.find(c=>c.id==="question"), evidenceCard=cards.find(c=>c.id==="evidence");
+  const planned=node("section");planned.className="editorial-block research-plan";
+  planned.append(node("h3","Subcuestiones de investigación"),node("p","Preguntas orientadoras que delimitan matices pertinentes. No son conclusiones y podrán precisarse durante el análisis."));
+  const list=node("ol");for(const sq of subquestions){const li=node("li",sq.id+". "+sq.question);list.append(li);}planned.append(list);questionCard.querySelector(".card-content").append(planned);
+  const evidence=research?.subquestions||{};
+  const table=renderBlock({kind:"table",label:"Matriz de análisis por subcuestión",headers:["Código y subcuestión","Fundamentos bíblicos","Evidencias y objeciones","Respuesta y límites","Criterio C01–C08","Grado de respaldo"],rows:subquestions.map(sq=>{const row=evidence[sq.id]||{};const field=k=>typeof row[k]==="string"&&row[k].trim()?row[k]:"Pendiente de análisis";return [sq.id+". "+sq.question,field("passages"),field("evidence"),field("answer"),field("criteria"),Number.isInteger(row.support)&&row.support>=1&&row.support<=5&&typeof row.supportReason==="string"&&row.supportReason.trim()?row.support+"/5 · "+row.supportReason:"No asignado"];})});
+  if(table){table.prepend(node("p","Cada fila se completará con evidencia verificable del canon protestante, contraargumentos pertinentes y una valoración justificada. No se asignan resultados anticipados."));evidenceCard.querySelector(".card-content").append(table);}
+ }
  document.getElementById("study-actions").hidden=false;
  document.getElementById("expand").addEventListener("click",()=>cards.forEach(card=>card.open=true));
  document.getElementById("collapse").addEventListener("click",()=>cards.forEach(card=>card.open=false));

@@ -1,0 +1,710 @@
+[
+  {
+    "previous": "SN-001",
+    "current": "SN-001",
+    "title": "¿Tatuarse es pecado?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-002",
+    "current": "SN-002",
+    "title": "Vestimenta y pantalones en mujeres.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-003",
+    "current": "SN-003",
+    "title": "Aretes en varones y mujeres.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-004",
+    "current": "SN-004",
+    "title": "Maquillaje y adornos.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-005",
+    "current": "SN-005",
+    "title": "Cabello largo en varones y corto en mujeres.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-006",
+    "current": "SN-006",
+    "title": "Consumo de carne de cerdo.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-007",
+    "current": "SN-007",
+    "title": "Consumo de bebidas alcohólicas.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-008",
+    "current": "SN-008",
+    "title": "Hablar en lenguas.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-009",
+    "current": "SN-009",
+    "title": "Dones espirituales.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-010",
+    "current": "SN-010",
+    "title": "Bautismo del Espíritu Santo.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-011",
+    "current": "SN-011",
+    "title": "Profetas en la actualidad.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-012",
+    "current": "SN-012",
+    "title": "Apóstoles en la actualidad.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-013",
+    "current": "SN-013",
+    "title": "Sanidades y milagros.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-014",
+    "current": "SN-014",
+    "title": "Revelaciones y sueños.",
+    "axis": 1
+  },
+  {
+    "previous": "SN-081",
+    "current": "SN-015",
+    "title": "¿Es pecado tener relaciones sexuales antes del matrimonio?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-082",
+    "current": "SN-016",
+    "title": "¿Qué enseñan las Escrituras sobre las relaciones sexuales entre personas del mismo sexo?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-083",
+    "current": "SN-017",
+    "title": "¿Es pecado apostar o participar en juegos de azar?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-084",
+    "current": "SN-018",
+    "title": "¿Es pecado fumar o consumir sustancias que generan dependencia?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-085",
+    "current": "SN-019",
+    "title": "¿Puede un cristiano defenderse físicamente ante una agresión?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-086",
+    "current": "SN-020",
+    "title": "¿Es obligatorio obedecer a las autoridades civiles cuando sus disposiciones contradicen la voluntad de Dios?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-087",
+    "current": "SN-021",
+    "title": "¿Puede un cristiano escuchar música secular?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-092",
+    "current": "SN-022",
+    "title": "¿Qué fundamentos bíblicos existen para valorar el aborto y la vida humana antes del nacimiento?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-094",
+    "current": "SN-023",
+    "title": "¿Es pecado alejarse de familiares o amistades cuyas conductas resultan perjudiciales?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-095",
+    "current": "SN-024",
+    "title": "¿Qué significa amar al prójimo y a los enemigos? ¿Implica tolerar cualquier conducta?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-115",
+    "current": "SN-025",
+    "title": "¿Puede justificarse una mentira cuando busca proteger la vida de otra persona?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-116",
+    "current": "SN-026",
+    "title": "¿Cómo deben evaluarse las acusaciones y testimonios cuando se busca establecer la justicia?",
+    "axis": 1
+  },
+  {
+    "previous": "SN-015",
+    "current": "SN-027",
+    "title": "Obligatoriedad del diezmo.",
+    "axis": 2
+  },
+  {
+    "previous": "SN-016",
+    "current": "SN-028",
+    "title": "Vigencia de la ley de Moisés.",
+    "axis": 2
+  },
+  {
+    "previous": "SN-017",
+    "current": "SN-029",
+    "title": "Guardar el sábado o el domingo.",
+    "axis": 2
+  },
+  {
+    "previous": "SN-018",
+    "current": "SN-030",
+    "title": "Salvación por fe y obras.",
+    "axis": 2
+  },
+  {
+    "previous": "SN-019",
+    "current": "SN-031",
+    "title": "Pérdida de la salvación.",
+    "axis": 2
+  },
+  {
+    "previous": "SN-020",
+    "current": "SN-032",
+    "title": "Bautismo en agua.",
+    "axis": 2
+  },
+  {
+    "previous": "SN-098",
+    "current": "SN-033",
+    "title": "¿Puede una persona que nunca conoció el Evangelio alcanzar la salvación?",
+    "axis": 2
+  },
+  {
+    "previous": "SN-107",
+    "current": "SN-034",
+    "title": "¿Qué significa nacer de nuevo y nacer del agua y del Espíritu?",
+    "axis": 2
+  },
+  {
+    "previous": "SN-111",
+    "current": "SN-035",
+    "title": "¿Puede la limosna expiar los pecados o librar de la muerte?",
+    "axis": 2
+  },
+  {
+    "previous": "SN-118",
+    "current": "SN-036",
+    "title": "¿Puede la preservación de la vida justificar excepciones a determinadas disposiciones religiosas?",
+    "axis": 2
+  },
+  {
+    "previous": "SN-021",
+    "current": "SN-037",
+    "title": "¿Por qué me has desamparado?",
+    "axis": 3
+  },
+  {
+    "previous": "SN-022",
+    "current": "SN-038",
+    "title": "Naturaleza humana y divina de Jesús.",
+    "axis": 3
+  },
+  {
+    "previous": "SN-023",
+    "current": "SN-039",
+    "title": "La Trinidad.",
+    "axis": 3
+  },
+  {
+    "previous": "SN-024",
+    "current": "SN-040",
+    "title": "El Espíritu Santo.",
+    "axis": 3
+  },
+  {
+    "previous": "SN-025",
+    "current": "SN-041",
+    "title": "Los nombres de Dios.",
+    "axis": 3
+  },
+  {
+    "previous": "SN-026",
+    "current": "SN-042",
+    "title": "Jesús y el conocimiento del día final.",
+    "axis": 3
+  },
+  {
+    "previous": "SN-096",
+    "current": "SN-043",
+    "title": "¿Dios se arrepiente o cambia de parecer?",
+    "axis": 3
+  },
+  {
+    "previous": "SN-106",
+    "current": "SN-044",
+    "title": "¿Qué significa que Jesús es el Hijo unigénito y el primogénito de toda creación?",
+    "axis": 3
+  },
+  {
+    "previous": "SN-027",
+    "current": "SN-045",
+    "title": "Autoridad de pastores y líderes.",
+    "axis": 4
+  },
+  {
+    "previous": "SN-028",
+    "current": "SN-046",
+    "title": "Mujeres en el ministerio.",
+    "axis": 4
+  },
+  {
+    "previous": "SN-029",
+    "current": "SN-047",
+    "title": "Congregarse obligatoriamente.",
+    "axis": 4
+  },
+  {
+    "previous": "SN-030",
+    "current": "SN-048",
+    "title": "Divorcio y nuevo matrimonio.",
+    "axis": 4
+  },
+  {
+    "previous": "SN-031",
+    "current": "SN-049",
+    "title": "Veneración de imágenes e idolatría.",
+    "axis": 4
+  },
+  {
+    "previous": "SN-032",
+    "current": "SN-050",
+    "title": "Evangelio de la prosperidad.",
+    "axis": 4
+  },
+  {
+    "previous": "SN-033",
+    "current": "SN-051",
+    "title": "Qué sucede después de la muerte.",
+    "axis": 4
+  },
+  {
+    "previous": "SN-034",
+    "current": "SN-052",
+    "title": "El infierno.",
+    "axis": 4
+  },
+  {
+    "previous": "SN-035",
+    "current": "SN-053",
+    "title": "Arrebatamiento de la Iglesia.",
+    "axis": 4
+  },
+  {
+    "previous": "SN-036",
+    "current": "SN-054",
+    "title": "El pecado imperdonable.",
+    "axis": 4
+  },
+  {
+    "previous": "SN-088",
+    "current": "SN-055",
+    "title": "¿Está prohibido que un cristiano contraiga matrimonio con una persona no creyente?",
+    "axis": 4
+  },
+  {
+    "previous": "SN-089",
+    "current": "SN-056",
+    "title": "¿Qué significa que la mujer debe sujetarse a su esposo? ¿Cuáles son los límites de esa sujeción?",
+    "axis": 4
+  },
+  {
+    "previous": "SN-090",
+    "current": "SN-057",
+    "title": "¿Es bíblicamente obligatorio tener hijos dentro del matrimonio?",
+    "axis": 4
+  },
+  {
+    "previous": "SN-091",
+    "current": "SN-058",
+    "title": "¿Qué enseñan las Escrituras sobre la planificación familiar y los métodos anticonceptivos?",
+    "axis": 4
+  },
+  {
+    "previous": "SN-093",
+    "current": "SN-059",
+    "title": "¿La Biblia autoriza el castigo físico como forma de corregir a los hijos?",
+    "axis": 4
+  },
+  {
+    "previous": "SN-114",
+    "current": "SN-060",
+    "title": "¿Qué fundamento bíblico tiene la oración conjunta dentro del matrimonio?",
+    "axis": 4
+  },
+  {
+    "previous": "SN-037",
+    "current": "SN-061",
+    "title": "Inspiración bíblica.",
+    "axis": 5
+  },
+  {
+    "previous": "SN-038",
+    "current": "SN-062",
+    "title": "Formación del canon.",
+    "axis": 5
+  },
+  {
+    "previous": "SN-039",
+    "current": "SN-063",
+    "title": "Biblias de 66 y 73 libros.",
+    "axis": 5
+  },
+  {
+    "previous": "SN-040",
+    "current": "SN-064",
+    "title": "Textus Receptus y texto crítico.",
+    "axis": 5
+  },
+  {
+    "previous": "SN-041",
+    "current": "SN-065",
+    "title": "Pasajes bíblicos discutidos.",
+    "axis": 5
+  },
+  {
+    "previous": "SN-042",
+    "current": "SN-066",
+    "title": "Traducción e interpretación bíblica.",
+    "axis": 5
+  },
+  {
+    "previous": "SN-043",
+    "current": "SN-067",
+    "title": "Identidad y continuidad de la Iglesia.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-044",
+    "current": "SN-068",
+    "title": "Perdón, memoria, reconciliación y confianza.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-045",
+    "current": "SN-069",
+    "title": "Mediación, intercesión e invocación.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-046",
+    "current": "SN-070",
+    "title": "María: identidad, títulos y dogmas.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-047",
+    "current": "SN-071",
+    "title": "Cena del Señor y presencia de Cristo.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-048",
+    "current": "SN-072",
+    "title": "Origen del protestantismo.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-049",
+    "current": "SN-073",
+    "title": "Pedro, papado y sucesión apostólica.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-050",
+    "current": "SN-074",
+    "title": "Divisiones entre Oriente y Occidente.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-051",
+    "current": "SN-075",
+    "title": "Identidades y denominaciones cristianas.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-052",
+    "current": "SN-076",
+    "title": "Escritura, tradición y autoridad.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-053",
+    "current": "SN-077",
+    "title": "Confesión de pecados.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-054",
+    "current": "SN-078",
+    "title": "Purgatorio.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-055",
+    "current": "SN-079",
+    "title": "Oración por los fallecidos.",
+    "axis": 6
+  },
+  {
+    "previous": "SN-056",
+    "current": "SN-080",
+    "title": "Santidad y santificación.",
+    "axis": 7
+  },
+  {
+    "previous": "SN-057",
+    "current": "SN-081",
+    "title": "Celibato ministerial.",
+    "axis": 7
+  },
+  {
+    "previous": "SN-058",
+    "current": "SN-082",
+    "title": "Navidad y Semana Santa.",
+    "axis": 7
+  },
+  {
+    "previous": "SN-059",
+    "current": "SN-083",
+    "title": "Ayuno.",
+    "axis": 7
+  },
+  {
+    "previous": "SN-060",
+    "current": "SN-084",
+    "title": "Pecado original.",
+    "axis": 7
+  },
+  {
+    "previous": "SN-061",
+    "current": "SN-085",
+    "title": "Clasificación de pecados.",
+    "axis": 7
+  },
+  {
+    "previous": "SN-062",
+    "current": "SN-086",
+    "title": "Pecado y vida cristiana.",
+    "axis": 7
+  },
+  {
+    "previous": "SN-063",
+    "current": "SN-087",
+    "title": "Libre albedrío y predestinación.",
+    "axis": 7
+  },
+  {
+    "previous": "SN-064",
+    "current": "SN-088",
+    "title": "Juicio, discernimiento y corrección.",
+    "axis": 7
+  },
+  {
+    "previous": "SN-065",
+    "current": "SN-089",
+    "title": "Bailes, fiestas y conducta.",
+    "axis": 7
+  },
+  {
+    "previous": "SN-097",
+    "current": "SN-090",
+    "title": "¿Dios escucha las oraciones de quienes no son creyentes?",
+    "axis": 7
+  },
+  {
+    "previous": "SN-099",
+    "current": "SN-091",
+    "title": "¿Por qué algunas oraciones no reciben la respuesta que esperamos?",
+    "axis": 7
+  },
+  {
+    "previous": "SN-100",
+    "current": "SN-092",
+    "title": "¿Dios prueba al ser humano o lo induce a pecar?",
+    "axis": 7
+  },
+  {
+    "previous": "SN-101",
+    "current": "SN-093",
+    "title": "¿Se puede tener fe y experimentar dudas al mismo tiempo?",
+    "axis": 7
+  },
+  {
+    "previous": "SN-103",
+    "current": "SN-094",
+    "title": "¿Es necesario sentir la presencia de Dios para tener una verdadera relación con él?",
+    "axis": 7
+  },
+  {
+    "previous": "SN-104",
+    "current": "SN-095",
+    "title": "¿Qué significa estar hecho a imagen y semejanza de Dios?",
+    "axis": 7
+  },
+  {
+    "previous": "SN-105",
+    "current": "SN-096",
+    "title": "¿El ser humano está compuesto por cuerpo, alma y espíritu o por cuerpo y una dimensión inmaterial?",
+    "axis": 7
+  },
+  {
+    "previous": "SN-112",
+    "current": "SN-097",
+    "title": "¿Puede una persona abusar de la misericordia de Dios y postergar deliberadamente su arrepentimiento?",
+    "axis": 7
+  },
+  {
+    "previous": "SN-117",
+    "current": "SN-098",
+    "title": "¿Debe un creyente conservar su fidelidad a Dios incluso cuando esta pone en peligro su vida?",
+    "axis": 7
+  },
+  {
+    "previous": "SN-066",
+    "current": "SN-099",
+    "title": "Satanás y el término Lucifer.",
+    "axis": 8
+  },
+  {
+    "previous": "SN-067",
+    "current": "SN-100",
+    "title": "Ángeles y seres celestiales.",
+    "axis": 8
+  },
+  {
+    "previous": "SN-068",
+    "current": "SN-101",
+    "title": "Hijos de Dios y nefilim.",
+    "axis": 8
+  },
+  {
+    "previous": "SN-069",
+    "current": "SN-102",
+    "title": "Posesión y discernimiento espiritual.",
+    "axis": 8
+  },
+  {
+    "previous": "SN-070",
+    "current": "SN-103",
+    "title": "Maldiciones generacionales y liberación.",
+    "axis": 8
+  },
+  {
+    "previous": "SN-071",
+    "current": "SN-104",
+    "title": "Dios, sufrimiento y mal.",
+    "axis": 9
+  },
+  {
+    "previous": "SN-072",
+    "current": "SN-105",
+    "title": "Dificultades y aparentes contradicciones bíblicas.",
+    "axis": 9
+  },
+  {
+    "previous": "SN-073",
+    "current": "SN-106",
+    "title": "Creación, ciencia y filosofía.",
+    "axis": 9
+  },
+  {
+    "previous": "SN-074",
+    "current": "SN-107",
+    "title": "Religiones abrahámicas: historia y concepciones de Dios.",
+    "axis": 9
+  },
+  {
+    "previous": "SN-075",
+    "current": "SN-108",
+    "title": "Jesús: evidencia histórica y afirmación de resurrección.",
+    "axis": 9
+  },
+  {
+    "previous": "SN-076",
+    "current": "SN-109",
+    "title": "Fe, razón y evidencia.",
+    "axis": 9
+  },
+  {
+    "previous": "SN-102",
+    "current": "SN-110",
+    "title": "¿Toda enfermedad o sufrimiento es consecuencia de un pecado personal?",
+    "axis": 9
+  },
+  {
+    "previous": "SN-113",
+    "current": "SN-111",
+    "title": "¿Puede el ser humano conocer la existencia de Dios mediante la observación de la naturaleza?",
+    "axis": 9
+  },
+  {
+    "previous": "SN-077",
+    "current": "SN-112",
+    "title": "Milenio.",
+    "axis": 10
+  },
+  {
+    "previous": "SN-078",
+    "current": "SN-113",
+    "title": "Anticristo.",
+    "axis": 10
+  },
+  {
+    "previous": "SN-079",
+    "current": "SN-114",
+    "title": "Niñez, bautismo y salvación.",
+    "axis": 10
+  },
+  {
+    "previous": "SN-080",
+    "current": "SN-115",
+    "title": "Responsabilidades recíprocas entre padres e hijos.",
+    "axis": 10
+  },
+  {
+    "previous": "SN-108",
+    "current": "SN-116",
+    "title": "¿Qué significa la marca de la bestia y el número 666?",
+    "axis": 10
+  },
+  {
+    "previous": "SN-109",
+    "current": "SN-117",
+    "title": "¿Podremos reconocernos entre familiares y otras personas después de la resurrección?",
+    "axis": 10
+  },
+  {
+    "previous": "SN-110",
+    "current": "SN-118",
+    "title": "¿Existirá el matrimonio después de la resurrección?",
+    "axis": 10
+  }
+]

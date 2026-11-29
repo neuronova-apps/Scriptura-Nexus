@@ -15,149 +15,149 @@ window.SN_STUDIES = {};
 
 // Datos de planificación aprobados en el README. No son resultados ni referencias cruzadas analizadas.
 window.SN_RESEARCH_PLAN = {
-  "SN-081": {
+  "SN-015": {
     "initialPassages": "1 Corintios 6:18-20; 7:2; Hebreos 13:4"
   },
-  "SN-082": {
+  "SN-016": {
     "initialPassages": "Levítico 18:22; Romanos 1:26-27; 1 Corintios 6:9-11"
   },
-  "SN-083": {
+  "SN-017": {
     "initialPassages": "Proverbios 13:11; 28:20-22; 1 Timoteo 6:9-10"
   },
-  "SN-084": {
+  "SN-018": {
     "initialPassages": "1 Corintios 6:12, 19-20; Gálatas 5:22-23"
   },
-  "SN-085": {
+  "SN-019": {
     "initialPassages": "Éxodo 22:2-3; Mateo 5:38-44; Lucas 22:35-38"
   },
-  "SN-086": {
+  "SN-020": {
     "initialPassages": "Romanos 13:1-7; Hechos 5:29; Daniel 3"
   },
-  "SN-087": {
+  "SN-021": {
     "initialPassages": "Filipenses 4:8; 1 Corintios 10:23; Colosenses 3:16"
   },
-  "SN-092": {
+  "SN-022": {
     "initialPassages": "Éxodo 21:22-25; Salmos 139:13-16; Lucas 1:41-44"
   },
-  "SN-094": {
+  "SN-023": {
     "initialPassages": "Proverbios 22:24-25; Romanos 12:18; 2 Timoteo 3:1-5"
   },
-  "SN-095": {
+  "SN-024": {
     "initialPassages": "Mateo 5:43-48; Lucas 10:25-37; Romanos 12:9-21"
   },
-  "SN-115": {
+  "SN-025": {
     "initialPassages": "Éxodo 1:15-21; Josué 2; Hebreos 11:31; Efesios 4:25",
     "complementary": [
       "Judit 9:9-13; 11"
     ]
   },
-  "SN-116": {
+  "SN-026": {
     "initialPassages": "Deuteronomio 19:15-21; Proverbios 18:17; Juan 7:51",
     "complementary": [
       "Relato de Susana (adición a Daniel, capítulo 13 en ediciones católicas)"
     ]
   },
-  "SN-098": {
+  "SN-033": {
     "initialPassages": "Romanos 1:18-20; 2:12-16; Juan 14:6; Hechos 4:12"
   },
-  "SN-107": {
+  "SN-034": {
     "initialPassages": "Juan 3:3-8; Ezequiel 36:25-27; Tito 3:5"
   },
-  "SN-111": {
+  "SN-035": {
     "initialPassages": "Proverbios 10:2; Daniel 4:27; Efesios 2:8-10; 1 Juan 1:7-9",
     "complementary": [
       "Tobías 12:8-9; Eclesiástico 3:30"
     ]
   },
-  "SN-118": {
+  "SN-036": {
     "initialPassages": "1 Samuel 21:1-6; Mateo 12:1-14; Marcos 2:27",
     "complementary": [
       "1 Macabeos 2:29-41"
     ]
   },
-  "SN-096": {
+  "SN-043": {
     "initialPassages": "Génesis 6:6; Números 23:19; Jonás 3:10; Malaquías 3:6"
   },
-  "SN-106": {
+  "SN-044": {
     "initialPassages": "Juan 1:14-18; 3:16; Colosenses 1:15-17; Hebreos 1"
   },
-  "SN-088": {
+  "SN-055": {
     "initialPassages": "2 Corintios 6:14; 1 Corintios 7:12-16, 39"
   },
-  "SN-089": {
+  "SN-056": {
     "initialPassages": "Efesios 5:21-33; Colosenses 3:18-19; 1 Pedro 3:1-7"
   },
-  "SN-090": {
+  "SN-057": {
     "initialPassages": "Génesis 1:28; Salmos 127:3-5; 1 Corintios 7"
   },
-  "SN-091": {
+  "SN-058": {
     "initialPassages": "Génesis 1:28; 38:8-10; 1 Corintios 7:3-5"
   },
-  "SN-093": {
+  "SN-059": {
     "initialPassages": "Proverbios 13:24; 22:15; 23:13-14; Efesios 6:4"
   },
-  "SN-114": {
+  "SN-060": {
     "initialPassages": "1 Corintios 7:5; 1 Pedro 3:7; Santiago 5:16",
     "complementary": [
       "Tobías 8:4-8"
     ]
   },
-  "SN-097": {
+  "SN-090": {
     "initialPassages": "Juan 9:31; Hechos 10:1-4; Lucas 18:9-14"
   },
-  "SN-099": {
+  "SN-091": {
     "initialPassages": "Mateo 26:39; Santiago 4:3; 2 Corintios 12:7-9; 1 Juan 5:14"
   },
-  "SN-100": {
+  "SN-092": {
     "initialPassages": "Génesis 22:1; Santiago 1:2-4, 13-15; 1 Corintios 10:13"
   },
-  "SN-101": {
+  "SN-093": {
     "initialPassages": "Marcos 9:24; Mateo 14:28-31; Juan 20:24-29"
   },
-  "SN-103": {
+  "SN-094": {
     "initialPassages": "Salmos 42; 2 Corintios 5:7; Hebreos 11:1-6"
   },
-  "SN-104": {
+  "SN-095": {
     "initialPassages": "Génesis 1:26-27; 9:6; Colosenses 3:10; Santiago 3:9"
   },
-  "SN-105": {
+  "SN-096": {
     "initialPassages": "Génesis 2:7; Mateo 10:28; 1 Tesalonicenses 5:23; Hebreos 4:12"
   },
-  "SN-112": {
+  "SN-097": {
     "initialPassages": "Romanos 2:4-5; 6:1-2; Hebreos 3:7-15",
     "complementary": [
       "Eclesiástico 5:4-8"
     ]
   },
-  "SN-117": {
+  "SN-098": {
     "initialPassages": "Daniel 3; Mateo 10:28-33; Hebreos 11:35-38; Apocalipsis 2:10",
     "complementary": [
       "2 Macabeos 7"
     ]
   },
-  "SN-102": {
+  "SN-110": {
     "initialPassages": "Job 1-2; Juan 9:1-3; Lucas 13:1-5"
   },
-  "SN-113": {
+  "SN-111": {
     "initialPassages": "Salmos 19:1-4; Romanos 1:19-23; Hechos 17:24-29",
     "complementary": [
       "Sabiduría 13:1-9"
     ]
   },
-  "SN-108": {
+  "SN-116": {
     "initialPassages": "Apocalipsis 13:11-18; 14:9-12; Deuteronomio 6:6-8"
   },
-  "SN-109": {
+  "SN-117": {
     "initialPassages": "Mateo 17:1-8; Lucas 16:19-31; Lucas 24:13-35; 1 Corintios 15:35-49"
   },
-  "SN-110": {
+  "SN-118": {
     "initialPassages": "Mateo 22:23-33; Marcos 12:18-27; Lucas 20:27-40"
   },
-  "SN-030": {
+  "SN-048": {
     "initialPassages": "Deuteronomio 24:1-4; Malaquías 2:13-16; Mateo 5:31-32; 19:3-12; Marcos 10:2-12; 1 Corintios 7:10-16, 39",
     "scopeNote": "Cada cuestión tendrá tratamiento diferenciado dentro de la misma investigación; no se interpretará la permanencia matrimonial como obligación de exponerse a violencia."
   },
-  "SN-054": {
+  "SN-078": {
     "complementary": [
       "2 Macabeos 12:38-46"
     ],
@@ -165,7 +165,7 @@ window.SN_RESEARCH_PLAN = {
       "Hebreos 9:27; Lucas 16:19-31; 2 Corintios 5:10; 2 Timoteo 1:16-18"
     ]
   },
-  "SN-055": {
+  "SN-079": {
     "complementary": [
       "2 Macabeos 12:38-46"
     ],
@@ -173,7 +173,7 @@ window.SN_RESEARCH_PLAN = {
       "Hebreos 9:27; Lucas 16:19-31; 2 Corintios 5:10; 2 Timoteo 1:16-18"
     ]
   },
-  "SN-045": {
+  "SN-069": {
     "complementary": [
       "2 Macabeos 15:12-16",
       "Tobías 12:12-15"
@@ -183,7 +183,7 @@ window.SN_RESEARCH_PLAN = {
       "Apocalipsis 8:3-4; Hebreos 1:14"
     ]
   },
-  "SN-067": {
+  "SN-100": {
     "complementary": [
       "Tobías 12:12-15"
     ],
@@ -191,7 +191,7 @@ window.SN_RESEARCH_PLAN = {
       "Apocalipsis 8:3-4; Hebreos 1:14"
     ]
   },
-  "SN-063": {
+  "SN-087": {
     "complementary": [
       "Eclesiástico 15:11-20"
     ],
@@ -199,7 +199,7 @@ window.SN_RESEARCH_PLAN = {
       "Deuteronomio 30:19; Romanos 9; Santiago 1:13-15"
     ]
   },
-  "SN-033": {
+  "SN-051": {
     "complementary": [
       "Sabiduría 3:1-9"
     ],
@@ -207,7 +207,7 @@ window.SN_RESEARCH_PLAN = {
       "Lucas 16:19-31; Filipenses 1:21-23; Apocalipsis 6:9-11"
     ]
   },
-  "SN-044": {
+  "SN-068": {
     "complementary": [
       "Eclesiástico 28:1-7"
     ],
@@ -215,7 +215,7 @@ window.SN_RESEARCH_PLAN = {
       "Mateo 6:14-15; 18:21-35; Efesios 4:31-32"
     ]
   },
-  "SN-080": {
+  "SN-115": {
     "complementary": [
       "Eclesiástico 3:1-16"
     ],
@@ -223,7 +223,7 @@ window.SN_RESEARCH_PLAN = {
       "Éxodo 20:12; Efesios 6:1-4; Colosenses 3:20-21"
     ]
   },
-  "SN-073": {
+  "SN-106": {
     "complementary": [
       "2 Macabeos 7:28"
     ],
@@ -231,7 +231,7 @@ window.SN_RESEARCH_PLAN = {
       "Génesis 1:1; Juan 1:3; Hebreos 11:3"
     ]
   },
-  "SN-021": {
+  "SN-037": {
     "complementary": [
       "Sabiduría 2:12-20"
     ],
@@ -239,7 +239,7 @@ window.SN_RESEARCH_PLAN = {
       "Isaías 53; Salmos 22; Mateo 27:39-43"
     ]
   },
-  "SN-022": {
+  "SN-038": {
     "complementary": [
       "Sabiduría 2:12-20"
     ],
@@ -247,4 +247,1700 @@ window.SN_RESEARCH_PLAN = {
       "Isaías 53; Salmos 22; Mateo 27:39-43"
     ]
   }
+};
+
+// Matrices de planificación: preguntas subordinadas, no resultados. Los códigos Q se mantienen dentro de cada investigación.
+window.SN_SUBQUESTIONS = {
+  "SN-001": [
+    {
+      "id": "Q01",
+      "question": "¿Qué prohíben las dos cláusulas de Levítico 19:28 y a quiénes se dirigen?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿La referencia a los muertos limita ambas cláusulas o solo la primera?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo se relaciona el precepto con el nuevo pacto?"
+    },
+    {
+      "id": "Q04",
+      "question": "¿Qué papel tienen el motivo, el contenido, el cuidado del cuerpo y la conciencia?"
+    }
+  ],
+  "SN-002": [
+    {
+      "id": "Q01",
+      "question": "¿Qué prendas o prácticas designa Deuteronomio 22:5 en su contexto?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se distingue la intención del texto de los códigos culturales modernos de vestimenta?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué principios de modestia y conducta se aplican hoy?"
+    }
+  ],
+  "SN-003": [
+    {
+      "id": "Q01",
+      "question": "¿Qué usos de los aretes aparecen en varones y mujeres en la Biblia?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué diferencias existen entre adorno, idolatría y ostentación?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Existe una prohibición aplicable según el género?"
+    }
+  ],
+  "SN-004": [
+    {
+      "id": "Q01",
+      "question": "¿Qué cuestionan los pasajes sobre adornos y apariencia?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Se prohíbe el uso de cosméticos o se prioriza la disposición interior?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo valorar modestia, intención y ostentación?"
+    }
+  ],
+  "SN-005": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significan cabello, cobertura y honra en 1 Corintios 11?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué elementos son culturales y cuáles se presentan como principios?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Se establecen longitudes o prohibiciones universales?"
+    }
+  ],
+  "SN-006": [
+    {
+      "id": "Q01",
+      "question": "¿A quién se dirige la prohibición alimentaria de Levítico y Deuteronomio?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se interpretan Marcos 7, Hechos 10 y Romanos 14 en sus contextos?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué diferencia hay entre obligación religiosa, conciencia y decisión alimentaria?"
+    }
+  ],
+  "SN-007": [
+    {
+      "id": "Q01",
+      "question": "¿Qué bebidas y usos se distinguen en los textos bíblicos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué diferencia existe entre consumo, embriaguez y dependencia?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué papel tienen la conciencia, el testimonio y el daño a otros?"
+    }
+  ],
+  "SN-008": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se describen las lenguas en Hechos y 1 Corintios?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué función cumplen la interpretación y la edificación?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué reglas se establecen para su práctica individual y congregacional?"
+    }
+  ],
+  "SN-009": [
+    {
+      "id": "Q01",
+      "question": "¿Qué dones describen las listas bíblicas y cómo se relacionan?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cuál es su finalidad en la comunidad cristiana?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué evidencias sustentan o limitan su continuidad?"
+    }
+  ],
+  "SN-010": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se relacionan conversión, recepción y bautismo del Espíritu Santo?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué enseñan los distintos relatos de Hechos sobre sus manifestaciones?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Las lenguas son señal necesaria, habitual o una manifestación entre otras?"
+    }
+  ],
+  "SN-011": [
+    {
+      "id": "Q01",
+      "question": "¿Qué distingue al profeta y la profecía en ambos Testamentos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué autoridad y continuidad se atribuyen a la profecía después de los apóstoles?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo se examinan las profecías y se distinguen de la autoridad de las Escrituras?"
+    }
+  ],
+  "SN-012": [
+    {
+      "id": "Q01",
+      "question": "¿Qué sentidos tiene el término apóstol en el Nuevo Testamento?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué distingue el apostolado de los Doce y de Pablo de otros enviados?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué fundamentos existen para títulos y funciones apostólicas actuales?"
+    }
+  ],
+  "SN-013": [
+    {
+      "id": "Q01",
+      "question": "¿Qué funciones tienen las señales, sanidades y milagros en la Biblia?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué evidencias se aducen sobre su continuidad?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo discernir afirmaciones de milagros sin equiparar fe con garantía de curación?"
+    }
+  ],
+  "SN-014": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se describen sueños y revelaciones en las Escrituras?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación tienen las revelaciones contemporáneas alegadas con la autoridad bíblica?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué criterios permiten discernirlas?"
+    }
+  ],
+  "SN-015": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significados tienen los términos bíblicos sobre inmoralidad sexual?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación establecen los textos entre intimidad sexual y matrimonio?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo se distinguen mandato, arrepentimiento y aplicación pastoral?"
+    }
+  ],
+  "SN-016": [
+    {
+      "id": "Q01",
+      "question": "¿Qué prácticas describen los pasajes relevantes en sus contextos históricos y lingüísticos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué diferencias existen entre conducta, orientación, identidad y dignidad de las personas?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué argumentos interpretativos y límites se deben examinar sin justificar discriminación o maltrato?"
+    }
+  ],
+  "SN-017": [
+    {
+      "id": "Q01",
+      "question": "¿Existe una prohibición expresa de las apuestas o se evalúan mediante principios?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación guardan azar, codicia, administración y dependencia?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué efectos sobre la persona y los demás deben considerarse?"
+    }
+  ],
+  "SN-018": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre dominio propio y prácticas que esclavizan?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación guardan cuidado corporal, conciencia y responsabilidad hacia otros?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué diferencia existe entre una inferencia bíblica y una valoración sanitaria?"
+    }
+  ],
+  "SN-019": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre no vengarse, defenderse y proteger a terceros?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se distinguen represalia y defensa proporcionada?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites bíblicos existen al justificar el uso de la fuerza?"
+    }
+  ],
+  "SN-020": [
+    {
+      "id": "Q01",
+      "question": "¿Qué fundamento tiene la sujeción a las autoridades?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué límites muestran los casos de desobediencia por fidelidad a Dios?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo distinguir discrepancia personal de una obligación contraria a la voluntad divina?"
+    }
+  ],
+  "SN-021": [
+    {
+      "id": "Q01",
+      "question": "¿Existe una clasificación bíblica de música religiosa y secular?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se valoran letra, finalidad, contexto e influencia?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites imponen libertad, conciencia y edificación?"
+    }
+  ],
+  "SN-022": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre la vida antes del nacimiento y la dignidad humana?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo interpretar los pasajes jurídicos y poéticos relevantes?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué distinciones y límites existen al aplicar principios a situaciones clínicas complejas?"
+    }
+  ],
+  "SN-023": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre paz, compañía y límites relacionales?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo distinguir perdón, reconciliación y convivencia?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué principios orientan la distancia protectora ante daño persistente?"
+    }
+  ],
+  "SN-024": [
+    {
+      "id": "Q01",
+      "question": "¿Qué implica amar al prójimo y a los enemigos en su contexto?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relacionan amor, verdad, justicia y corrección?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites existen al confundir amor con tolerancia del daño?"
+    }
+  ],
+  "SN-025": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los mandatos bíblicos sobre verdad y falsedad?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se interpretan los casos de las parteras y Rahab sin confundir descripción y aprobación?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué tensiones y límites existen entre proteger la vida y decir la verdad?"
+    }
+  ],
+  "SN-026": [
+    {
+      "id": "Q01",
+      "question": "¿Qué requisitos establecen las Escrituras para testimonios y acusaciones?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relacionan imparcialidad, corroboración y debido examen?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué principios protegen a las personas frente a acusaciones falsas?"
+    }
+  ],
+  "SN-027": [
+    {
+      "id": "Q01",
+      "question": "¿Qué clases y destinatarios del diezmo aparecen bajo la Ley?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se entienden los ejemplos anteriores a Moisés y las referencias de Jesús?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué enseña el Nuevo Testamento sobre dar y sostener a la comunidad?"
+    }
+  ],
+  "SN-028": [
+    {
+      "id": "Q01",
+      "question": "¿Cuál es la relación entre los pactos y la Ley de Moisés?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué significa que Cristo cumple la Ley?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué principios, preceptos y obligaciones se aplican a los creyentes bajo el nuevo pacto?"
+    }
+  ],
+  "SN-029": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significado tiene el sábado en la creación y el pacto con Israel?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué evidencias hay sobre el primer día y las reuniones cristianas?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué enseñan los textos sobre descanso, observancia y libertad de conciencia?"
+    }
+  ],
+  "SN-030": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo usan Pablo y Santiago los términos fe, obras y justificación?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación existe entre gracia, obediencia y frutos de la fe?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué afirmaciones pueden conciliarse sin confundir sus contextos?"
+    }
+  ],
+  "SN-031": [
+    {
+      "id": "Q01",
+      "question": "¿Qué prometen los pasajes sobre la seguridad y preservación del creyente?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se interpretan las advertencias de apostasía y perseverancia?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué diferencia hay entre caer en pecado, apartarse y perder la salvación?"
+    }
+  ],
+  "SN-032": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significados y propósitos se atribuyen al bautismo en agua?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación guarda con fe, arrepentimiento y salvación?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué permiten establecer los bautismos familiares acerca de los bebés?"
+    },
+    {
+      "id": "Q04",
+      "question": "¿Qué evidencias existen sobre los modos de bautismo y su validez?"
+    }
+  ],
+  "SN-033": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre la necesidad de Cristo para la salvación?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación guardan revelación general, conciencia y responsabilidad?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué puede afirmarse sobre quienes no recibieron el anuncio del Evangelio?"
+    }
+  ],
+  "SN-034": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significa nacer de nuevo en el diálogo de Juan 3?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se interpretan agua y Espíritu a la luz del contexto bíblico?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué relación guardan regeneración, fe y bautismo?"
+    }
+  ],
+  "SN-035": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se usan expiación, justicia, limosna y liberación de la muerte en el canon protestante?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación guardan gracia, perdón y obras de misericordia?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué diferencia hay entre consecuencias de una conducta y expiación del pecado?"
+    },
+    {
+      "id": "Q04",
+      "question": "¿Qué plantea la lectura complementaria y qué respaldo encuentra exclusivamente en los 66 libros?"
+    }
+  ],
+  "SN-036": [
+    {
+      "id": "Q01",
+      "question": "¿Qué ejemplos bíblicos muestran tensión entre preservación de la vida y observancia religiosa?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo interpreta Jesús la misericordia y la finalidad de la norma?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites existen al inferir excepciones a partir de casos particulares?"
+    }
+  ],
+  "SN-037": [
+    {
+      "id": "Q01",
+      "question": "¿Qué relación textual tiene el clamor de Jesús con el Salmo 22?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué expresa el pasaje sobre el sufrimiento de Cristo?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Puede inferirse una separación entre el Padre y el Hijo?"
+    }
+  ],
+  "SN-038": [
+    {
+      "id": "Q01",
+      "question": "¿Qué textos presentan la humanidad y la divinidad de Jesús?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relacionan sus acciones, limitaciones y atributos?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué conclusiones cristológicas permiten y cuáles requieren formulación doctrinal?"
+    }
+  ],
+  "SN-039": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan las Escrituras acerca de la unidad de Dios?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se presentan el Padre, el Hijo y el Espíritu Santo y sus relaciones?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué distingue las afirmaciones bíblicas de la formulación teológica posterior?"
+    },
+    {
+      "id": "Q04",
+      "question": "¿Qué argumentos y límites tienen las interpretaciones alternativas?"
+    }
+  ],
+  "SN-040": [
+    {
+      "id": "Q01",
+      "question": "¿Qué acciones y atributos se atribuyen al Espíritu Santo?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué textos sustentan o cuestionan su personalidad y divinidad?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo se distingue su relación con el Padre y el Hijo?"
+    }
+  ],
+  "SN-041": [
+    {
+      "id": "Q01",
+      "question": "¿Qué diferencias existen entre nombres propios, títulos y atributos divinos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué significan YHWH, Elohim y Adonai en sus contextos?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites permiten establecer los datos textuales sobre pronunciación y traducción?"
+    }
+  ],
+  "SN-042": [
+    {
+      "id": "Q01",
+      "question": "¿Qué afirma Marcos 13:32 en su contexto escatológico?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relaciona el desconocimiento con la humanidad de Jesús?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué interpretaciones son compatibles con los demás textos cristológicos?"
+    }
+  ],
+  "SN-043": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significan las expresiones bíblicas sobre arrepentimiento divino?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relacionan con textos sobre fidelidad e inmutabilidad de Dios?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué distinción existe entre lenguaje narrativo, cambio de trato y naturaleza divina?"
+    }
+  ],
+  "SN-044": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significan unigénito y primogénito en sus contextos lingüísticos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relacionan con la preexistencia y la supremacía de Cristo?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué interpretaciones son compatibles con la totalidad del testimonio cristológico?"
+    }
+  ],
+  "SN-045": [
+    {
+      "id": "Q01",
+      "question": "¿Qué responsabilidades y requisitos se establecen para los líderes?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué alcance tiene la obediencia a los dirigentes?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites existen frente al abuso, la falsa enseñanza y el control indebido?"
+    }
+  ],
+  "SN-046": [
+    {
+      "id": "Q01",
+      "question": "¿Qué funciones desempeñaron las mujeres en las comunidades bíblicas?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se interpretan las restricciones de 1 Timoteo 2 y 1 Corintios 14?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué diferencias existen entre dones, enseñanza, liderazgo y oficio eclesial?"
+    }
+  ],
+  "SN-047": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre la reunión de creyentes?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿La exhortación a congregarse implica pertenencia institucional específica?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo considerar impedimentos, responsabilidad comunitaria y libertad de conciencia?"
+    }
+  ],
+  "SN-048": [
+    {
+      "id": "Q01",
+      "question": "¿Qué permiten o restringen los textos bíblicos sobre divorcio?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué significan las excepciones de Mateo y cuál es su alcance?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo se entiende el abandono de un cónyuge no creyente?"
+    },
+    {
+      "id": "Q04",
+      "question": "¿Qué principios orientan la separación protectora ante violencia o abuso?"
+    },
+    {
+      "id": "Q05",
+      "question": "¿Cuándo puede considerarse un nuevo matrimonio y cómo se diferencia de la separación?"
+    }
+  ],
+  "SN-049": [
+    {
+      "id": "Q01",
+      "question": "¿Qué distingue imagen, representación, veneración, culto y adoración?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué prohíben los mandamientos y qué ejemplos de imágenes autorizadas aparecen?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Por qué se destruyó la serpiente de bronce?"
+    },
+    {
+      "id": "Q04",
+      "question": "¿Qué criterios permiten evaluar el uso religioso de imágenes?"
+    }
+  ],
+  "SN-050": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significados tiene prosperidad en las promesas bíblicas?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relacionan la bendición y el sufrimiento de los creyentes?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué enseñanzas se dan sobre riqueza, generosidad y motivaciones?"
+    }
+  ],
+  "SN-051": [
+    {
+      "id": "Q01",
+      "question": "¿Qué describen los textos sobre muerte, estado intermedio y resurrección?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué evidencias existen sobre conciencia o descanso de los muertos?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites tienen los relatos y las imágenes escatológicas?"
+    }
+  ],
+  "SN-052": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significan Seol, Hades, Gehena y lago de fuego en contexto?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué textos describen juicio y castigo final?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué argumentos sostienen las interpretaciones sobre duración y naturaleza del castigo?"
+    }
+  ],
+  "SN-053": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los pasajes sobre el encuentro con Cristo y su venida?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relacionan tribulación, resurrección y reunión de los creyentes?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué fundamentos y límites tienen las distintas cronologías?"
+    }
+  ],
+  "SN-054": [
+    {
+      "id": "Q01",
+      "question": "¿En qué situación pronunció Jesús la advertencia sobre blasfemia contra el Espíritu?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se distingue del pecado, la duda y el arrepentimiento ordinarios?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué se puede afirmar sobre su alcance sin producir conclusiones infundadas?"
+    }
+  ],
+  "SN-055": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los pasajes sobre elegir cónyuge y compartir la fe?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se diferencia contraer matrimonio de permanecer en un matrimonio existente?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué alcance tiene la expresión yugo desigual?"
+    }
+  ],
+  "SN-056": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se relaciona la sujeción con el amor, el servicio y la responsabilidad mutua?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué alcance tienen las exhortaciones dentro del contexto matrimonial?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites existen ante violencia, abuso o control indebido?"
+    }
+  ],
+  "SN-057": [
+    {
+      "id": "Q01",
+      "question": "¿A quiénes se dirige el mandato de fructificar y multiplicarse?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué enseñan los textos sobre hijos, matrimonio y soltería?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Puede inferirse una obligación universal para cada matrimonio?"
+    }
+  ],
+  "SN-058": [
+    {
+      "id": "Q01",
+      "question": "¿Qué relación tienen procreación, responsabilidad y vida conyugal en la Biblia?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué significa la conducta de Onán en su contexto?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué aspectos de métodos modernos quedan sin determinación bíblica expresa?"
+    }
+  ],
+  "SN-059": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significan vara, disciplina y corrección en su contexto sapiencial?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué límites establecen las obligaciones de los padres?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo distinguir formación, corrección y violencia sin legitimar el maltrato?"
+    }
+  ],
+  "SN-060": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre oración, acuerdo y responsabilidad matrimonial?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Existe un mandato explícito de orar conjuntamente?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué lugar tiene la práctica voluntaria sin convertir la lectura complementaria en norma?"
+    }
+  ],
+  "SN-061": [
+    {
+      "id": "Q01",
+      "question": "¿Qué afirma la Escritura acerca de su inspiración y autoridad?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relacionan inspiración y participación de los autores humanos?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué distingue inspiración, transmisión, traducción e interpretación?"
+    }
+  ],
+  "SN-062": [
+    {
+      "id": "Q01",
+      "question": "¿Qué testimonios bíblicos existen sobre el reconocimiento de escritos sagrados?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué acontecimientos y criterios históricos documentan la formación del canon?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué aspectos no pueden determinarse solo con los 66 libros?"
+    }
+  ],
+  "SN-063": [
+    {
+      "id": "Q01",
+      "question": "¿Qué libros y criterios distinguen ambos catálogos históricos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué evidencias bíblicas e históricas se invocan para la delimitación del canon?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo se consultan las lecturas complementarias sin atribuirles autoridad normativa en SN?"
+    }
+  ],
+  "SN-064": [
+    {
+      "id": "Q01",
+      "question": "¿Qué son el Textus Receptus y las ediciones críticas?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué testimonios manuscritos y criterios editoriales emplean?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué diferencias afectan la traducción o interpretación de pasajes concretos?"
+    }
+  ],
+  "SN-065": [
+    {
+      "id": "Q01",
+      "question": "¿Qué testimonios textuales existen para los pasajes seleccionados?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo valorar variantes, omisiones y adiciones sin partir de una conclusión previa?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué efectos tienen las diferencias sobre la interpretación y la doctrina?"
+    }
+  ],
+  "SN-066": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se relacionan equivalencia formal y funcional con el sentido del original?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué papel tienen contexto, sintaxis y campo semántico?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo distinguir una decisión de traducción de una conclusión doctrinal?"
+    }
+  ],
+  "SN-067": [
+    {
+      "id": "Q01",
+      "question": "¿Qué rasgos atribuye el Nuevo Testamento a la Iglesia de Cristo?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué significa la continuidad apostólica y cómo se interpreta?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué fuentes históricas explican catolicidad, Iglesia romana, ortodoxia y protestantismo?"
+    },
+    {
+      "id": "Q04",
+      "question": "¿Qué puede afirmarse bíblicamente sobre la identidad eclesial sin confundir historia con autoridad normativa?"
+    }
+  ],
+  "SN-068": [
+    {
+      "id": "Q01",
+      "question": "¿Qué implica perdonar y qué no implica necesariamente?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación guardan arrepentimiento, reconciliación y restitución?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo distinguir memoria, reproche, confianza y límites protectores?"
+    }
+  ],
+  "SN-069": [
+    {
+      "id": "Q01",
+      "question": "¿Qué diferencia existe entre mediación, intercesión e invocación?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué afirma la Biblia acerca de la mediación de Cristo y la oración entre creyentes?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué fundamentos se invocan sobre intercesión o invocación de fallecidos y seres celestiales?"
+    }
+  ],
+  "SN-070": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos bíblicos sobre la identidad y papel de María?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué fundamentos y límites tienen sus títulos, veneración e intercesión?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué evidencias se aducen para virginidad perpetua, Inmaculada Concepción y Asunción?"
+    },
+    {
+      "id": "Q04",
+      "question": "¿Qué parte pertenece al texto bíblico y qué parte a la tradición doctrinal?"
+    }
+  ],
+  "SN-071": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significan las palabras de institución de la Cena en su contexto?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relacionan memorial, comunión y presencia de Cristo?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué evidencias y objeciones tienen las interpretaciones sacramentales y memoriales?"
+    }
+  ],
+  "SN-072": [
+    {
+      "id": "Q01",
+      "question": "¿Qué principios bíblicos invocaron las corrientes de la Reforma?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué antecedentes y acontecimientos históricos explican el surgimiento del protestantismo?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué afirmaciones requieren documentación histórica y no pueden deducirse solo de la Biblia?"
+    }
+  ],
+  "SN-073": [
+    {
+      "id": "Q01",
+      "question": "¿Qué funciones y autoridad se atribuyen a Pedro en los textos bíblicos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se interpreta Mateo 16 en relación con otros pasajes?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué distingue sucesión apostólica, primacía y papado en las evidencias bíblicas e históricas?"
+    }
+  ],
+  "SN-074": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñanzas bíblicas son pertinentes para la unidad y las divisiones de la Iglesia?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué diferencias doctrinales, jurisdiccionales e históricas explican las separaciones?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué puede establecerse desde las Escrituras y qué exige fuentes históricas?"
+    }
+  ],
+  "SN-075": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se usan los términos relativos a los discípulos y la Iglesia en el Nuevo Testamento?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué significados históricos tienen las denominaciones contemporáneas?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué diferencias doctrinales son pertinentes sin equiparar nombre con identidad cristiana?"
+    }
+  ],
+  "SN-076": [
+    {
+      "id": "Q01",
+      "question": "¿Qué autoridad atribuyen los textos a la Escritura y la enseñanza apostólica?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué diferencia existe entre tradición apostólica y tradiciones posteriores?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo se fundamentan y delimitan las distintas posiciones sobre autoridad?"
+    }
+  ],
+  "SN-077": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los pasajes sobre confesar pecados ante Dios y otras personas?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué alcance tienen las declaraciones sobre perdón y autoridad eclesial?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué evidencia existe sobre la necesidad de confesión sacramental?"
+    }
+  ],
+  "SN-078": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos canónicos sobre muerte, juicio y purificación?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué fundamentos bíblicos se invocan a favor y en contra del purgatorio?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué aporta la lectura histórica complementaria sin conferirle autoridad normativa?"
+    }
+  ],
+  "SN-079": [
+    {
+      "id": "Q01",
+      "question": "¿Qué textos se invocan para sostener o limitar la oración por fallecidos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué enseñan sobre el destino tras la muerte y la eficacia de la oración?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué distingue el testimonio de lecturas complementarias de una conclusión canónica?"
+    }
+  ],
+  "SN-080": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significan santo, santidad y santificación en los textos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relacionan la condición del creyente y su transformación progresiva?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué distingue la santidad bíblica de los títulos confesionales?"
+    }
+  ],
+  "SN-081": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan Jesús y Pablo sobre matrimonio y soltería?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué requisitos se presentan para quienes ejercen ministerios?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Existe mandato universal de celibato o una vocación o disciplina particular?"
+    }
+  ],
+  "SN-082": [
+    {
+      "id": "Q01",
+      "question": "¿Qué se relata bíblicamente sobre el nacimiento, muerte y resurrección de Jesús?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Existe mandato de celebrar fechas específicas?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo distinguir principios bíblicos de orígenes y prácticas históricas?"
+    }
+  ],
+  "SN-083": [
+    {
+      "id": "Q01",
+      "question": "¿Qué propósitos y modalidades de ayuno aparecen en la Biblia?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué enseñanzas establece Jesús sobre sus motivos y práctica?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué diferencia hay entre mandato, disciplina voluntaria y usos inadecuados?"
+    }
+  ],
+  "SN-084": [
+    {
+      "id": "Q01",
+      "question": "¿Qué consecuencias atribuyen Génesis y Romanos a la desobediencia de Adán?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación guardan pecado, culpa, muerte y responsabilidad individual?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué fundamentos y límites tienen las interpretaciones de la transmisión del pecado?"
+    }
+  ],
+  "SN-085": [
+    {
+      "id": "Q01",
+      "question": "¿Qué distinciones hace la Biblia entre pecados y sus consecuencias?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se interpreta el pecado de muerte de 1 Juan 5?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué fundamento tienen las categorías teológicas de pecados mortales y veniales?"
+    }
+  ],
+  "SN-086": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se distingue un acto de pecado de una práctica persistente?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué papel tienen arrepentimiento, gracia y transformación?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué relación guardan las exhortaciones a no pecar con las promesas de perdón?"
+    }
+  ],
+  "SN-087": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre la iniciativa divina y la elección?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué responsabilidad y capacidad de respuesta se atribuyen al ser humano?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo valoran las distintas interpretaciones los textos de advertencia y promesa?"
+    }
+  ],
+  "SN-088": [
+    {
+      "id": "Q01",
+      "question": "¿Qué formas de juicio condena Jesús y cuáles admite el discernimiento bíblico?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se practica la corrección con humildad y responsabilidad?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites existen frente a la condena, hipocresía y daño?"
+    }
+  ],
+  "SN-089": [
+    {
+      "id": "Q01",
+      "question": "¿Qué usos de danza y celebración aparecen en las Escrituras?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué elementos de una fiesta se consideran moralmente relevantes?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo se aplican libertad, conciencia, dominio propio y amor al prójimo?"
+    }
+  ],
+  "SN-090": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significan escuchar y responder a la oración en los textos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo interpretar los casos de personas ajenas a la comunidad creyente?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites tienen las afirmaciones universales sobre la respuesta divina?"
+    }
+  ],
+  "SN-091": [
+    {
+      "id": "Q01",
+      "question": "¿Qué condiciones y finalidades atribuyen los textos a la oración?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué muestran los ejemplos de respuestas diferentes a lo solicitado?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites existen al atribuir una oración no respondida a falta de fe?"
+    }
+  ],
+  "SN-092": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se distinguen prueba, tentación y origen del pecado?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué finalidad tienen las pruebas en los relatos y exhortaciones?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué se afirma acerca de la responsabilidad humana y la ayuda divina?"
+    }
+  ],
+  "SN-093": [
+    {
+      "id": "Q01",
+      "question": "¿Qué formas de duda se presentan en los relatos bíblicos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo responden Jesús y los autores bíblicos a la duda?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué diferencia hay entre una pregunta sincera, incredulidad y falta de confianza?"
+    }
+  ],
+  "SN-094": [
+    {
+      "id": "Q01",
+      "question": "¿Qué relación guardan fe, sentimientos y confianza en las Escrituras?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué enseñan los ejemplos de ausencia de consuelo o aflicción?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Puede exigirse una sensación como prueba de la presencia divina?"
+    }
+  ],
+  "SN-095": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significan imagen y semejanza en Génesis y los textos posteriores?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación tienen con dignidad y vocación humanas?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo se presenta la restauración de la imagen en Cristo?"
+    }
+  ],
+  "SN-096": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se emplean cuerpo, alma y espíritu en los textos originales?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué fundamentos se invocan para las perspectivas dicotómica y tricotómica?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites tiene convertir expresiones funcionales en una clasificación ontológica?"
+    }
+  ],
+  "SN-097": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre misericordia y arrepentimiento?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué advertencias existen frente al aplazamiento deliberado?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué parte de la cuestión puede responderse sin atribuir autoridad a la lectura complementaria?"
+    }
+  ],
+  "SN-098": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre fidelidad ante persecución?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se distinguen sufrimiento por la fe y exposición innecesaria al peligro?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué evidencias y límites ofrece el canon sobre perseverancia y esperanza?"
+    }
+  ],
+  "SN-099": [
+    {
+      "id": "Q01",
+      "question": "¿Qué designan Satanás y diablo en sus contextos bíblicos?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué dicen Isaías 14 y Ezequiel 28 acerca de sus destinatarios originales?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué evidencia existe para identificar a Lucifer con Satanás y reconstruir su origen?"
+    }
+  ],
+  "SN-100": [
+    {
+      "id": "Q01",
+      "question": "¿Qué funciones atribuyen los textos a los ángeles y otros seres celestiales?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué distinciones permiten establecer ángeles, arcángeles, querubines y serafines?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites existen al formular jerarquías e intercesión angelical?"
+    }
+  ],
+  "SN-101": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significan hijos de Dios y nefilim en el contexto de Génesis 6?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué argumentos bíblicos sostienen las principales identificaciones?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué elementos permanecen indeterminados?"
+    }
+  ],
+  "SN-102": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se describen posesión, opresión y conflicto espiritual en la Biblia?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué evidencias se invocan sobre la situación del creyente?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites tiene el discernimiento espiritual ante síntomas que requieren atención sanitaria?"
+    }
+  ],
+  "SN-103": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre consecuencias intergeneracionales y responsabilidad individual?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación existe entre redención y liberación?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué respaldo tienen las prácticas contemporáneas denominadas liberación generacional?"
+    }
+  ],
+  "SN-104": [
+    {
+      "id": "Q01",
+      "question": "¿Qué respuestas ofrecen los textos al sufrimiento y al mal?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación guardan responsabilidad humana, providencia y esperanza?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites tienen las explicaciones sobre la causa de un sufrimiento particular?"
+    }
+  ],
+  "SN-105": [
+    {
+      "id": "Q01",
+      "question": "¿Qué ejemplos concretos de dificultades textuales y narrativas deben examinarse?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué explicaciones permiten género, contexto, perspectiva y transmisión?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cuándo corresponde reconocer una dificultad sin resolución suficiente?"
+    }
+  ],
+  "SN-106": [
+    {
+      "id": "Q01",
+      "question": "¿Qué afirman los relatos de creación sobre Dios, el mundo y la humanidad?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué interpretaciones del género y la secuencia se sustentan en el texto?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué cuestiones requieren evidencia científica o filosófica externa y cuáles son los límites bíblicos?"
+    }
+  ],
+  "SN-107": [
+    {
+      "id": "Q01",
+      "question": "¿Qué presentan los textos bíblicos sobre Abraham, pacto y conocimiento de Dios?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué diferencias doctrinales son relevantes para la comparación?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué aspectos históricos y religiosos requieren fuentes externas?"
+    }
+  ],
+  "SN-108": [
+    {
+      "id": "Q01",
+      "question": "¿Qué testimonios presentan los textos bíblicos sobre Jesús y su resurrección?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué distinción existe entre testimonio, afirmación de fe y evidencia histórica?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué evidencias documentales externas son pertinentes y qué límites tienen?"
+    }
+  ],
+  "SN-109": [
+    {
+      "id": "Q01",
+      "question": "¿Qué relación presentan las Escrituras entre fe, testimonio y conocimiento?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué lugar tiene el examen de evidencias en la respuesta creyente?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites tienen la razón y la evidencia histórica para establecer afirmaciones teológicas?"
+    }
+  ],
+  "SN-110": [
+    {
+      "id": "Q01",
+      "question": "¿Qué relatos relacionan o desvinculan enfermedad y pecado personal?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué otras causas y perspectivas aparecen en los textos?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites existen para juzgar espiritualmente a una persona por su enfermedad?"
+    }
+  ],
+  "SN-111": [
+    {
+      "id": "Q01",
+      "question": "¿Qué revelan los textos acerca de Dios mediante la creación?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué límites establecen sobre conocimiento de Dios y salvación?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Cómo se distingue revelación general de revelación especial?"
+    }
+  ],
+  "SN-112": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo se interpreta el milenio en Apocalipsis 20 y su contexto?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación guardan resurrección, reinado y juicio?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué evidencias y límites tienen las posiciones premilenial, amilenial y posmilenial?"
+    }
+  ],
+  "SN-113": [
+    {
+      "id": "Q01",
+      "question": "¿Cómo utiliza el Nuevo Testamento el término anticristo?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación puede establecerse con otros personajes o imágenes escatológicas?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites existen para identificarlo con personas o acontecimientos específicos?"
+    }
+  ],
+  "SN-114": [
+    {
+      "id": "Q01",
+      "question": "¿Qué enseñan los textos sobre los niños, la responsabilidad y el reino de Dios?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué relación tienen bautismo, fe y salvación en estos casos?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué puede afirmarse y qué queda indeterminado sobre niños fallecidos?"
+    }
+  ],
+  "SN-115": [
+    {
+      "id": "Q01",
+      "question": "¿Qué significa honrar y obedecer a los padres y cuál es el alcance de cada mandato?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué responsabilidades tienen los padres y qué significa no provocar a ira?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites se aplican ante violencia, abuso o conductas perjudiciales?"
+    },
+    {
+      "id": "Q04",
+      "question": "¿Cómo distinguir honra, convivencia, reconciliación, confianza y protección?"
+    }
+  ],
+  "SN-116": [
+    {
+      "id": "Q01",
+      "question": "¿Qué función tienen la marca y el número en Apocalipsis 13?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Cómo se relacionan con adoración, lealtad y poder económico?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites tienen las identificaciones históricas o tecnológicas particulares?"
+    }
+  ],
+  "SN-117": [
+    {
+      "id": "Q01",
+      "question": "¿Qué indicios de reconocimiento personal aparecen en relatos y enseñanzas bíblicas?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué diferencias existen entre estado intermedio y resurrección final?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué se puede inferir y qué no se puede garantizar sobre el reconocimiento futuro?"
+    }
+  ],
+  "SN-118": [
+    {
+      "id": "Q01",
+      "question": "¿Qué responde Jesús a la pregunta de los saduceos sobre el matrimonio?"
+    },
+    {
+      "id": "Q02",
+      "question": "¿Qué diferencia existe entre las relaciones presentes y las condiciones de la resurrección?"
+    },
+    {
+      "id": "Q03",
+      "question": "¿Qué límites tiene inferir de estos pasajes otros detalles de la vida futura?"
+    }
+  ]
 };
