@@ -1,7 +1,553 @@
 // Contenido editorial de las investigaciones, organizado por identificador.
 // Incorporar únicamente contenido investigado, con sus fuentes y estado real.
 // Ejemplo de formato: "SN-001": {status:"draft",sections:{answer:"Texto...",sources:"Referencias..."}}
-window.SN_STUDIES = {};
+window.SN_STUDIES = {
+  "SN-001": {
+    "status": "draft",
+    "revisedAt": "2026-11-29",
+    "blocks": {
+      "answer": [
+        {
+          "kind": "text",
+          "label": "Respuesta provisional de esta unidad",
+          "text": "Levítico 19:28 presenta dos prohibiciones: la primera se refiere a las sajaduras corporales realizadas por un muerto; la segunda, a marcas o inscripciones realizadas sobre el cuerpo. El texto hebreo, la Septuaginta y la Vulgata conservan esta distinción, aunque describen la segunda práctica con vocabulario diferente. Los materiales reunidos todavía no permiten determinar con certeza la finalidad histórica de esa segunda marca ni establecer su aplicación a todas las modalidades de tatuaje contemporáneo. Esta unidad, por tanto, no ofrece aún una respuesta definitiva a la pregunta general de SN-001."
+        }
+      ],
+      "concepts": [
+        {
+          "kind": "table",
+          "label": "Distinciones conceptuales iniciales",
+          "headers": [
+            "Concepto",
+            "Uso en esta unidad",
+            "Límite"
+          ],
+          "rows": [
+            [
+              "Sajadura o incisión",
+              "Corte o herida corporal. En el hebreo se relaciona con שֶׂרֶט (H8296); la Septuaginta usa ἐντομίδας y la Vulgata incidetis.",
+              "La primera cláusula la vincula expresamente con un muerto."
+            ],
+            [
+              "Marca o inscripción corporal",
+              "La combinación כְּתֹבֶת קַעֲקַע (H3793 y H7085) se traduce en distintas versiones como tatuaje o marca. La Septuaginta usa γράμματα στικτά y la Vulgata figuras y stigmata.",
+              "La técnica y la finalidad exactas no se determinan únicamente por una equivalencia léxica."
+            ],
+            [
+              "Tatuaje contemporáneo",
+              "Práctica actual de introducir pigmento o producir una marca persistente en la piel.",
+              "No se presupone que todas sus formas, motivos y contextos sean idénticos a la práctica antigua descrita en Levítico."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Criterio de delimitación",
+          "text": "En el estudio se diferenciará el significado de las expresiones antiguas, la práctica histórica a la que pudieron referirse y la evaluación de los tatuajes actuales. Una traducción moderna mediante la palabra «tatuaje» no resuelve por sí sola la equivalencia histórica ni la aplicación teológica."
+        }
+      ],
+      "biblical": [
+        {
+          "kind": "text",
+          "label": "Pasaje principal",
+          "text": "Levítico 19:28 es el único versículo que constituye el objeto directo de esta primera unidad. Sus dos cláusulas se examinan por separado para no atribuir automáticamente a la segunda todos los elementos expresados en la primera."
+        },
+        {
+          "kind": "table",
+          "label": "Delimitación bíblica de la unidad",
+          "headers": [
+            "Texto",
+            "Función en la investigación",
+            "Estado"
+          ],
+          "rows": [
+            [
+              "Levítico 19:28",
+              "Pasaje principal: sajaduras por un muerto y marcas o inscripciones corporales.",
+              "Analizado de forma textual y lingüística preliminar."
+            ],
+            [
+              "Levítico 19:26-27 y 29-31",
+              "Contexto literario inmediato consultado para observar la secuencia de disposiciones del capítulo.",
+              "Contexto de lectura; estos versículos no se presentan como análisis exegéticos individuales."
+            ],
+            [
+              "Levítico 21:5; Deuteronomio 14:1; 1 Reyes 18:28",
+              "Pasajes señalados por las notas de estudio como referencias relacionadas con cortes corporales y prácticas de duelo o adoración.",
+              "Pendientes de análisis individual en unidades posteriores."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Referencias cruzadas del mapa",
+          "text": "Las conexiones de SN-001 que ya figuran en el mapa de Scriptura Nexus conservan el estado «preliminary». No se consideran resultados exegéticos ni se contabilizan como versículos analizados hasta que cada pasaje sea estudiado. La presente unidad registra como abordado únicamente Levítico 19:28."
+        }
+      ],
+      "linguistic": [
+        {
+          "kind": "text",
+          "label": "Texto hebreo masorético",
+          "text": "וְשֶׂרֶט לָנֶפֶשׁ לֹא תִתְּנוּ בִּבְשַׂרְכֶם וּכְתֹבֶת קַעֲקַע לֹא תִתְּנוּ בָּכֶם אֲנִי יְהוָה"
+        },
+        {
+          "kind": "text",
+          "label": "Septuaginta (texto griego recibido)",
+          "text": "καὶ ἐντομίδας ἐπὶ ψυχῇ οὐ ποιήσετε ἐν τῷ σώματι ὑμῶν καὶ γράμματα στικτὰ οὐ ποιήσετε ἐν ὑμῖν· ἐγώ εἰμι κύριος ὁ θεὸς ὑμῶν"
+        },
+        {
+          "kind": "text",
+          "label": "Vulgata (texto latino recibido)",
+          "text": "et super mortuo non incidetis carnem vestram neque figuras aliquas et stigmata facietis vobis ego Dominus"
+        },
+        {
+          "kind": "table",
+          "label": "Términos hebreos identificados en Logos",
+          "headers": [
+            "Forma hebrea",
+            "Transliteración",
+            "Identificador",
+            "Información léxica recibida"
+          ],
+          "rows": [
+            [
+              "שֶׂרֶט",
+              "śereṭ",
+              "Strong H8296",
+              "Corte, sajadura o herida."
+            ],
+            [
+              "נֶפֶשׁ",
+              "nepeš",
+              "Strong H5315",
+              "Persona o vida; en esta construcción, referencia a un muerto."
+            ],
+            [
+              "בָּשָׂר",
+              "bāśār",
+              "Strong H1320",
+              "Carne o cuerpo."
+            ],
+            [
+              "כְּתֹבֶת",
+              "kətōḇeṯ",
+              "Strong H3793",
+              "Escritura, marca o signo impreso. Strong la relaciona con una carta u otra marca impresa en la piel; BDB la describe como escritura o señal de impresión."
+            ],
+            [
+              "קַעֲקַע",
+              "qaʿăqaʿ",
+              "Strong H7085",
+              "Strong: incisión o desgarro, señal. BDB: incisión, impresión o tatuaje. DSpOANT: incisión."
+            ],
+            [
+              "נָתַן",
+              "nāṯan",
+              "Strong H5414",
+              "Dar, poner o colocar."
+            ],
+            [
+              "לֹא",
+              "lōʾ",
+              "Strong H3808",
+              "Negación."
+            ],
+            [
+              "יְהוָה",
+              "YHWH",
+              "Strong H3068",
+              "Nombre divino."
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "label": "Expresiones griegas de la Septuaginta",
+          "headers": [
+            "Forma",
+            "Etiqueta morfológica visible en Logos",
+            "Observación inicial"
+          ],
+          "rows": [
+            [
+              "ἐντομίδας",
+              "N-APF",
+              "Sustantivo acusativo plural femenino; relacionado con incisiones o cortes."
+            ],
+            [
+              "ἐπὶ ψυχῇ",
+              "PREP + N-DSF",
+              "Expresión de la primera cláusula vinculada con la persona fallecida."
+            ],
+            [
+              "οὐ ποιήσετε",
+              "ADV + V-FAI-2P",
+              "Negación y verbo en futuro activo indicativo, segunda persona plural; aparece en las dos prohibiciones."
+            ],
+            [
+              "γράμματα",
+              "N-APN",
+              "Sustantivo acusativo plural neutro: letras, escritos o inscripciones."
+            ],
+            [
+              "στικτά",
+              "A-APN",
+              "Adjetivo acusativo plural neutro que califica a γράμματα; se relaciona con marcas o punzamientos."
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "label": "Correspondencias entre las versiones",
+          "headers": [
+            "Elemento",
+            "Hebreo",
+            "Septuaginta",
+            "Vulgata"
+          ],
+          "rows": [
+            [
+              "Primera acción",
+              "שֶׂרֶט (sajadura/corte)",
+              "ἐντομίδας (incisiones)",
+              "incidetis (haréis incisiones)"
+            ],
+            [
+              "Referencia al muerto",
+              "לָנֶפֶשׁ",
+              "ἐπὶ ψυχῇ",
+              "super mortuo"
+            ],
+            [
+              "Segunda acción",
+              "כְּתֹבֶת קַעֲקַע",
+              "γράμματα στικτά",
+              "figuras aliquas et stigmata"
+            ],
+            [
+              "Estructura prohibitiva",
+              "לֹא תִתְּנוּ, repetido",
+              "οὐ ποιήσετε, repetido",
+              "non incidetis; neque ... facietis"
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Observación morfosintáctica",
+          "text": "El hebreo repite la construcción negativa לֹא תִתְּנוּ en las dos cláusulas. La Septuaginta también repite οὐ ποιήσετε. En las tres tradiciones textuales, la referencia al muerto aparece asociada expresamente con la primera acción; no se vuelve a expresar de manera explícita junto a la segunda. Este dato exige examinar el alcance contextual de la prohibición, pero no basta por sí solo para resolverlo."
+        },
+        {
+          "kind": "text",
+          "label": "Límites del análisis lingüístico",
+          "text": "El interlineal de Logos muestra los términos, lemas, identificadores y etiquetas morfológicas aquí consignados. La edición exacta de la Septuaginta y de la Vulgata todavía no ha sido identificada. También queda pendiente confirmar la versión española usada como texto de superficie en la captura del interlineal. La captura de la nota explicativa sí fue identificada por el usuario como perteneciente a la Biblia de Estudio NBLA."
+        }
+      ],
+      "historical": [
+        {
+          "kind": "text",
+          "label": "Nota de la Biblia de Estudio NBLA",
+          "text": "La nota recibida explica que las sajaduras corporales constituían una costumbre cananea relacionada con el luto y la adoración, y señala Levítico 21:5, Deuteronomio 14:1 y 1 Reyes 18:28 como pasajes relacionados. La nota concluye que Israel no debía imitar esa práctica. En la captura compartida, esta explicación se refiere directamente a las sajaduras; no desarrolla por separado el origen ni la finalidad de la segunda cláusula sobre las marcas corporales."
+        },
+        {
+          "kind": "table",
+          "label": "Explicaciones históricas reportadas por David Guzik",
+          "headers": [
+            "Autor citado en el comentario",
+            "Propuesta que el comentario le atribuye",
+            "Estado de verificación"
+          ],
+          "rows": [
+            [
+              "Peter-Contesse",
+              "Interpreta las sajaduras profundas durante el duelo como una práctica destinada a proporcionar la sangre de la vida al espíritu del fallecido.",
+              "Cita indirecta reproducida por Guzik; obra y pasaje originales pendientes de localizar."
+            ],
+            [
+              "Rooker",
+              "Propone que el tatuaje indicaba que la persona era esclava de una divinidad determinada.",
+              "Cita indirecta reproducida por Guzik; obra y pasaje originales pendientes de localizar."
+            ],
+            [
+              "Clarke",
+              "Menciona marcas corporales realizadas en honor de diferentes ídolos.",
+              "Cita indirecta reproducida por Guzik; obra y pasaje originales pendientes de localizar."
+            ],
+            [
+              "Poole",
+              "Relaciona las modificaciones del cabello y la barba con prácticas de adoración y duelo.",
+              "Aporte contextual sobre Levítico 19:27; no demuestra directamente el uso de tatuajes."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Alcance de las explicaciones históricas",
+          "text": "David Guzik agrupa las sajaduras y los tatuajes dentro de prácticas paganas de duelo. También presenta la posibilidad de que las marcas expresaran pertenencia a una divinidad. Estas explicaciones deben mantenerse como propuestas atribuidas a sus respectivos autores, no como hechos históricos ya demostrados. El material disponible todavía no contiene testimonios históricos primarios ni un examen independiente de las fuentes citadas."
+        },
+        {
+          "kind": "text",
+          "label": "Aplicación contemporánea del comentarista",
+          "text": "Guzik propone valorar las asociaciones culturales y la percepción social de determinadas marcas, adornos o prácticas corporales. Esta es una aplicación pastoral del comentarista. No equivale al significado lingüístico del hebreo ni constituye todavía la conclusión hermenéutica de Scriptura Nexus."
+        }
+      ],
+      "exegesis": [
+        {
+          "kind": "table",
+          "label": "Estructura de las dos cláusulas",
+          "headers": [
+            "Unidad",
+            "Expresión hebrea",
+            "Contenido",
+            "Observación textual"
+          ],
+          "rows": [
+            [
+              "Primera cláusula",
+              "וְשֶׂרֶט לָנֶפֶשׁ לֹא תִתְּנוּ בִּבְשַׂרְכֶם",
+              "Prohibición de realizar sajaduras en el cuerpo por un muerto.",
+              "La referencia funeraria aparece expresamente en esta cláusula."
+            ],
+            [
+              "Segunda cláusula",
+              "וּכְתֹבֶת קַעֲקַע לֹא תִתְּנוּ בָּכֶם",
+              "Prohibición de colocar marcas o inscripciones corporales.",
+              "La referencia al muerto no se repite expresamente en esta cláusula."
+            ],
+            [
+              "Fórmula final",
+              "אֲנִי יְהוָה",
+              "Yo soy YHWH.",
+              "Cierra la disposición con una fórmula de autoridad divina."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Lectura exegética provisional",
+          "text": "La estructura presenta dos acciones prohibidas y dos construcciones negativas. La primera está vinculada de manera explícita con un muerto. La segunda utiliza una combinación léxica asociada con escritura, impresión e incisión, traducida en las versiones consultadas como marca, inscripción o tatuaje. La Septuaginta y la Vulgata conservan la distinción entre ambas acciones, aunque no reproducen de manera idéntica el vocabulario de la segunda."
+        },
+        {
+          "kind": "text",
+          "label": "Cuestión exegética abierta",
+          "text": "Debe determinarse si la segunda prohibición comparte el contexto ritual de la primera por la unidad literaria del versículo y del capítulo, si tiene un alcance propio o si ambas posibilidades pueden coexistir. La ausencia de la expresión «por un muerto» en la segunda cláusula es un dato gramatical relevante, pero no decide aisladamente el alcance semántico y cultural del precepto."
+        }
+      ],
+      "hermeneutics": [
+        {
+          "kind": "text",
+          "label": "Aplicación al contexto cristiano",
+          "text": "La aplicación de Levítico 19:28 a los cristianos actuales todavía no se ha desarrollado. Antes de formularla se examinarán la función del precepto dentro de la Ley de Israel, su relación con el nuevo pacto y los pasajes del Nuevo Testamento que puedan aportar principios pertinentes. No se asumirá que la ausencia de una repetición literal del mandato en el Nuevo Testamento lo anula automáticamente, ni que su presencia en la Ley determina por sí sola una obligación cristiana idéntica."
+        },
+        {
+          "kind": "text",
+          "label": "Referencias de trabajo pendientes",
+          "text": "Las conexiones existentes con Mateo 5:17-20, Hechos 15:19-29, Romanos 14, 1 Corintios 6:12-20, 1 Corintios 10:23-33 y Gálatas 5:13-26 permanecen como referencias preliminares. Cada una requiere análisis contextual antes de utilizarse como fundamento de una aplicación contemporánea."
+        }
+      ],
+      "positions": [
+        {
+          "kind": "table",
+          "label": "Interpretaciones registradas hasta esta etapa",
+          "headers": [
+            "Fuente",
+            "Interpretación o argumento",
+            "Reserva metodológica"
+          ],
+          "rows": [
+            [
+              "Biblia de Estudio NBLA",
+              "Relaciona las sajaduras con costumbres cananeas de luto y adoración.",
+              "La nota compartida explica directamente la primera cláusula; no demuestra por sí sola la finalidad de la segunda."
+            ],
+            [
+              "David Guzik",
+              "Considera que las sajaduras y los tatuajes estaban conectados con ritos paganos de duelo.",
+              "Comentario expositivo; su interpretación debe contrastarse con el texto y la evidencia histórica."
+            ],
+            [
+              "Rooker, citado por Guzik",
+              "El tatuaje podía indicar que la persona era esclava de una divinidad.",
+              "La obra original no ha sido consultada directamente."
+            ],
+            [
+              "Peter-Contesse, citado por Guzik",
+              "Las sajaduras podían entenderse como una entrega de sangre al espíritu del fallecido.",
+              "La obra original no ha sido consultada directamente."
+            ],
+            [
+              "Clarke, citado por Guzik",
+              "Las marcas corporales podían realizarse en honor de ídolos.",
+              "La obra original no ha sido consultada directamente."
+            ],
+            [
+              "Poole, citado por Guzik",
+              "Las prácticas de cabello y barba podían vincularse con adoración y duelo.",
+              "Aporta contexto para Levítico 19:27, no una explicación directa del tatuaje."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Contraste todavía necesario",
+          "text": "Las explicaciones funeraria, idolátrica y de pertenencia a una divinidad no deben fusionarse ni tratarse como equivalentes. La investigación debe comprobar qué evidencia respalda cada propuesta y si alguna explica mejor la segunda cláusula. Todavía no se ha realizado el contraste completo con las tradiciones judía, católica, ortodoxa, protestante y pentecostal."
+        }
+      ],
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Evaluación provisional por afirmación",
+          "headers": [
+            "Afirmación",
+            "Criterio",
+            "Respaldo",
+            "Justificación y límite"
+          ],
+          "rows": [
+            [
+              "Levítico 19:28 contiene prohibiciones expresas de dos acciones corporales.",
+              "C02 · Prohibición explícita",
+              "5/5 para la existencia de las prohibiciones textuales.",
+              "Las dos cláusulas negativas aparecen en el texto hebreo y se conservan en la Septuaginta y la Vulgata. Este grado se limita a la existencia de las prohibiciones en el versículo."
+            ],
+            [
+              "La segunda marca tenía necesariamente una finalidad funeraria.",
+              "Pendiente de asignación",
+              "No asignado.",
+              "La finalidad no se expresa de manera explícita en la segunda cláusula; las explicaciones históricas recibidas todavía no se han verificado de forma independiente."
+            ],
+            [
+              "Todo tatuaje contemporáneo constituye una infracción de Levítico 19:28.",
+              "C08 · No determinado bíblicamente",
+              "No asignado.",
+              "La aplicación actual requiere un análisis hermenéutico, histórico y teológico que todavía no se ha completado."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Alcance de la valoración",
+          "text": "El grado 5/5 se aplica exclusivamente a la afirmación textual de que el versículo contiene prohibiciones expresas. No se transfiere a la reconstrucción histórica del rito ni a la aplicación de la norma a los tatuajes contemporáneos. Las demás afirmaciones permanecen sin grado hasta contar con evidencias suficientes."
+        }
+      ],
+      "conclusions": [
+        {
+          "kind": "table",
+          "label": "Hallazgos que pueden sostenerse provisionalmente",
+          "headers": [
+            "Hallazgo",
+            "Fundamento",
+            "Estado"
+          ],
+          "rows": [
+            [
+              "El versículo contiene dos prohibiciones diferenciadas.",
+              "Estructura hebrea y correspondencia en la Septuaginta y la Vulgata.",
+              "Sostenido en el nivel textual."
+            ],
+            [
+              "La primera prohibición se relaciona expresamente con un muerto.",
+              "לָנֶפֶשׁ, ἐπὶ ψυχῇ y super mortuo.",
+              "Sostenido en el nivel textual."
+            ],
+            [
+              "La segunda prohibición se refiere a marcas o inscripciones corporales.",
+              "כְּתֹבֶת קַעֲקַע, γράμματα στικτά y figuras/stigmata.",
+              "Sostenido como identificación léxica inicial."
+            ],
+            [
+              "La finalidad histórica de la segunda práctica no está establecida.",
+              "El versículo no la explica expresamente y las fuentes secundarias ofrecen propuestas distintas.",
+              "Pendiente de investigación histórica."
+            ],
+            [
+              "La aplicación a los tatuajes actuales no está resuelta.",
+              "Falta completar el análisis hermenéutico y teológico.",
+              "Pendiente."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Preguntas que continúan abiertas",
+          "text": "¿Qué técnica concreta designaba la expresión hebrea? ¿La segunda cláusula se refiere a una práctica ritual específica o a una categoría más amplia de marcas corporales? ¿Qué evidencias históricas independientes permiten identificar su finalidad? ¿Qué continuidad normativa tiene el precepto para los cristianos? ¿Qué diferencias deben establecerse entre los motivos, diseños, contextos y modalidades de tatuaje actuales?"
+        },
+        {
+          "kind": "text",
+          "label": "Conclusión de la unidad",
+          "text": "La unidad de Levítico 19:28 queda consolidada únicamente como recopilación textual, lingüística y exegética preliminar. No constituye la conclusión general de SN-001 ni determina todavía si tatuarse es pecado."
+        }
+      ],
+      "sources": [
+        {
+          "kind": "table",
+          "label": "Fuentes utilizadas y datos pendientes",
+          "headers": [
+            "Fuente",
+            "Material utilizado",
+            "Identificación y límite"
+          ],
+          "rows": [
+            [
+              "Interlineal hebreo de Logos",
+              "Texto hebreo, transliteración, lemas, morfología y Strong de Levítico 19:26-31.",
+              "Capturas aportadas por el usuario; edición exacta y versión española de superficie pendientes de confirmar."
+            ],
+            [
+              "Léxico Strong y BDB",
+              "Entradas H3793 y H7085; datos complementarios de H8296, H5315 y H1320.",
+              "Capturas de Logos. Se registran las definiciones visibles, sin sustituir el análisis contextual."
+            ],
+            [
+              "DSpOANT y Léxico de sentidos bíblicos",
+              "Clasificación de H7085 como incisión y relación semántica con herida y corte.",
+              "Capturas de Logos; identificación bibliográfica completa pendiente."
+            ],
+            [
+              "Biblia de Estudio NBLA",
+              "Nota explicativa a Levítico 19:27-31, especialmente la nota sobre las sajaduras de 19:28.",
+              "Captura aportada por el usuario. La nota se identifica como NBLA; edición, página y datos editoriales pendientes."
+            ],
+            [
+              "Septuaginta",
+              "Texto griego y etiquetas morfológicas de Levítico 19:26-31.",
+              "Captura de Logos aportada por el usuario; edición griega exacta pendiente de identificar."
+            ],
+            [
+              "Vulgata",
+              "Texto latino de Levítico 19:26-31.",
+              "Captura de Logos aportada por el usuario; edición latina exacta pendiente de identificar."
+            ],
+            [
+              "David Guzik, comentario a Levítico 19",
+              "Interpretación de Levítico 19:26-31 y referencias atribuidas a Peter-Contesse, Rooker, Clarke y Poole.",
+              "Comentario expositivo en Enduring Word. Las obras originales de los autores citados todavía no han sido verificadas."
+            ]
+          ]
+        },
+        {
+          "kind": "links",
+          "label": "Enlaces de consulta",
+          "items": [
+            {
+              "title": "David Guzik, Comentario bíblico: Levítico 19 (Enduring Word)",
+              "url": "https://es.enduringword.com/comentario-biblico/levitico-19/"
+            },
+            {
+              "title": "Nueva Biblia de las Américas: Levítico 19:26-31 (texto bíblico; no sustituye la nota de la Biblia de Estudio)",
+              "url": "https://biblia.com/bible/nblh/lev%C3%ADtico/19/26-31?culture=es"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Criterio de atribución",
+          "text": "Los textos griego y latino, las definiciones léxicas y las notas de estudio se registran conforme a las capturas recibidas. Las afirmaciones atribuidas por Guzik a otros autores se mantienen como citas indirectas hasta consultar sus obras originales. No se incorporan como hechos comprobados ni como conclusiones definitivas."
+        }
+      ]
+    }
+  }
+};
 
 // Campos opcionales de cada investigación:
 // status: "draft" | "published"; publishedAt, revisedAt: fechas ISO.
