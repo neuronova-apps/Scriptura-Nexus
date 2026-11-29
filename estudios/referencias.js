@@ -546,4 +546,16 @@ export const references = [
 // Cobertura real: registrar solo versículos efectivamente examinados, no contexto consultado.
 // Esquema: {study:"SN-001",book:"Lv",chapter:19,verse:28,endVerse:28,chapterVerses:37,status:"analyzed",section:"exegesis",reason:"Justificación del análisis"}.
 // Cada rango corresponde a un solo capítulo; dividir rangos de varios capítulos.
-export const verseCoverage = [];
+export const verseCoverage = [
+  {
+    study: "SN-001",
+    book: "Lv",
+    chapter: 19,
+    verse: 28,
+    endVerse: 28,
+    chapterVerses: 37,
+    status: "analyzed",
+    section: "exegesis",
+    reason: "Análisis textual, lingüístico y exegético preliminar de las dos cláusulas de Levítico 19:28; la finalidad histórica y la aplicación contemporánea siguen abiertas."
+  }
+];
