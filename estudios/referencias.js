@@ -359,7 +359,8 @@ export const references = [
       "chapterVerses": 29,
       "label": "Deuteronomio 14:1-2",
       "chapterUrl": "https://ebible.org/spaRV1909/DEU14.htm",
-      "role": "complementary"
+      "role": "complementary",
+      "endVerse": 2
     },
     "reason": "Incisiones corporales por los muertos y santidad de Israel.",
     "limit": "La cercanía temática no demuestra que ambas cláusulas de Levítico tengan idéntico alcance ritual.",
@@ -387,7 +388,8 @@ export const references = [
       "chapterVerses": 48,
       "label": "Mateo 5:17-20",
       "chapterUrl": "https://ebible.org/spaRV1909/MAT05.htm",
-      "role": "complementary"
+      "role": "complementary",
+      "endVerse": 20
     },
     "reason": "Relación de Jesús con la Ley.",
     "limit": "No determina por sí solo la continuidad de cada precepto.",
@@ -415,7 +417,8 @@ export const references = [
       "chapterVerses": 41,
       "label": "Hechos 15:19-29",
       "chapterUrl": "https://ebible.org/spaRV1909/ACT15.htm",
-      "role": "complementary"
+      "role": "complementary",
+      "endVerse": 29
     },
     "reason": "Decisiones relativas a creyentes gentiles.",
     "limit": "No constituye un inventario exhaustivo de toda conducta moral.",
@@ -443,7 +446,8 @@ export const references = [
       "chapterVerses": 23,
       "label": "Romanos 14",
       "chapterUrl": "https://ebible.org/spaRV1909/ROM14.htm",
-      "role": "complementary"
+      "role": "complementary",
+      "endVerse": 23
     },
     "reason": "Conciencia y trato recíproco en cuestiones discutidas.",
     "limit": "Debe justificarse que la práctica estudiada pertenece al ámbito de estas cuestiones.",
@@ -471,7 +475,8 @@ export const references = [
       "chapterVerses": 20,
       "label": "1 Corintios 6:12-20",
       "chapterUrl": "https://ebible.org/spaRV1909/1CO06.htm",
-      "role": "complementary"
+      "role": "complementary",
+      "endVerse": 20
     },
     "reason": "Libertad, dominio y pertenencia del cuerpo a Dios.",
     "limit": "El contexto inmediato aborda la inmoralidad sexual; no menciona tatuajes.",
@@ -499,7 +504,8 @@ export const references = [
       "chapterVerses": 33,
       "label": "1 Corintios 10:23-33",
       "chapterUrl": "https://ebible.org/spaRV1909/1CO10.htm",
-      "role": "complementary"
+      "role": "complementary",
+      "endVerse": 33
     },
     "reason": "Conveniencia, edificación, responsabilidad y gloria de Dios.",
     "limit": "La aplicación a los tatuajes requiere una inferencia contextual.",
@@ -527,7 +533,8 @@ export const references = [
       "chapterVerses": 26,
       "label": "Gálatas 5:13-26",
       "chapterUrl": "https://ebible.org/spaRV1909/GAL05.htm",
-      "role": "complementary"
+      "role": "complementary",
+      "endVerse": 26
     },
     "reason": "Libertad responsable, amor y vida según el Espíritu.",
     "limit": "No equivale a una autorización explícita de los tatuajes.",
@@ -535,3 +542,8 @@ export const references = [
     "nature": "Principio de libertad cristiana"
   }
 ];
+
+// Cobertura real: registrar solo versículos efectivamente examinados, no contexto consultado.
+// Esquema: {study:"SN-001",book:"Lv",chapter:19,verse:28,endVerse:28,chapterVerses:37,status:"analyzed",section:"exegesis",reason:"Justificación del análisis"}.
+// Cada rango corresponde a un solo capítulo; dividir rangos de varios capítulos.
+export const verseCoverage = [];

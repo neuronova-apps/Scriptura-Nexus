@@ -1,4 +1,5 @@
-import { books, references } from "./referencias.js";
+import { books, references, verseCoverage } from "./referencias.js";
+import { summarizeCoverage } from "./cobertura.js";
 const css=document.createElement("link");css.rel="stylesheet";css.href=new URL("./mapa.css",import.meta.url).href;document.head.append(css);
 const studyId=document.body.dataset.study||null;
 const mount=document.querySelector(studyId?"main #study-status":"#filters");
@@ -32,7 +33,18 @@ if(mount){
  const legend=el("div","map-legend");for(const [kind,label] of [["direct","Directa · línea continua"],["indirect","Indirecta · línea discontinua"]]){const item=el("span"), mark=el("i",kind);mark.setAttribute("aria-hidden","true");item.append(mark,document.createTextNode(label));legend.append(item);}const primary=el("span");const dot=el("b","map-primary-dot");dot.setAttribute("aria-hidden","true");primary.append(dot,document.createTextNode("Pasaje principal"));legend.append(primary);box.append(legend);
  const tally=el("p","map-count");tally.setAttribute("aria-live","polite");box.append(tally);
  box.append(el("p","map-note","66 libros del canon protestante exclusivamente · No se incluyen lecturas complementarias no canónicas. La posición indica libro, capítulo y comienzo del versículo o rango registrado. La escala da igual anchura a cada libro; no equivale a un índice completo de versículos. Amplía o selecciona un libro para explorar sus conexiones. El filtro conserva las relaciones que tocan el libro elegido. Las conexiones preliminares no son conclusiones."));
- const panels=el("div");box.append(panels);mount.before(box);
+ const panels=el("div");box.append(panels);
+ const coverage=summarizeCoverage(books,references,verseCoverage,studyId);
+ const cover=el("section","sn-map sn-coverage");cover.id="versiculos-abordados";
+ cover.append(el("h2",null,studyId?"Versículos abordados en esta investigación":"Versículos abordados en Scriptura Nexus"));
+ const stats=el("div","coverage-stats");
+ const fmt=n=>new Intl.NumberFormat("es-PE").format(n);
+ for(const [label,value,main] of [["Versículos únicos analizados",coverage.analyzed,true],["Identificados en el mapa, aún no analizados",coverage.pending,false],["Antiguo Testamento · analizados",coverage.old,false],["Nuevo Testamento · analizados",coverage.new,false]]){
+  const stat=el("div","coverage-stat"+(main?" coverage-main":""));stat.append(el("strong",null,fmt(value)),el("span",null,label));stats.append(stat);
+ }
+ cover.append(stats,el("p","map-note","Libros con versículos analizados: "+coverage.books+" de 66. Se excluyen duplicados, lecturas no canónicas y pasajes de contexto no analizados. Los rangos identificados provienen del mapa, no de todas las referencias propuestas en las matrices. El total no cambia con los filtros gráficos."));
+ mount.before(cover,box);
+ if(location.hash==="#versiculos-abordados")requestAnimationFrame(()=>cover.scrollIntoView({block:"start"}));
  const keyOf=p=>[p.book,p.chapter,p.verse,p.endChapter||p.chapter,p.endVerse||p.verse,p.label].join("|");
  function group(rows){const m=new Map();for(const r of rows){const pair=[keyOf(r.from),keyOf(r.to)].sort().join("~");const k=r.type+":"+pair;let g=m.get(k);if(!g){g={type:r.type,from:r.from,to:r.to,rows:[]};m.set(k,g);}g.rows.push(r);}return [...m.values()];}
  function renderPanel(title,rows){
