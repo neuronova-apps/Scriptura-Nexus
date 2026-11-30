@@ -327,35 +327,71 @@ window.SN_STUDIES = {
           "kind": "table",
           "label": "Términos hebreos relevantes para la comparación",
           "headers": [
-            "Forma",
-            "Transliteración",
+            "Forma hebrea",
             "Strong",
-            "Identificación"
+            "Morfología",
+            "Sentido contextual"
           ],
           "rows": [
             [
-              "יִשְׂרְטוּ",
-              "yiśreṭû",
-              "H8295",
-              "Verbo qal imperfecto, tercera persona masculina plural: hacer una incisión o sajadura."
+              "לֹא",
+              "H3808",
+              "Partícula negativa",
+              "No."
             ],
             [
-              "שָׂרָטֶת",
-              "śārāṭeṯ",
-              "H8296",
-              "Sustantivo femenino singular: incisión o corte."
+              "יִקְרְחוּ",
+              "H7139",
+              "Qal imperfecto, 3.ª persona masculina plural (qere)",
+              "Hacerse una zona calva."
+            ],
+            [
+              "קָרְחָה",
+              "H7144",
+              "Sustantivo femenino singular",
+              "Calvicie o zona rapada."
+            ],
+            [
+              "בְּרֹאשָׁם",
+              "H7218",
+              "Preposición + sustantivo + sufijo de 3.ª persona plural",
+              "En sus cabezas."
+            ],
+            [
+              "פְּאַת",
+              "H6285",
+              "Sustantivo femenino singular en estado constructo",
+              "Extremo, borde o esquina."
+            ],
+            [
+              "זְקָנָם",
+              "H2206",
+              "Sustantivo con sufijo de 3.ª persona plural",
+              "Su barba."
+            ],
+            [
+              "יְגַלֵּחוּ",
+              "H1548",
+              "Piel imperfecto, 3.ª persona masculina plural",
+              "Afeitar."
             ],
             [
               "בִּבְשָׂרָם",
-              "bivśārām",
               "H1320",
-              "En su carne; incluye el sufijo pronominal de tercera persona plural."
+              "Preposición + sustantivo + sufijo de 3.ª persona plural",
+              "En su carne."
             ],
             [
-              "שֶׂרֶט",
-              "śereṭ",
+              "יִשְׂרְטוּ",
+              "H8295",
+              "Qal imperfecto, 3.ª persona masculina plural",
+              "Incidir, raspar o cortar."
+            ],
+            [
+              "שָׂרָטֶת",
               "H8296",
-              "Sustantivo de Levítico 19:28: corte o sajadura."
+              "Sustantivo femenino singular",
+              "Incisión o corte."
             ]
           ]
         },
@@ -413,7 +449,7 @@ window.SN_STUDIES = {
         {
           "kind": "text",
           "label": "Nota textual masorética",
-          "text": "En el primer verbo del versículo se registra una variante de lectura escrita y lectura tradicional (Qere/Ketiv), relacionada con la forma de «hacer calva». La variante pertenece a la primera restricción y no modifica la secuencia יִשְׂרְטוּ שָׂרָטֶת, que constituye el punto principal de comparación con Levítico 19:28."
+          "text": "En el primer verbo de Levítico 21:5, el WLC registra una diferencia entre ketiv (lectura escrita: יקרחה) y qere (lectura tradicional: יִקְרְחוּ). Para la lectura se adopta el qere, Qal imperfecto, tercera persona masculina plural, con el sentido de hacerse una zona calva. Esta variante corresponde a la primera restricción del versículo y no modifica la secuencia יִשְׂרְטוּ שָׂרָטֶת, que constituye el punto principal de comparación con Levítico 19:28."
         },
         {
           "kind": "table",
