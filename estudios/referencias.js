@@ -540,6 +540,34 @@ export const references = [
     "limit": "No equivale a una autorización explícita de los tatuajes.",
     "section": "hermeneutics",
     "nature": "Principio de libertad cristiana"
+  },
+  {
+    "id": "SN-001-R08",
+    "study": "SN-001",
+    "type": "direct",
+    "status": "analyzed",
+    "from": {
+      "book": "Lv",
+      "chapter": 19,
+      "verse": 28,
+      "chapterVerses": 37,
+      "label": "Levítico 19:28",
+      "chapterUrl": "https://ebible.org/spaRV1909/LEV19.htm",
+      "role": "principal"
+    },
+    "to": {
+      "book": "Lv",
+      "chapter": 21,
+      "verse": 5,
+      "chapterVerses": 24,
+      "label": "Levítico 21:5",
+      "chapterUrl": "https://ebible.org/spaRV1909/LEV21.htm",
+      "role": "complementary"
+    },
+    "reason": "Repite para los sacerdotes la prohibición de realizar incisiones en la carne y utiliza la misma familia léxica שרט (H8295/H8296), junto con el término בשר.",
+    "limit": "Levítico 21:5 no repite la cláusula כְּתֹבֶת קַעֲקַע ni expresa en el texto masorético «por un muerto» en la cláusula de las incisiones. No demuestra por sí solo la finalidad histórica de la segunda cláusula de Levítico 19:28.",
+    "section": "biblical",
+    "nature": "Paralelismo léxico y aplicación sacerdotal de la prohibición de sajaduras"
   }
 ];
 
@@ -557,5 +585,16 @@ export const verseCoverage = [
     status: "analyzed",
     section: "exegesis",
     reason: "Análisis textual, lingüístico y exegético preliminar de las dos cláusulas de Levítico 19:28; la finalidad histórica y la aplicación contemporánea siguen abiertas."
+  },
+  {
+    "study": "SN-001",
+    "book": "Lv",
+    "chapter": 21,
+    "verse": 5,
+    "endVerse": 5,
+    "chapterVerses": 24,
+    "status": "analyzed",
+    "section": "exegesis",
+    "reason": "Análisis textual, lingüístico y comparativo con Levítico 19:28; se examinó la prohibición sacerdotal de incisiones y sus límites respecto de la cláusula sobre marcas corporales. Los versículos 21:1-4 y 21:6 se consultaron solo como contexto."
   }
 ];
