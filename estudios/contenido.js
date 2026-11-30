@@ -9,8 +9,13 @@ window.SN_STUDIES = {
       "answer": [
         {
           "kind": "text",
-          "label": "Respuesta provisional de esta unidad",
-          "text": "Levítico 19:28 distingue las sajaduras por causa de un fallecido de las marcas o inscripciones corporales. Levítico 21:5 vuelve a prohibir las incisiones a los sacerdotes; Deuteronomio 14:1-2 vincula las incisiones y la calvicie con el duelo y la santidad de Israel; 1 Reyes 18:28 describe incisiones habituales en el culto a Baal. Deuteronomio y Reyes comparten la raíz גדד, mientras Levítico utiliza שרט. Estos paralelos permiten distinguir contextos de incisiones, pero no establecen la finalidad de la segunda cláusula de Levítico 19:28 ni resuelven la aplicación a los tatuajes actuales."
+          "label": "Respuesta general provisional: ¿tatuarse es pecado?",
+          "text": "Con los pasajes examinados hasta el momento, no se puede afirmar que todo tatuaje contemporáneo sea pecado por el solo hecho de estar tatuado. Levítico 19:28 sí contiene una prohibición explícita de sajaduras por causa de un fallecido y otra de marcas o inscripciones corporales, dirigida a Israel. Levítico 21:5, Deuteronomio 14:1-2 y 1 Reyes 18:28 permiten reconocer que las incisiones podían aparecer en contextos de duelo, santidad sacerdotal y culto a Baal. Sin embargo, ninguno de estos tres paralelos reproduce la expresión hebrea que designa la marca corporal en la segunda cláusula de Levítico 19:28."
+        },
+        {
+          "kind": "text",
+          "label": "Qué se puede concluir y qué sigue pendiente",
+          "text": "No es correcto declarar que todo tatuaje tiene necesariamente un origen funerario o idolátrico basándose solo en estos pasajes. Tampoco es correcto concluir que cualquier tatuaje está permitido. Queda por investigar el significado y la finalidad histórica de la segunda cláusula de Levítico 19:28, la relación de la Ley mosaica con el nuevo pacto y los principios cristianos aplicables a los motivos, el contenido, el cuidado del cuerpo y la conciencia. Esta respuesta es provisional; no constituye una autorización ni una condena universal."
         }
       ],
       "concepts": [
@@ -1466,9 +1471,9 @@ window.SN_STUDIES = {
           ],
           "rows": [
             [
-              "Interlineal hebreo de Logos",
+              "Texto hebreo WLC y comparación con el interlineal previo de Logos",
               "Texto, lemas, morfología y Strong H8295, H8296 y H1320; comparación con Levítico 19:28.",
-              "Fuente de trabajo del usuario; capturas previas. La bibliografía exacta de la edición sigue pendiente."
+              "Para Levítico 21:5 se utilizó la consulta digital del WLC; no se dispone de una captura específica de Logos para ese versículo."
             ],
             [
               "Texto masorético WLC",
@@ -1591,7 +1596,7 @@ window.SN_STUDIES = {
             [
               "David Guzik, Deuteronomy 14, Enduring Word",
               "Comentario sobre las prácticas funerarias, la santidad de Israel y la aplicación cristiana.",
-              "Comentario expositivo y homilético; se registran por separado las citas indirectas de Thompson y Morgan."
+              "Comentario expositivo y homilético; se registran por separado las citas indirectas de Thompson."
             ],
             [
               "Peter Altmann, “A Deeper Look at Deut 14:4–20 in the Context of Deuteronomy” (2024), pp. 67-98",
@@ -1678,7 +1683,7 @@ window.SN_STUDIES = {
         {
           "kind": "text",
           "label": "Criterio de atribución para Deuteronomio 14",
-          "text": "Las capturas del interlineal hebreo, la Septuaginta y la Vulgata se registran como materiales aportados por el usuario. El texto siríaco se consultó en una edición digital externa. Las interpretaciones de Guzik se clasifican como comentario expositivo; las citas que Guzik atribuye a Thompson y Morgan permanecen como referencias indirectas hasta consultar las obras originales. Las propuestas académicas de Olyan, Otto, Gertz y Altmann se distinguen de lo que afirma directamente el texto bíblico."
+          "text": "Las capturas del interlineal hebreo, la Septuaginta y la Vulgata se registran como materiales aportados por el usuario. El texto siríaco se consultó en una edición digital externa. Las interpretaciones de Guzik se clasifican como comentario expositivo; las citas que Guzik atribuye a Thompson permanecen como referencias indirectas hasta consultar las obras originales. Las propuestas académicas de Olyan, Otto, Gertz y Altmann se distinguen de lo que afirma directamente el texto bíblico."
         },
         {
           "kind": "table",
@@ -1756,6 +1761,22 @@ window.SN_STUDIES = {
           ]
         }
       ]
+    },
+    "subquestions": {
+      "Q01": {
+        "passages": "Levítico 19:1-2, 28; Levítico 21:1-6; Deuteronomio 14:1-2; 1 Reyes 18:28 (paralelos y contexto).",
+        "evidence": "El hebreo distingue שרט, incisión, de כתבת קעקע, marca o inscripción. Se repite la negación en dos cláusulas. El capítulo se dirige a la congregación de Israel.",
+        "answer": "Se prohíben dos acciones diferenciadas: las sajaduras por causa de un fallecido y las marcas o inscripciones corporales. El alcance contemporáneo de la segunda no está determinado.",
+        "criteria": "C02 · Prohibición explícita",
+        "support": 5,
+        "supportReason": "Únicamente para la existencia textual de las dos prohibiciones; no para su finalidad histórica ni su aplicación cristiana."
+      },
+      "Q02": {
+        "passages": "Levítico 19:28; 21:5; Deuteronomio 14:1-2; 1 Reyes 18:28.",
+        "evidence": "La expresión hebrea לנפש está en la primera cláusula de Lv 19:28; no se repite en la segunda. Los paralelos examinan incisiones, no כתבת קעקע.",
+        "answer": "La referencia al fallecido está expresada en la primera cláusula. No se ha determinado si el contexto funerario abarca también la segunda; la gramática por sí sola no resuelve la cuestión.",
+        "criteria": "Pendiente de asignación"
+      }
     }
   }
 };
