@@ -22,6 +22,8 @@
  // Declaración común visible en todos los subaccesos.
  const norm=node("p","Fundamento normativo: 66 libros del canon protestante. Las fuentes complementarias no poseen autoridad canónica dentro de SN. ");
  norm.className="canon-note";const method=node("a","Consultar metodología");method.href="../../#metodologia";norm.append(method);document.querySelector("#study-status").before(norm);
+ const purpose=node("p","Propósito de esta investigación: comprender las enseñanzas bíblicas y favorecer el discernimiento personal. No pretende juzgar la condición espiritual, la salvación o la condenación de las personas. ");
+ purpose.className="canon-note";const principleLink=node("a","Consultar fundamentos metodológicos");principleLink.href="../../#metodologia";purpose.append(principleLink);norm.after(purpose);
  // Las lecturas de partida son insumos, no conclusiones ni conexiones analizadas.
  if(plan){
   function appendPlan(key,title,lines){const card=cards.find(c=>c.id===key);if(!card||!lines.length)return;const block=node("section");block.className="editorial-block research-plan";block.append(node("h3",title));for(const line of lines)block.append(node("p",line));card.querySelector(".card-content").append(block);}
