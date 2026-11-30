@@ -10,7 +10,7 @@ window.SN_STUDIES = {
         {
           "kind": "text",
           "label": "Respuesta provisional de esta unidad",
-          "text": "Levítico 19:28 presenta dos prohibiciones: la primera se refiere a las sajaduras corporales realizadas por un muerto; la segunda, a marcas o inscripciones realizadas sobre el cuerpo. El texto hebreo, la Septuaginta y la Vulgata conservan esta distinción, aunque la primera prohibición de Deuteronomio 14:1 presenta una dificultad particular en la lectura griega φοιβήσετε. La Peshitta ofrece una formulación siríaca propia y el comentario de David Guzik aporta una aplicación evangélica que se mantiene separada de la evidencia lingüística. Deuteronomio 14:1-2 confirma el contexto de duelo para las incisiones y el rasurado, pero no define la segunda cláusula de Levítico 19:28 ni su aplicación a todas las modalidades de tatuaje contemporáneo. Esta unidad, por tanto, no ofrece aún una respuesta definitiva a la pregunta general de SN-001."
+          "text": "Levítico 19:28 distingue las sajaduras por causa de un fallecido de las marcas o inscripciones corporales. Levítico 21:5 vuelve a prohibir las incisiones a los sacerdotes; Deuteronomio 14:1-2 vincula las incisiones y la calvicie con el duelo y la santidad de Israel; 1 Reyes 18:28 describe incisiones habituales en el culto a Baal. Deuteronomio y Reyes comparten la raíz גדד, mientras Levítico utiliza שרט. Estos paralelos permiten distinguir contextos de incisiones, pero no establecen la finalidad de la segunda cláusula de Levítico 19:28 ni resuelven la aplicación a los tatuajes actuales."
         }
       ],
       "concepts": [
@@ -77,16 +77,21 @@ window.SN_STUDIES = {
               "Analizado en esta unidad comparativa. No incluye la cláusula sobre כתבת קעקע."
             ],
             [
-              "Deuteronomio 14:1; 1 Reyes 18:28",
-              "Pasajes relacionados con cortes corporales, duelo e invocación religiosa.",
-              "Pendientes de análisis individual."
+              "Deuteronomio 14:1-2",
+              "Prohibiciones de duelo y fundamento en la santidad de Israel.",
+              "Analizado."
+            ],
+            [
+              "1 Reyes 18:28",
+              "Incisiones en un acto de culto a Baal; paralelo léxico con Deuteronomio 14:1.",
+              "Analizado."
             ]
           ]
         },
         {
           "kind": "text",
           "label": "Referencias cruzadas del mapa",
-          "text": "Las conexiones del mapa conservan su estado preliminary salvo cuando existe análisis individual documentado. Levítico 21:5 ya fue examinado en comparación directa con Levítico 19:28 y se registra como analizado. Deuteronomio 14:1, 1 Reyes 18:28 y las referencias del Nuevo Testamento continúan pendientes."
+          "text": "Levítico 19:28, 21:5, Deuteronomio 14:1-2 y 1 Reyes 18:28 se han examinado. Las referencias del Nuevo Testamento conservan su estado preliminar. Los pasajes de contexto no cuentan como cobertura individual."
         },
         {
           "kind": "text",
@@ -143,8 +148,13 @@ window.SN_STUDIES = {
               "Es una situación jurídica distinta y no elimina la prohibición general de 14:1."
             ]
           ]
+        },
+        {
+          "kind": "text",
+          "label": "Contexto narrativo de 1 Reyes 18:28",
+          "text": "En 18:20-29, el desafío del Carmelo contrasta la invocación a Baal con la confianza en YHWH. El versículo 28 describe las incisiones como práctica habitual de sus profetas; el 29 subraya la ausencia de respuesta. El relato no presenta un funeral ni una disposición legal; describe una conducta cultual. Los versículos circundantes se consultan como contexto."
         }
-],
+      ],
       "linguistic": [
         {
           "kind": "text",
@@ -574,8 +584,80 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Límite de la comparación siríaca",
           "text": "La Peshitta emplea ܬܶܬܥܰܪܕܽܘܢ (tethʿardun) para la primera prohibición y ܩܽܘܕ̈ܚܳܬܳܐ (qūdḥātā) en la segunda. Son expresiones siríacas que requieren cotejo lexicográfico propio; no se debe afirmar que son equivalentes palabra por palabra a גדד y קרחה sin consultar la discusión especializada. David Talshir dedicó un estudio específico a תתערדון en la Peshitta y su relación con Deuteronomio 14:1. En el versículo 2, la Peshitta utiliza ܥܰܡܳܐ ܚܰܒܺܝܒܳܐ (pueblo amado) donde el hebreo tiene עַם סְגֻלָּה (pueblo de posesión especial). Es una traducción interpretativa, no evidencia por sí sola de una variante en el texto hebreo."
+        },
+        {
+          "kind": "text",
+          "label": "Texto hebreo de 1 Reyes 18:28",
+          "text": "וַיִּקְרְאוּ בְּקוֹל גָּדוֹל וַיִּתְגֹּדְדוּ כְּמִשְׁפָּטָם בַּחֲרָבוֹת וּבָרְמָחִים עַד־שְׁפָךְ־דָּם עֲלֵיהֶם׃"
+        },
+        {
+          "kind": "table",
+          "label": "Términos hebreos de 1 Reyes 18:28",
+          "headers": [
+            "Forma",
+            "Strong",
+            "Función"
+          ],
+          "rows": [
+            [
+              "וַיִּתְגֹּדְדוּ",
+              "H1413",
+              "Forma narrativa reflexiva de tercera persona masculina plural; BDB la clasifica como hithpoel de גדד, hacerse incisiones."
+            ],
+            [
+              "כְּמִשְׁפָּטָם",
+              "H4941",
+              "Según su costumbre; preposición, sustantivo y sufijo plural."
+            ],
+            [
+              "וַיִּקְרְאוּ",
+              "H7121",
+              "Clamaron o invocaron."
+            ],
+            [
+              "דָּם / שָׁפַךְ",
+              "H1818 / H8210",
+              "Sangre / derramar."
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "label": "1 Reyes 18:28: comparación de versiones",
+          "headers": [
+            "Testimonio",
+            "Expresión relevante",
+            "Observación"
+          ],
+          "rows": [
+            [
+              "Hebreo",
+              "וַיִּתְגֹּדְדוּ כְּמִשְׁפָּטָם",
+              "Se hacían incisiones según su costumbre; la misma raíz גדד aparece en Dt 14:1."
+            ],
+            [
+              "Septuaginta",
+              "κατετέμνοντο κατὰ τὸν ἐθισμὸν αὐτῶν",
+              "Imperfecto medio de κατατέμνω y sustantivo ἐθισμός, costumbre. En Lv 21:5 aparece el mismo verbo griego; en Dt 14:1 se lee φοιβήσετε."
+            ],
+            [
+              "Vulgata",
+              "incidebant se iuxta ritum suum",
+              "Imperfecto de incido con pronombre reflexivo y referencia al rito propio."
+            ],
+            [
+              "Peshitta",
+              "ܘܶܐܬܟܰܬܰܫܘ ܐܰܝܟ ܢܳܡܽܘܣܗܽܘܢ",
+              "Expresión siríaca diferenciada, seguida de una referencia a su norma o costumbre. El análisis lexicográfico específico de ܟܬܫ queda pendiente; no se presupone identidad con la forma siríaca de Dt 14:1."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Relación entre las versiones",
+          "text": "El hebreo relaciona directamente Dt 14:1 y 1 R 18:28 mediante גדד; la Septuaginta vincula por el verbo κατατέμνω Lv 21:5 y 1 R 18:28, aunque emplea φοιβήσετε en Dt 14:1. La Vulgata utiliza vocabulario de incisión en los tres contextos. Las correspondencias traducidas no equivalen a identidad de raíces hebreas. Ninguno de estos paralelos reproduce כתבת קעקע."
         }
-],
+      ],
       "historical": [
         {
           "kind": "text",
@@ -719,8 +801,18 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Relación composicional con Levítico",
           "text": "Altmann propone que Levítico 21 y Levítico 19:27-28 probablemente adoptan y responden a Deuteronomio 14:1-2, dado el vínculo entre las prácticas de duelo y la santidad del pueblo. Esta es una hipótesis de historia de la composición bíblica. Debe conservarse como propuesta académica y no confundirse con una afirmación explícita de los propios pasajes."
+        },
+        {
+          "kind": "text",
+          "label": "Evidencia histórica: Roberts y el texto de Ras Shamra",
+          "text": "J. J. M. Roberts (1970, pp. 76-77) analiza un texto sapiencial acadio hallado en Ugarit, R.S. 25.460, publicado por Nougayrol en Ugaritica V (1968, n.º 162, línea 11'). Copiado aproximadamente hacia 1300 a. C., el documento presenta preparativos funerarios y compara el comportamiento de los hermanos del doliente con el de figuras extáticas. Roberts lo considera un paralelo de las incisiones en el duelo y la profecía extática. Advierte que el hallazgo en Ugarit no permite localizar geográficamente la práctica: la lengua y la composición podrían apuntar más al este. No se ha consultado directamente la edición cuneiforme de Nougayrol."
+        },
+        {
+          "kind": "text",
+          "label": "Límite histórico y causal",
+          "text": "La práctica de los profetas de Baal aparece dentro de una invocación religiosa. Es razonable inferir que buscaban una respuesta, pero el versículo no explica la teoría ritual de la sangre, ni demuestra que las incisiones se hicieran para inducir éxtasis o como sacrificio personal. El paralelo de Roberts apoya la comparación histórica, no una identificación de todos los ritos ni del tatuaje."
         }
-],
+      ],
       "exegesis": [
         {
           "kind": "table",
@@ -853,8 +945,44 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Resultado exegético de la comparación con Levítico 19:28 y 21:5",
           "text": "Deuteronomio 14:1 aporta evidencia directa de que determinadas incisiones corporales y modificaciones del cabello se asociaban con el duelo por los muertos. Comparte con Levítico 21:5 el término קרחה y el marco de santidad, mientras que Levítico 19:28 utiliza otra raíz para la sajadura (שרט) y añade una cláusula diferente sobre כתבת קעקע. Deuteronomio 14:1 refuerza el contexto de duelo de las incisiones, pero no demuestra que la marca de Levítico 19:28 sea una práctica funeraria ni define el alcance de los tatuajes."
+        },
+        {
+          "kind": "table",
+          "label": "Comparación de los cuatro pasajes",
+          "headers": [
+            "Pasaje",
+            "Acción y contexto",
+            "Alcance"
+          ],
+          "rows": [
+            [
+              "Levítico 19:28",
+              "Sajaduras por un fallecido (שרט); marcas corporales (כתבת קעקע).",
+              "Dos prohibiciones; la finalidad de la segunda queda abierta."
+            ],
+            [
+              "Levítico 21:5",
+              "Incisiones (שרט) y otras restricciones sacerdotales.",
+              "Paralelo de la primera cláusula de Lv 19:28."
+            ],
+            [
+              "Deuteronomio 14:1-2",
+              "Incisiones (גדד) y calvicie por un muerto; identidad santa.",
+              "Prohibición funeraria explícita."
+            ],
+            [
+              "1 Reyes 18:28",
+              "Incisiones (גדד) según costumbre en el culto a Baal.",
+              "Descripción narrativa de una práctica cultual, no mandato ni prohibición de tatuajes."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Resultado exegético de 1 Reyes 18:28",
+          "text": "Una misma raíz hebrea puede describir incisiones en circunstancias funerarias y cultuales diferentes. La expresión כמשפטם refuerza el carácter habitual del rito. El relato contrasta el esfuerzo de los profetas con la ausencia de respuesta de Baal. No contiene כתבת קעקע, ni describe inscripciones o pigmentación corporal."
         }
-],
+      ],
       "hermeneutics": [
         {
           "kind": "text",
@@ -875,8 +1003,13 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Alcance de la aplicación cristiana",
           "text": "La referencia de Guzik a 1 Tesalonicenses 4:13 no prohíbe el duelo ni la expresión de tristeza; el propio comentario reconoce que los creyentes pueden llorar la muerte de sus seres queridos, pero con esperanza. La aplicación debe limitarse a la diferencia entre una esperanza cristiana y una práctica ritual de duelo, sin convertir el texto en una condena general de las costumbres funerarias actuales. Las referencias a 1 Pedro 2:9 y Efesios 1:18 son conexiones teológicas posteriores, no equivalencias léxicas con Deuteronomio 14:2."
+        },
+        {
+          "kind": "text",
+          "label": "David Guzik sobre 1 Reyes 18:28-29",
+          "text": "Guzik interpreta la conducta como devoción intensa a una divinidad incapaz de responder y contrasta el celo con el conocimiento verdadero de Dios. Esta es una lectura teológica del relato y no una declaración de que la sinceridad psicológica de cada participante esté demostrada. Su aplicación critica la idolatría, pero no establece una prohibición universal de las marcas corporales."
         }
-],
+      ],
       "positions": [
         {
           "kind": "table",
@@ -990,8 +1123,39 @@ window.SN_STUDIES = {
               "Evaluación académica de una hipótesis, no consenso definitivo."
             ]
           ]
+        },
+        {
+          "kind": "table",
+          "label": "Interpretaciones del rito de 1 Reyes 18:28",
+          "headers": [
+            "Fuente",
+            "Propuesta",
+            "Límite"
+          ],
+          "rows": [
+            [
+              "David Guzik",
+              "Celo y devoción religiosa sin respuesta de Baal.",
+              "Comentario expositivo; distinguir su valoración de la descripción narrativa."
+            ],
+            [
+              "Donald J. Wiseman, citado por Guzik",
+              "Las incisiones podían buscar la compasión o respuesta de una deidad; cita un paralelo conservado en Ugarit.",
+              "Cita indirecta; el comentario original de Wiseman queda pendiente. Roberts advierte que el lugar de hallazgo no demuestra el origen del rito."
+            ],
+            [
+              "Adam Clarke",
+              "Interpreta la sangre propia como intento de obtener una reacción divina cuando el sacrificio animal no la produjo.",
+              "Comentario a 1 R 18:28 localizado directamente en edición digital; hipótesis exegética, no motivo declarado por los personajes."
+            ],
+            [
+              "J. J. M. Roberts (1970)",
+              "Paralelo histórico entre incisiones funerarias y profecía extática.",
+              "Artículo consultado directamente; no demuestra causalidad ritual ni el origen geográfico preciso."
+            ]
+          ]
         }
-],
+      ],
       "evidence": [
         {
           "kind": "table",
@@ -1068,8 +1232,39 @@ window.SN_STUDIES = {
               "No demostrado por este pasaje."
             ]
           ]
+        },
+        {
+          "kind": "table",
+          "label": "Evaluación de afirmaciones sobre 1 Reyes 18:28",
+          "headers": [
+            "Afirmación",
+            "Fundamento",
+            "Estado y límite"
+          ],
+          "rows": [
+            [
+              "Las incisiones se presentan como costumbre del grupo en una invocación a Baal.",
+              "Texto de 18:28 y contexto de 18:20-29; כמשפטם.",
+              "Sostenido textualmente."
+            ],
+            [
+              "La raíz גדד coincide con la de Dt 14:1.",
+              "Interlineal hebreo y BDB H1413.",
+              "Sostenido lingüísticamente; finalidad distinta."
+            ],
+            [
+              "La sangre buscaba despertar compasión divina o inducir éxtasis.",
+              "Interpretaciones de Wiseman, Clarke y Roberts.",
+              "Hipótesis; el texto no especifica el mecanismo."
+            ],
+            [
+              "La práctica demuestra que toda marca corporal es idolátrica.",
+              "No aparece כתבת קעקע ni descripción de tatuaje.",
+              "No demostrado."
+            ]
+          ]
         }
-],
+      ],
       "conclusions": [
         {
           "kind": "table",
@@ -1188,8 +1383,13 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Conclusión de la unidad",
           "text": "Deuteronomio 14:1-2 prohíbe dos prácticas corporales vinculadas expresamente al duelo por los muertos y fundamenta esa separación en la identidad de Israel como pueblo de YHWH, santo y elegido. El pasaje aporta contexto para comprender las prácticas de incisión y rasurado del antiguo Israel. No define la marca de Levítico 19:28 ni resuelve por sí solo la cuestión de los tatuajes contemporáneos."
+        },
+        {
+          "kind": "text",
+          "label": "Conclusión provisional de 1 Reyes 18:28",
+          "text": "Las incisiones no se limitaban al duelo en los contextos bíblicos examinados. Deuteronomio 14:1 contiene una prohibición funeraria; 1 Reyes 18:28 describe una práctica de invocación a Baal. Su parentesco léxico no convierte ambas motivaciones en una sola ni permite trasladar la condena de la idolatría a cualquier tatuaje actual. El estudio continúa abierto."
         }
-],
+      ],
       "sources": [
         {
           "kind": "table",
@@ -1479,8 +1679,83 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Criterio de atribución para Deuteronomio 14",
           "text": "Las capturas del interlineal hebreo, la Septuaginta y la Vulgata se registran como materiales aportados por el usuario. El texto siríaco se consultó en una edición digital externa. Las interpretaciones de Guzik se clasifican como comentario expositivo; las citas que Guzik atribuye a Thompson y Morgan permanecen como referencias indirectas hasta consultar las obras originales. Las propuestas académicas de Olyan, Otto, Gertz y Altmann se distinguen de lo que afirma directamente el texto bíblico."
+        },
+        {
+          "kind": "table",
+          "label": "Fuentes de 1 Reyes 18:28",
+          "headers": [
+            "Fuente",
+            "Material",
+            "Límite"
+          ],
+          "rows": [
+            [
+              "Interlineal hebreo, LXX y Vulgata de Logos",
+              "Tres capturas aportadas por el usuario.",
+              "Ediciones concretas de las capturas no identificadas."
+            ],
+            [
+              "BDB, entrada גדד",
+              "Sentidos y ejemplos de Dt 14:1 y 1 R 18:28.",
+              "Consulta digital de la entrada."
+            ],
+            [
+              "Peshitta.eu y BiblIndex",
+              "Texto siríaco de 1 R 18:28.",
+              "Consulta digital; edición crítica y análisis léxico pendientes."
+            ],
+            [
+              "David Guzik, Enduring Word, 1 Reyes 18",
+              "Comentario a 18:28-29, aportado por el usuario y cotejado con el sitio.",
+              "Wiseman permanece como cita indirecta."
+            ],
+            [
+              "Adam Clarke, Commentary on the Bible, 1 Kings 18:28",
+              "Comentario localizado en edición digital.",
+              "Interpretación, no testimonio antiguo."
+            ],
+            [
+              "J. J. M. Roberts, A New Parallel to I Kings 18:28–29, Journal of Biblical Literature 89/1 (1970), 76-77",
+              "Artículo consultado, incluido su facsímil; R.S. 25.460.",
+              "Edición original de Nougayrol no consultada."
+            ]
+          ]
+        },
+        {
+          "kind": "links",
+          "label": "Enlaces de consulta de 1 Reyes 18:28",
+          "items": [
+            {
+              "title": "Texto hebreo WLC",
+              "url": "https://mail.openbible.com/text/1_kings/18-28.htm"
+            },
+            {
+              "title": "Septuaginta",
+              "url": "https://www.die-bibel.de/en/bible/LXX%2CVUL/1KI.18"
+            },
+            {
+              "title": "Peshitta",
+              "url": "https://www.peshitta.eu/ot/1kings/18.html"
+            },
+            {
+              "title": "BDB, גדד",
+              "url": "https://www.openbible.com/strongs/hebrew/1413.htm"
+            },
+            {
+              "title": "David Guzik",
+              "url": "https://es.enduringword.com/comentario-biblico/1-de-reyes-18/"
+            },
+            {
+              "title": "Adam Clarke",
+              "url": "https://godrules.net/library/clarke/clarke1kin18.htm"
+            },
+            {
+              "title": "J. J. M. Roberts (1970)",
+              "url": "https://www.jstor.org/stable/3263640"
+            }
+          ]
         }
-]
+      ]
     }
   }
 };
