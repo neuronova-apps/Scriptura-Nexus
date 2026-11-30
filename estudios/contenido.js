@@ -715,7 +715,7 @@ window.SN_STUDIES = {
         {
           "kind": "text",
           "label": "Conclusión de la unidad",
-          "text": "La unidad de Levítico 19:28 queda consolidada únicamente como recopilación textual, lingüística y exegética preliminar. No constituye la conclusión general de SN-001 ni determina todavía si tatuarse es pecado."
+          "text": "La unidad de Levítico 19:28 y su comparación con Levítico 21:5 quedan consolidadas como análisis textual, lingüístico y exegético parcial. La relación directa entre ambos pasajes se limita a la prohibición de sajaduras; no determina la finalidad de la segunda cláusula de Levítico 19:28 ni ofrece todavía una conclusión general sobre si tatuarse es pecado."
         },
         {
           "kind": "table",
