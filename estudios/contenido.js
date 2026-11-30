@@ -866,7 +866,7 @@ window.SN_STUDIES = {
             [
               "Septuaginta",
               "Texto griego de Levítico 21:5, especialmente ἐπὶ νεκρῷ y ἐντομίδας.",
-              "Consulta externa en la edición digital LXX de die-bibel.de; no procede de Logos y la edición crítica exacta debe identificarse antes de fijar una referencia bibliográfica más precisa."
+              "Alfred Rahlfs, Septuaginta, segunda edición revisada por Robert Hanhart (Stuttgart: Deutsche Bibelgesellschaft, 2006), consultada en la edición digital die-bibel.de; no procede de Logos."
             ],
             [
               "Vulgata",
