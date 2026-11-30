@@ -10,9 +10,21 @@ Scriptura Nexus es una plataforma de investigación y consulta bíblica que reco
 
 No pretende imponer una respuesta denominacional ni convertir una inferencia humana en un mandato divino. Examina las posturas católicas, protestantes y especialmente protestantes pentecostales, así como otras tradiciones cuando aporten al estudio. Todas se someten a los mismos criterios de rigor; la orientación preferente no predetermina los resultados. Una postura puede ser defendible sin ser concluyente. Si la evidencia permite una respuesta clara, se formula; si no, se explican las alternativas y los límites sin fabricar controversias ni equiparar posturas desigualmente respaldadas.
 
+## Principio de comprensión bíblica, discernimiento y respeto a la conciencia
+
+Scriptura Nexus tiene como finalidad comprender las enseñanzas de las Sagradas Escrituras mediante el análisis de su contenido, contexto histórico, cultural, lingüístico, exegético y teológico, procurando evitar interpretaciones condicionadas por prejuicios personales, tradiciones religiosas o posturas doctrinales preconcebidas.
+
+La investigación reconoce la autoridad de las Escrituras como fundamento normativo y distingue sus enseñanzas expresas de las interpretaciones humanas, las inferencias teológicas y las prácticas culturales o denominacionales.
+
+Su propósito no es juzgar a las personas, determinar su condición espiritual ni pronunciarse sobre su salvación o condenación. Busca proporcionar fundamentos bíblicos que favorezcan la comprensión, el discernimiento y la toma de decisiones conscientes, responsables y orientadas al cumplimiento de la voluntad de Dios.
+
+La ausencia de una prohibición explícita no constituye necesariamente una aprobación divina, así como la ausencia de una autorización expresa tampoco implica una prohibición. Cuando las evidencias bíblicas no permitan establecer una conclusión categórica, se reconocerán los límites de la investigación sin imponer afirmaciones que excedan el alcance de las Escrituras.
+
+Las conclusiones deberán responder a la evidencia disponible y no a la necesidad de justificar o condenar anticipadamente una determinada conducta.
+
 ## Canon bíblico adoptado y fuentes complementarias
 
-Scriptura Nexus adopta exclusivamente los 66 libros del canon protestante como fundamento normativo de la fe y de sus conclusiones bíblicas. Su orientación es protestante, con especial atención a la perspectiva pentecostal, sin excluir el examen riguroso de otras interpretaciones cristianas.
+Scriptura Nexus adopta exclusivamente los 66 libros del canon protestante como fundamento normativo de la fe y de sus conclusiones bíblicas. El canon adoptado corresponde a la tradición protestante. Las perspectivas pentecostales, protestantes, católicas, ortodoxas, judías y académicas se examinan según su pertinencia, con criterios comunes; ninguna orientación confesional predetermina los resultados.
 
 Los escritos deuterocanónicos, reconocidos como canónicos por otras tradiciones cristianas, no forman parte del canon bíblico adoptado por SN. Podrán leerse como textos religiosos e históricos complementarios, para identificar preguntas, comprender antecedentes, examinar interpretaciones o describir las enseñanzas de otras tradiciones. Su consulta no supone reconocerlos como Escrituras normativas ni atribuirles una autoridad equivalente a los 66 libros.
 
@@ -70,18 +82,31 @@ No se exigirá aplicar mecánicamente todos los recursos a cada estudio. Las con
 
 Ejemplos de análisis intertextual: SN-001 relacionará Levítico 19:28 con la vigencia de la Ley, el cuerpo como templo, la libertad cristiana, la conciencia y la responsabilidad, respetando el contexto de cada pasaje. SN-115 relacionará la honra a los padres con las obligaciones de estos, incluyendo Efesios 6:4 y Colosenses 3:21, sin utilizar la honra para justificar el maltrato.
 
+### Reglas editoriales transversales
+
+1. No predeterminar las respuestas antes de investigar.
+2. No convertir interpretaciones humanas en mandatos divinos.
+3. No utilizar versículos aislados de su contexto.
+4. No establecer conexiones bíblicas forzadas: justificar la pertinencia contextual y la necesidad de cada referencia.
+5. No favorecer ni descalificar una interpretación por su procedencia denominacional; aplicar criterios comunes de evaluación.
+6. No confundir ausencia de prohibición con aprobación ni ausencia de autorización con prohibición.
+7. No confundir falta de conveniencia con pecado sin fundamento adicional.
+8. No atribuir intenciones personales sin fundamento; distinguir conducta, contenido, intención y circunstancias cuando sea pertinente.
+9. No emitir juicios sobre la condición espiritual, la salvación o la condenación de las personas; distinguir discernimiento de una conducta y juicio sobre quien la realiza.
+10. Reconocer los límites de la evidencia bíblica y asignar criterios y grados únicamente a afirmaciones justificadas.
+
 ## Ocho criterios de respuesta
 
 | Código | Criterio | Alcance |
 |---|---|---|
-| C01 | Mandato explícito | Obligación expresamente establecida en las Escrituras. |
-| C02 | Prohibición explícita | Conducta expresamente prohibida en las Escrituras. |
-| C03 | Permisión explícita | Conducta expresamente autorizada en las Escrituras. |
-| C04 | Prohibición inferida | Prohibición derivada de principios bíblicos mediante una argumentación. |
-| C05 | Permisión inferida | Aceptación derivada de principios bíblicos mediante una argumentación. |
+| C01 | Mandato explícito | Obligación expresamente establecida en las Escrituras; identificar destinatarios, alcance y condiciones. |
+| C02 | Prohibición explícita | Conducta expresamente prohibida en las Escrituras; delimitar su alcance sin extenderla injustificadamente. |
+| C03 | Permisión explícita | Conducta expresamente autorizada en las Escrituras, dentro del alcance de la autorización. |
+| C04 | Prohibición inferida | Prohibición derivada de principios bíblicos mediante argumentación justificada; no equivale a un mandato explícito. |
+| C05 | Permisión inferida | Permisión derivada de principios bíblicos mediante argumentación justificada; no equivale a aprobación divina expresa. |
 | C06 | Aplicación condicionada | Valoración dependiente del contexto, circunstancias, motivaciones, conciencia o consecuencias. |
 | C07 | Interpretación abierta | Diferentes posturas razonablemente defendibles sin una determinación inequívoca. |
-| C08 | No determinado bíblicamente | Evidencia insuficiente para establecer una respuesta fundamentada. |
+| C08 | No determinado bíblicamente | Evidencia insuficiente para establecer una respuesta fundamentada tras el análisis pertinente; no implica prohibición ni autorización. No confundir con investigación pendiente. |
 
 Los criterios se aplican a afirmaciones concretas y no son necesariamente excluyentes. Se especificará a quién, cuándo y en qué contexto corresponde una enseñanza explícita antes de trasladarla a la actualidad. La ausencia de prohibición expresa no implica autorización automática, ni la ausencia de autorización expresa implica prohibición.
 
@@ -97,7 +122,7 @@ C07 no se aplicará a todas las preguntas: exige posturas con argumentos bíblic
 | 2 | Limitado | Evidencia indirecta, ambigua o con objeciones importantes. |
 | 1 | Insuficiente | Fundamentos insuficientes para sostener la afirmación. |
 
-El grado se justifica por afirmación o postura; no equivale a un porcentaje de verdad. Se distinguirá la certeza sobre el significado original de la certeza sobre su aplicación contemporánea. Una postura inferida puede tener respaldo sólido. Las interpretaciones sin fundamento suficiente no se presentan como alternativas igualmente válidas.
+El grado se justifica por afirmación o postura; no equivale a un porcentaje de verdad ni mide el pecado, la espiritualidad, la obediencia o la salvación de las personas. Se distinguirá la certeza sobre el significado original de la certeza sobre su aplicación contemporánea. Una postura inferida puede tener respaldo sólido. Las interpretaciones sin fundamento suficiente no se presentan como alternativas igualmente válidas.
 
 ## Apartados desplegables de cada investigación
 
