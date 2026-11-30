@@ -540,6 +540,34 @@ export const references = [
     "limit": "No equivale a una autorización explícita de los tatuajes.",
     "section": "hermeneutics",
     "nature": "Principio de libertad cristiana"
+  },
+  {
+    "id": "SN-001-R08",
+    "study": "SN-001",
+    "type": "direct",
+    "status": "analyzed",
+    "from": {
+      "book": "Lv",
+      "chapter": 19,
+      "verse": 28,
+      "chapterVerses": 37,
+      "label": "Levítico 19:28",
+      "chapterUrl": "https://ebible.org/spaRV1909/LEV19.htm",
+      "role": "principal"
+    },
+    "to": {
+      "book": "Lv",
+      "chapter": 21,
+      "verse": 5,
+      "chapterVerses": 24,
+      "label": "Levítico 21:5",
+      "chapterUrl": "https://ebible.org/spaRV1909/LEV21.htm",
+      "role": "complementary"
+    },
+    "reason": "Paralelo léxico y corporal: la familia שרט (H8295-H8296) y el término בשר (H1320) describen incisiones en la carne.",
+    "limit": "La correspondencia se refiere a la primera cláusula de Levítico 19:28. Levítico 21:5 no contiene el vocabulario de la segunda cláusula sobre marcas o inscripciones.",
+    "section": "biblical",
+    "nature": "Paralelo léxico y contextual sobre incisiones"
   }
 ];
 
@@ -557,5 +585,16 @@ export const verseCoverage = [
     status: "analyzed",
     section: "exegesis",
     reason: "Análisis textual, lingüístico y exegético preliminar de las dos cláusulas de Levítico 19:28; la finalidad histórica y la aplicación contemporánea siguen abiertas."
+  },
+  {
+    study: "SN-001",
+    book: "Lv",
+    chapter: 21,
+    verse: 5,
+    endVerse: 5,
+    chapterVerses: 24,
+    status: "analyzed",
+    section: "exegesis",
+    reason: "Análisis textual, léxico y comparativo de Levítico 21:5 con Levítico 19:28 mediante el WLC, la Septuaginta Rahlfs, la Vulgata Clementina y BDB. La captura específica del interlineal de Logos queda pendiente de cotejo."
   }
 ];
