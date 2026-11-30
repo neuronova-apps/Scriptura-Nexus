@@ -342,7 +342,7 @@ export const references = [
     "id": "SN-001-R01",
     "study": "SN-001",
     "type": "direct",
-    "status": "preliminary",
+    "status": "analyzed",
     "from": {
       "book": "Lv",
       "chapter": 19,
@@ -362,10 +362,10 @@ export const references = [
       "role": "complementary",
       "endVerse": 2
     },
-    "reason": "Incisiones corporales por los muertos y santidad de Israel.",
-    "limit": "La cercanía temática no demuestra que ambas cláusulas de Levítico tengan idéntico alcance ritual.",
+    "reason": "Deuteronomio 14:1-2 prohíbe expresamente incisiones y calvicie por el muerto y fundamenta la separación en la identidad de Israel como pueblo santo y elegido. El paralelo con Levítico 19:28 es temático; las raíces hebreas de la sajadura son distintas.",
+    "limit": "Deuteronomio 14:1 usa גדד, mientras Levítico 19:28 usa שרט y añade כתבת קעקע. El pasaje confirma el contexto de duelo de las prácticas descritas en Deuteronomio, pero no define por sí solo la marca de Levítico 19:28 ni los tatuajes contemporáneos.",
     "section": "biblical",
-    "nature": "Paralelismo temático inmediato"
+    "nature": "Paralelismo temático sobre prácticas corporales de duelo y santidad"
   },
   {
     "id": "SN-001-R02",
@@ -568,6 +568,34 @@ export const references = [
     "limit": "Levítico 21:5 no repite la cláusula כְּתֹבֶת קַעֲקַע ni expresa en el texto masorético «por un muerto» en la cláusula de las incisiones. No demuestra por sí solo la finalidad histórica de la segunda cláusula de Levítico 19:28.",
     "section": "biblical",
     "nature": "Paralelismo léxico y aplicación sacerdotal de la prohibición de sajaduras"
+  },
+  {
+    "id": "SN-001-R09",
+    "study": "SN-001",
+    "type": "direct",
+    "status": "preliminary",
+    "from": {
+      "book": "Dt",
+      "chapter": 14,
+      "verse": 1,
+      "chapterVerses": 29,
+      "label": "Deuteronomio 14:1",
+      "chapterUrl": "https://ebible.org/spaRV1909/DEU14.htm",
+      "role": "principal"
+    },
+    "to": {
+      "book": "1 R",
+      "chapter": 18,
+      "verse": 28,
+      "chapterVerses": 46,
+      "label": "1 Reyes 18:28",
+      "chapterUrl": "https://ebible.org/spaRV1909/1KI18.htm",
+      "role": "complementary"
+    },
+    "reason": "Ambos pasajes emplean la raíz hebrea גדד (H1413) para una acción de incisión corporal; 1 Reyes 18:28 sitúa esa práctica en el contexto del culto a Baal.",
+    "limit": "El contexto de 1 Reyes 18:28 aún no se ha analizado de forma individual. La coincidencia léxica no demuestra que la motivación de ambas prácticas sea idéntica.",
+    "section": "biblical",
+    "nature": "Coincidencia léxica directa; contexto de 1 Reyes pendiente"
   }
 ];
 
@@ -596,5 +624,16 @@ export const verseCoverage = [
     status: "analyzed",
     section: "exegesis",
     reason: "Análisis textual, lingüístico y comparativo con Levítico 19:28; se examinó la prohibición sacerdotal de incisiones y sus límites respecto de la cláusula sobre marcas corporales. Los versículos 21:1-4 y 21:6 se consultaron solo como contexto."
+  },
+  {
+    "study": "SN-001",
+    "book": "Dt",
+    "chapter": 14,
+    "verse": 1,
+    "endVerse": 2,
+    "chapterVerses": 29,
+    "status": "analyzed",
+    "section": "exegesis",
+    "reason": "Análisis textual, lingüístico, versional y exegético de las dos prohibiciones de duelo y su motivación en la identidad santa y elección de Israel. Se registraron las diferencias de la Septuaginta, Vulgata y Peshitta y el comentario de David Guzik."
   }
 ];
