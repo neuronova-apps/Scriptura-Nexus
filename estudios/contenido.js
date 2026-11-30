@@ -10,12 +10,12 @@ window.SN_STUDIES = {
         {
           "kind": "text",
           "label": "Respuesta general provisional: ¿tatuarse es pecado?",
-          "text": "Con los pasajes examinados hasta el momento, no se puede afirmar que todo tatuaje contemporáneo sea pecado por el solo hecho de estar tatuado. Levítico 19:28 sí contiene una prohibición explícita de sajaduras por causa de un fallecido y otra de marcas o inscripciones corporales, dirigida a Israel. Levítico 21:5, Deuteronomio 14:1-2 y 1 Reyes 18:28 permiten reconocer que las incisiones podían aparecer en contextos de duelo, santidad sacerdotal y culto a Baal. Sin embargo, ninguno de estos tres paralelos reproduce la expresión hebrea que designa la marca corporal en la segunda cláusula de Levítico 19:28."
+          "text": "Los pasajes examinados hasta el momento no bastan para sostener que todo tatuaje contemporáneo constituye pecado por el solo acto de tatuarse. Levítico 19:28 contiene una prohibición explícita de sajaduras por causa de un fallecido y otra de marcas o inscripciones corporales, dirigida a Israel. Levítico 21:5, Deuteronomio 14:1-2 y 1 Reyes 18:28 permiten reconocer contextos de incisiones vinculados al duelo, la santidad sacerdotal y el culto a Baal; ninguno de estos paralelos reproduce la expresión hebrea de la segunda cláusula de Levítico 19:28. La aplicación de esa disposición a los tatuajes cotidianos actuales sigue en investigación."
         },
         {
           "kind": "text",
           "label": "Qué se puede concluir y qué sigue pendiente",
-          "text": "No es correcto declarar que todo tatuaje tiene necesariamente un origen funerario o idolátrico basándose solo en estos pasajes. Tampoco es correcto concluir que cualquier tatuaje está permitido. Queda por investigar el significado y la finalidad histórica de la segunda cláusula de Levítico 19:28, la relación de la Ley mosaica con el nuevo pacto y los principios cristianos aplicables a los motivos, el contenido, el cuidado del cuerpo y la conciencia. Esta respuesta es provisional; no constituye una autorización ni una condena universal."
+          "text": "La insuficiencia de evidencia para establecer una prohibición general no constituye aprobación divina ni permiso automático. Tampoco corresponde afirmar que todo tatuaje tiene un significado funerario o idolátrico. El estudio distingue el acto de tatuarse de su contenido, motivación, significado y finalidad. Queda por examinar el alcance histórico de Levítico 19:28, la relación con el nuevo pacto y los principios pertinentes de cuidado del cuerpo, conveniencia, libertad, conciencia y responsabilidad. La finalidad es comprender la enseñanza bíblica y orientar el discernimiento, no juzgar la condición espiritual ni determinar la salvación o condenación de las personas."
         }
       ],
       "concepts": [
@@ -49,6 +49,47 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Criterio de delimitación",
           "text": "En el estudio se diferenciará el significado de las expresiones antiguas, la práctica histórica a la que pudieron referirse y la evaluación de los tatuajes actuales. Una traducción moderna mediante la palabra «tatuaje» no resuelve por sí sola la equivalencia histórica ni la aplicación teológica."
+        },
+        {
+          "kind": "text",
+          "label": "Delimitación de los tatuajes contemporáneos",
+          "text": "El objeto principal son los tatuajes comunes o cotidianos de carácter estético, personal, afectivo o conmemorativo: diseños, animales, flores, nombres propios o familiares y fechas significativas. El recuerdo de un familiar fallecido no se equipara anticipadamente con una práctica funeraria ritual antigua. La clasificación describe situaciones de estudio y no constituye una valoración bíblica definitiva."
+        },
+        {
+          "kind": "table",
+          "label": "Situaciones de aplicación y límites interpretativos",
+          "headers": [
+            "Situación",
+            "Aspecto a examinar",
+            "Límite"
+          ],
+          "rows": [
+            [
+              "Diseño artístico, animal, flor o nombre propio",
+              "Preferencia estética o identidad personal.",
+              "No presupone aprobación ni prohibición."
+            ],
+            [
+              "Nombre de un familiar fallecido o fecha significativa",
+              "Recuerdo afectivo y diferencia respecto de un rito funerario.",
+              "No atribuir finalidad ritual por la sola conmemoración."
+            ],
+            [
+              "Versículo o símbolo religioso",
+              "Significado, motivación y finalidad.",
+              "No presume aprobación por el contenido religioso."
+            ],
+            [
+              "Calavera, cruz invertida, número 666 u otro símbolo ambiguo",
+              "Significado cultural, contextual y personal.",
+              "No atribuir intención blasfema, satánica o idolátrica únicamente por la imagen."
+            ],
+            [
+              "Mensaje deliberado de odio, blasfemia o exaltación del mal",
+              "Contenido e intención establecidos; principios bíblicos pertinentes.",
+              "Evaluar el mensaje independientemente del medio corporal, sin juzgar a la persona."
+            ]
+          ]
         }
       ],
       "biblical": [
@@ -1049,6 +1090,16 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "David Guzik sobre 1 Reyes 18:28-29",
           "text": "Guzik interpreta la conducta como devoción intensa a una divinidad incapaz de responder y contrasta el celo con el conocimiento verdadero de Dios. Esta es una lectura teológica del relato y no una declaración de que la sinceridad psicológica de cada participante esté demostrada. Su aplicación critica la idolatría, pero no establece una prohibición universal de las marcas corporales."
+        },
+        {
+          "kind": "text",
+          "label": "Discernimiento, libertad y responsabilidad",
+          "text": "El estudio distinguirá la capacidad personal de decidir de la libertad cristiana responsable. La ausencia de prohibición expresa no equivale a aprobación; la falta de conveniencia tampoco equivale automáticamente a pecado. Cuando exista un contenido o propósito contrario a una enseñanza bíblica, se examinará esa conducta mediante los pasajes directamente pertinentes, sin atribuir intenciones a partir de la apariencia ni trasladar la valoración a la salvación de quien lleva el tatuaje."
+        },
+        {
+          "kind": "text",
+          "label": "Secuencia de análisis complementario",
+          "text": "Se estudiarán, según su pertinencia contextual, 1 Corintios 6:12-20 (cuerpo y libertad); Mateo 5:17-20 y Hechos 15:1-29 (Ley y gentiles); 1 Corintios 10:23-33 (conveniencia y edificación); Romanos 14 (conciencia y juicio); Gálatas 5:13-26 (libertad responsable); y Colosenses 3:5-10 (contenido y motivaciones moralmente relevantes). Son unidades de trabajo pendientes, no conclusiones ni permisos. No se incorporarán textos remotos únicamente para justificar una posición."
         }
       ],
       "positions": [
@@ -1222,9 +1273,9 @@ window.SN_STUDIES = {
             ],
             [
               "Todo tatuaje contemporáneo constituye una infracción de Levítico 19:28.",
-              "C08 · No determinado bíblicamente",
+              "Pendiente de asignación",
               "No asignado.",
-              "La aplicación actual requiere un análisis hermenéutico, histórico y teológico que todavía no se ha completado."
+              "La investigación histórica y hermenéutica continúa. No se asigna C08 como conclusión definitiva antes de completar el análisis pertinente."
             ]
           ]
         },
@@ -1304,6 +1355,11 @@ window.SN_STUDIES = {
               "No demostrado."
             ]
           ]
+        },
+        {
+          "kind": "text",
+          "label": "Criterio de valoración y límites personales",
+          "text": "Los criterios C01-C08 y los grados de respaldo se aplican a afirmaciones concretas y a su fundamento bíblico, no al grado de pecado o a la condición espiritual de las personas. Se distinguirá el significado original del texto, la inferencia hermenéutica y las condiciones de aplicación actual. La ausencia de una prohibición o permisión expresa no autoriza a afirmar automáticamente su contrario."
         }
       ],
       "conclusions": [
@@ -1429,6 +1485,11 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Conclusión provisional de 1 Reyes 18:28",
           "text": "Las incisiones no se limitaban al duelo en los contextos bíblicos examinados. Deuteronomio 14:1 contiene una prohibición funeraria; 1 Reyes 18:28 describe una práctica de invocación a Baal. Su parentesco léxico no convierte ambas motivaciones en una sola ni permite trasladar la condena de la idolatría a cualquier tatuaje actual. El estudio continúa abierto."
+        },
+        {
+          "kind": "text",
+          "label": "Alcance del discernimiento",
+          "text": "La investigación no tiene por finalidad condenar, justificar anticipadamente ni pronunciarse sobre la salvación de una persona. Las conclusiones se limitarán a las conductas y condiciones que las evidencias permitan examinar. Los tatuajes comunes o cotidianos constituyen el foco principal; los contenidos explícitamente ofensivos se valorarán, cuando corresponda, por los principios bíblicos pertinentes a su significado e intención, sin convertir una imagen ambigua en prueba de la motivación de quien la lleva."
         }
       ],
       "sources": [
