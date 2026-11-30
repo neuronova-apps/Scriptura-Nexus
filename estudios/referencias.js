@@ -573,7 +573,7 @@ export const references = [
     "id": "SN-001-R09",
     "study": "SN-001",
     "type": "direct",
-    "status": "preliminary",
+    "status": "analyzed",
     "from": {
       "book": "Dt",
       "chapter": 14,
@@ -592,10 +592,10 @@ export const references = [
       "chapterUrl": "https://ebible.org/spaRV1909/1KI18.htm",
       "role": "complementary"
     },
-    "reason": "Ambos pasajes emplean la raíz hebrea גדד (H1413) para una acción de incisión corporal; 1 Reyes 18:28 sitúa esa práctica en el contexto del culto a Baal.",
-    "limit": "El contexto de 1 Reyes 18:28 aún no se ha analizado de forma individual. La coincidencia léxica no demuestra que la motivación de ambas prácticas sea idéntica.",
+    "reason": "Ambos pasajes emplean גדד (H1413) para incisiones; Dt 14:1 las prohíbe por un muerto y 1 R 18:28 las describe como costumbre cultual de los profetas de Baal.",
+    "limit": "Coincidencia léxica con contextos diferentes; ninguno de los dos pasajes contiene כתבת קעקע.",
     "section": "biblical",
-    "nature": "Coincidencia léxica directa; contexto de 1 Reyes pendiente"
+    "nature": "Paralelismo léxico directo con contraste funerario y cultual"
   }
 ];
 
@@ -635,5 +635,16 @@ export const verseCoverage = [
     "status": "analyzed",
     "section": "exegesis",
     "reason": "Análisis textual, lingüístico, versional y exegético de las dos prohibiciones de duelo y su motivación en la identidad santa y elección de Israel. Se registraron las diferencias de la Septuaginta, Vulgata y Peshitta y el comentario de David Guzik."
+  },
+  {
+    "study": "SN-001",
+    "book": "1 R",
+    "chapter": 18,
+    "verse": 28,
+    "endVerse": 28,
+    "chapterVerses": 46,
+    "status": "analyzed",
+    "section": "exegesis",
+    "reason": "Análisis de la raíz גדד, versiones antiguas, costumbre cultual y comparación con Dt 14:1. Se consultó 18:20-29 como contexto."
   }
 ];
