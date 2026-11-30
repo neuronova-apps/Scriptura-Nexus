@@ -587,14 +587,14 @@ export const verseCoverage = [
     reason: "Análisis textual, lingüístico y exegético preliminar de las dos cláusulas de Levítico 19:28; la finalidad histórica y la aplicación contemporánea siguen abiertas."
   },
   {
-    "study": "SN-001",
-    "book": "Lv",
-    "chapter": 21,
-    "verse": 5,
-    "endVerse": 5,
-    "chapterVerses": 24,
-    "status": "analyzed",
-    "section": "exegesis",
-    "reason": "Análisis textual, lingüístico y comparativo con Levítico 19:28; se examinó la prohibición sacerdotal de incisiones y sus límites respecto de la cláusula sobre marcas corporales. Los versículos 21:1-4 y 21:6 se consultaron solo como contexto."
+    study: "SN-001",
+    book: "Lv",
+    chapter: 21,
+    verse: 5,
+    endVerse: 5,
+    chapterVerses: 24,
+    status: "analyzed",
+    section: "exegesis",
+    reason: "Análisis textual, lingüístico y comparativo con Levítico 19:28; se examinó la prohibición sacerdotal de incisiones y sus límites respecto de la cláusula sobre marcas corporales. Los versículos 21:1-4 y 21:6 se consultaron solo como contexto."
   }
 ];
