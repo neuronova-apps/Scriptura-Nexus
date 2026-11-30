@@ -10,7 +10,7 @@ window.SN_STUDIES = {
         {
           "kind": "text",
           "label": "Respuesta provisional de esta unidad",
-          "text": "Levítico 19:28 presenta dos prohibiciones: la primera se refiere a las sajaduras corporales realizadas por un muerto; la segunda, a marcas o inscripciones realizadas sobre el cuerpo. El texto hebreo, la Septuaginta y la Vulgata conservan esta distinción, aunque describen la segunda práctica con vocabulario diferente. Los materiales reunidos todavía no permiten determinar con certeza la finalidad histórica de esa segunda marca ni establecer su aplicación a todas las modalidades de tatuaje contemporáneo. Esta unidad, por tanto, no ofrece aún una respuesta definitiva a la pregunta general de SN-001."
+          "text": "Levítico 19:28 presenta dos prohibiciones: la primera se refiere a las sajaduras corporales realizadas por un muerto; la segunda, a marcas o inscripciones realizadas sobre el cuerpo. El texto hebreo, la Septuaginta y la Vulgata conservan esta distinción, aunque la primera prohibición de Deuteronomio 14:1 presenta una dificultad particular en la lectura griega φοιβήσετε. La Peshitta ofrece una formulación siríaca propia y el comentario de David Guzik aporta una aplicación evangélica que se mantiene separada de la evidencia lingüística. Deuteronomio 14:1-2 confirma el contexto de duelo para las incisiones y el rasurado, pero no define la segunda cláusula de Levítico 19:28 ni su aplicación a todas las modalidades de tatuaje contemporáneo. Esta unidad, por tanto, no ofrece aún una respuesta definitiva a la pregunta general de SN-001."
         }
       ],
       "concepts": [
@@ -97,6 +97,52 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Relación entre los destinatarios",
           "text": "Levítico 19 se introduce como una comunicación dirigida a toda la congregación de Israel (19:1-2). Levítico 21:1 dirige estas disposiciones a los sacerdotes, hijos de Aarón. Por tanto, Levítico 21:5 vuelve a formular para el grupo sacerdotal una prohibición de incisiones que ya aparece en la legislación dirigida a Israel en general. La repetición confirma el alcance de la norma sobre las sajaduras, pero no convierte a Levítico 21:5 en una repetición de la prohibición de marcas o inscripciones de Levítico 19:28."
+        },
+        {
+          "kind": "text",
+          "label": "Deuteronomio 14:1-2: identidad y prácticas de duelo",
+          "text": "Deuteronomio 14:1 comienza identificando a Israel como hijos del Señor su Dios y prohíbe dos acciones corporales vinculadas expresamente al muerto: hacerse incisiones y colocar una calva entre los ojos. El versículo 2 fundamenta la identidad del pueblo en su condición de pueblo santo, elegido por YHWH y destinado a ser su posesión especial. La prohibición no aparece aislada: la identidad filial y la santidad del pueblo funcionan como marco teológico de la conducta exigida."
+        },
+        {
+          "kind": "text",
+          "label": "Contexto literario de Deuteronomio 14",
+          "text": "Los versículos 1-2 forman el marco inicial de Deuteronomio 14; a partir del versículo 3 comienza la regulación de alimentos prohibidos y permitidos, que se desarrolla hasta el versículo 21. La condición de pueblo santo reaparece en 14:21. Peter Altmann observa que los versículos de marco vinculan las prácticas de duelo y la alimentación con la identidad diferenciada de Israel. La prohibición de duelo no debe separarse de esa estructura literaria."
+        },
+        {
+          "kind": "table",
+          "label": "Relaciones bíblicas relevantes",
+          "headers": [
+            "Pasaje",
+            "Coincidencia",
+            "Límite de la relación"
+          ],
+          "rows": [
+            [
+              "Levítico 19:28",
+              "Prohíbe sajaduras corporales y una marca o inscripción en la carne; comparte el tema de prácticas corporales reguladas.",
+              "Deuteronomio 14:1 usa גדד, no שרט ni כתבת קעקע. La semejanza es temática, no una identidad léxica de las dos cláusulas."
+            ],
+            [
+              "Levítico 21:5",
+              "Comparte el término קרחה para la calvicie y el marco de restricciones corporales por santidad.",
+              "La incisión de Levítico 21:5 usa la familia שרט; Deuteronomio 14:1 usa גדד."
+            ],
+            [
+              "1 Reyes 18:28",
+              "Emplea la misma raíz גדד para las incisiones realizadas por los profetas de Baal.",
+              "El contexto cultual de 1 Reyes 18:28 debe analizarse por separado antes de equipararlo con todas las prácticas de duelo."
+            ],
+            [
+              "Jeremías 16:6; 41:5; 47:5",
+              "Presentan prácticas de incisión o rasurado relacionadas con el duelo y el muerto.",
+              "En esos pasajes las prácticas no reciben siempre una valoración explícitamente negativa; el contexto determina su función."
+            ],
+            [
+              "Deuteronomio 21:10-14",
+              "Permite que una mujer cautiva se rape la cabeza durante un periodo de duelo por su familia.",
+              "Es una situación jurídica distinta y no elimina la prohibición general de 14:1."
+            ]
+          ]
         }
 ],
       "linguistic": [
@@ -382,6 +428,152 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Valor de la correspondencia griega",
           "text": "La Septuaginta emplea ἐντομίδας tanto en Levítico 19:28 como en Levítico 21:5 para las incisiones. Esto refuerza la relación textual entre las dos prohibiciones de sajaduras. No obstante, la expresión ἐπὶ ψυχῇ de Levítico 19:28 y la expresión ἐπὶ νεκρῷ de Levítico 21:5 aparecen en segmentos diferentes: en 21:5 esta última acompaña la prohibición de rapar la cabeza, no la cláusula final sobre las incisiones."
+        },
+        {
+          "kind": "text",
+          "label": "Texto hebreo masorético de Deuteronomio 14:1",
+          "text": "בָּנִים אַתֶּם לַיהוָה אֱלֹהֵיכֶם לֹא תִתְגֹּדְדוּ וְלֹא־תָשִׂימוּ קָרְחָה בֵּין עֵינֵיכֶם לָמֵת׃"
+        },
+        {
+          "kind": "text",
+          "label": "Texto hebreo masorético de Deuteronomio 14:2",
+          "text": "כִּי עַם קָדוֹשׁ אַתָּה לַיהוָה אֱלֹהֶיךָ וּבְךָ בָּחַר יְהוָה לִהְיוֹת לוֹ לְעַם סְגֻלָּה מִכֹּל הָעַמִּים אֲשֶׁר עַל־פְּנֵי הָאֲדָמָה׃"
+        },
+        {
+          "kind": "table",
+          "label": "Términos hebreos principales",
+          "headers": [
+            "Forma",
+            "Transliteración",
+            "Strong",
+            "Observación"
+          ],
+          "rows": [
+            [
+              "בָּנִים אַתֶּם",
+              "bānîm ʾattem",
+              "H1121; H859",
+              "Vosotros sois hijos o hijos/descendientes; cláusula nominal que expresa la relación de Israel con YHWH."
+            ],
+            [
+              "תִתְגֹּדְדוּ",
+              "titgodedu",
+              "H1413",
+              "Verbo hitpoel/hithpoel, imperfecto, segunda persona masculina plural; en este contexto se interpreta como hacerse incisiones o sajaduras."
+            ],
+            [
+              "קָרְחָה",
+              "qārḥāh",
+              "H7144",
+              "Calvicie o zona rapada; aparece también en Levítico 21:5."
+            ],
+            [
+              "בֵּין עֵינֵיכֶם",
+              "bên ʿênêkhem",
+              "H996; H5869; H859",
+              "Literalmente, entre vuestros ojos; suele entenderse como la zona frontal de la cabeza."
+            ],
+            [
+              "לָמֵת",
+              "lāmet",
+              "H4191",
+              "Para el muerto o a causa de un muerto; aparece al final y se entiende como complemento de las dos prohibiciones."
+            ],
+            [
+              "עַם קָדוֹשׁ",
+              "ʿam qādôsh",
+              "H5971; H6918",
+              "Pueblo santo; sustenta la motivación teológica del mandato."
+            ],
+            [
+              "סְגֻלָּה",
+              "segullāh",
+              "H5459",
+              "Posesión especial, tesoro particular o propiedad preciada."
+            ],
+            [
+              "בָּחַר",
+              "bāḥar",
+              "H977",
+              "Elegir; el versículo atribuye la elección del pueblo a YHWH."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Nota lexicográfica sobre la raíz גדד",
+          "text": "La raíz גדד es poco frecuente y no aparece en otros pasajes del Pentateuco. Los léxicos no presentan una única organización de sus sentidos: HALOT distingue גדד I, hacerse incisiones, de גדד II, reunirse o agruparse; BDB reúne los usos bajo una entrada que contempla tanto cortarse como agruparse. En Deuteronomio 14:1 el contexto «para el muerto» favorece la lectura de incisiones de duelo, pero el número Strong H1413 por sí solo no resuelve toda la discusión semántica."
+        },
+        {
+          "kind": "text",
+          "label": "Septuaginta de Deuteronomio 14:1-2",
+          "text": "14:1 Υἱοί ἐστε κυρίου τοῦ θεοῦ ὑμῶν· οὐ φοιβήσετε, οὐκ ἐπιθήσετε φαλάκρωμα ἀνὰ μέσον τῶν ὀφθαλμῶν ὑμῶν ἐπὶ νεκρῷ. 14:2 ὅτι λαὸς ἅγιος εἶ κυρίῳ τῷ θεῷ σου, καὶ σὲ ἐξελέξατο κύριος ὁ θεός σου γενέσθαι σε αὐτῷ λαὸν περιούσιον ἀπὸ πάντων τῶν ἐθνῶν τῶν ἐπὶ προσώπου τῆς γῆς."
+        },
+        {
+          "kind": "text",
+          "label": "La lectura φοιβήσετε en la Septuaginta",
+          "text": "La edición griega reflejada en la captura presenta οὐ φοιβήσετε para la primera prohibición. El término es raro en la Septuaginta y no equivale de manera transparente al hebreo תִתְגֹּדְדוּ. La bibliografía lexicográfica citada por Peter Altmann registra propuestas como buscar un estado de éxtasis oracular, realizar una purificación o participar en ritos purificatorios. Altmann considera que la evidencia no favorece la explicación de éxtasis oracular. También señala que la lectura falta en varios manuscritos. Por ello, no debe traducirse ni interpretarse como si la Septuaginta dijera inequívocamente «no os cortéis»."
+        },
+        {
+          "kind": "text",
+          "label": "Vulgata de Deuteronomio 14:1-2",
+          "text": "14:1 Filii estote Domini Dei vestri non vos incidetis nec facietis calvitium super mortuo. 14:2 quoniam populus sanctus es Domino Deo tuo et te elegit ut sis ei in populum peculiarem de cunctis gentibus quae sunt super terram."
+        },
+        {
+          "kind": "text",
+          "label": "Observación sobre la Vulgata",
+          "text": "La Vulgata traduce la primera prohibición con non vos incidetis, «no os haréis incisiones», y la segunda con nec facietis calvitium, «ni haréis calvicie». La expresión super mortuo aparece al final y abarca naturalmente las dos acciones. En la cláusula inicial, Filii estote emplea una forma imperativa («sed hijos»), mientras que el hebreo presenta una cláusula nominal («sois hijos») y la Septuaginta utiliza ἐστε, presente indicativo."
+        },
+        {
+          "kind": "text",
+          "label": "Peshitta de Deuteronomio 14:1",
+          "text": "ܒܢܰܝ̈ܳܐ ܐܰܢ̱ܬܽܘܢ ܕܡܳܪܝܳܐ ܐܰܠܳܗܟܽܘܢ. ܠܳܐ ܬܶܬܥܰܪܕܽܘܢ ܘܠܳܐ ܬܶܥܒܕܽܘܢ ܩܽܘܕ̈ܚܳܬܳܐ ܒܶܝܬ ܥܰܝܢܰܝ̈ܟܽܘܢ ܥܰܠ ܡܺܝܬܳܐ."
+        },
+        {
+          "kind": "text",
+          "label": "Peshitta de Deuteronomio 14:2",
+          "text": "ܡܶܛܽܠ ܕܥܰܡܳܐ ܐܰܢ̱ܬ ܩܰܕܺܝܫܳܐ ܠܡܳܪܝܳܐ ܐܰܠܳܗܳܟ. ܘܠܳܟ ܓܒܳܐ ܡܳܪܝܳܐ ܐܰܠܳܗܳܟ ܕܬܶܗܘܶܐ ܠܶܗ. ܥܰܡܳܐ ܚܰܒܺܝܒܳܐ. ܛܳܒ ܡܶܢ ܟܽܠܗܽܘܢ ܥܰܡ̈ܡܶܐ ܕܥܰܠ ܐܰܦܰܝ̈ ܐܰܪܥܳܐ."
+        },
+        {
+          "kind": "table",
+          "label": "Comparación de las versiones antiguas",
+          "headers": [
+            "Versión",
+            "Deuteronomio 14:1",
+            "Deuteronomio 14:2",
+            "Observación"
+          ],
+          "rows": [
+            [
+              "Hebreo masorético",
+              "תִתְגֹּדְדוּ; תָשִׂימוּ קָרְחָה",
+              "עַם קָדוֹשׁ; עַם סְגֻלָּה",
+              "Dos acciones corporales por el muerto; identidad como hijos, pueblo santo y posesión especial."
+            ],
+            [
+              "Septuaginta",
+              "οὐ φοιβήσετε; οὐκ ἐπιθήσετε φαλάκρωμα",
+              "λαὸς ἅγιος; λαὸν περιούσιον",
+              "La primera expresión griega es inusual y discutida; la segunda se traduce como pueblo especial o posesión particular."
+            ],
+            [
+              "Vulgata",
+              "non vos incidetis; nec facietis calvitium super mortuo",
+              "populus sanctus; populum peculiarem",
+              "Traduce expresamente las incisiones y la calvicie; conserva la idea de pueblo peculiar."
+            ],
+            [
+              "Peshitta",
+              "ܬܶܬܥܰܪܕܽܘܢ; ܬܶܥܒܕܽܘܢ ܩܽܘܕ̈ܚܳܬܳܐ",
+              "ܥܰܡܳܐ ܩܰܕܺܝܫܳܐ; ܥܰܡܳܐ ܚܰܒܺܝܒܳܐ",
+              "Emplea expresiones siríacas propias para las acciones y presenta la condición de Israel como pueblo amado, más que como posesión especial en traducción literal."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Límite de la comparación siríaca",
+          "text": "La Peshitta emplea ܬܶܬܥܰܪܕܽܘܢ (tethʿardun) para la primera prohibición y ܩܽܘܕ̈ܚܳܬܳܐ (qūdḥātā) en la segunda. Son expresiones siríacas que requieren cotejo lexicográfico propio; no se debe afirmar que son equivalentes palabra por palabra a גדד y קרחה sin consultar la discusión especializada. David Talshir dedicó un estudio específico a תתערדון en la Peshitta y su relación con Deuteronomio 14:1. En el versículo 2, la Peshitta utiliza ܥܰܡܳܐ ܚܰܒܺܝܒܳܐ (pueblo amado) donde el hebreo tiene עַם סְגֻלָּה (pueblo de posesión especial). Es una traducción interpretativa, no evidencia por sí sola de una variante en el texto hebreo."
         }
 ],
       "historical": [
@@ -481,6 +673,52 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Distinción entre evidencia bíblica y reconstrucción histórica",
           "text": "Levítico 21:5 ofrece evidencia bíblica directa de una prohibición de incisiones para los sacerdotes. Los paralelos ugaríticos y los documentos mesopotámicos son testimonios históricos comparativos; no son textos normativos de Israel ni explican automáticamente la intención de cada cláusula de Levítico 19:28. Las propuestas de Olyan, Huehnergard, Liebowitz y Jacobs se conservan como interpretaciones académicas diferenciadas."
+        },
+        {
+          "kind": "text",
+          "label": "Paralelos bíblicos de las prácticas de duelo",
+          "text": "Deuteronomio 14:1 utiliza la raíz גדד, que aparece también en 1 Reyes 18:28 y en pasajes de Jeremías relacionados con el duelo, como 16:6, 41:5 y 47:5. La raíz קרח, asociada con la calvicie, aparece igualmente en textos de duelo. Estos paralelos confirman que las incisiones y el rasurado podían formar parte de expresiones corporales de duelo en el entorno bíblico. En 1 Reyes 18:28 las incisiones se realizan en el contexto del culto a Baal, por lo que ese pasaje será analizado de manera independiente."
+        },
+        {
+          "kind": "table",
+          "label": "Explicaciones académicas sobre la finalidad de las prohibiciones",
+          "headers": [
+            "Autor o propuesta",
+            "Argumento",
+            "Reserva"
+          ],
+          "rows": [
+            [
+              "Saul M. Olyan",
+              "Las incisiones dejan cicatrices y el rasurado entre los ojos puede tardar en desaparecer. Las señales corporales podían prolongar el duelo y entrar en tensión con los ritos de celebración.",
+              "Es una explicación histórico-ritual propuesta por Olyan; no aparece formulada expresamente en Deuteronomio 14:1."
+            ],
+            [
+              "Eckart Otto y Jan Gertz",
+              "Relacionan la expresión «entre vuestros ojos» con Deuteronomio 6:8 y la colocación de los signos en la frente; Gertz vincula la prohibición de cortar con la integridad corporal o un tabú de sangre.",
+              "Es una hipótesis alternativa; no debe presentarse como consenso."
+            ],
+            [
+              "Peter Altmann",
+              "Considera más convincente la explicación de Olyan para el contexto de Deuteronomio 14, sin excluir por completo la relación con Deuteronomio 6:8.",
+              "Su valoración es una posición académica argumentada, no una certeza textual."
+            ],
+            [
+              "David Talshir",
+              "Estudia específicamente el término siríaco תתערדון de la Peshitta en Deuteronomio 14:1 y su relación con traducciones y tradiciones midrásicas.",
+              "El artículo completo debe consultarse antes de atribuirle una conclusión sobre el significado del término."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Prácticas de duelo y diversidad de contextos",
+          "text": "Altmann observa que las prácticas de incisión y rasurado aparecen en distintos pasajes bíblicos, pero no reciben siempre una valoración negativa explícita. También recuerda que Deuteronomio 21:10-14 permite a una mujer cautiva raparse la cabeza durante un periodo de duelo. La prohibición de Deuteronomio 14:1 se refiere a prácticas concretas dentro de la identidad y santidad de Israel; no permite concluir que todo gesto de duelo o toda modificación del cabello estuviera prohibida en cualquier circunstancia."
+        },
+        {
+          "kind": "text",
+          "label": "Relación composicional con Levítico",
+          "text": "Altmann propone que Levítico 21 y Levítico 19:27-28 probablemente adoptan y responden a Deuteronomio 14:1-2, dado el vínculo entre las prácticas de duelo y la santidad del pueblo. Esta es una hipótesis de historia de la composición bíblica. Debe conservarse como propuesta académica y no confundirse con una afirmación explícita de los propios pasajes."
         }
 ],
       "exegesis": [
@@ -569,6 +807,52 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Límite interpretativo",
           "text": "El contexto sacerdotal y las referencias paralelas hacen plausible la relación de las incisiones con prácticas de duelo. No obstante, el texto masorético de Levítico 21:5 no especifica esa causa en la cláusula final. La Septuaginta y la Vulgata tampoco la expresan allí. La relación contextual no debe convertirse en una equivalencia gramatical que los testimonios textuales no contienen."
+        },
+        {
+          "kind": "table",
+          "label": "Estructura y alcance de Deuteronomio 14:1-2",
+          "headers": [
+            "Elemento",
+            "Texto y función",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "Identidad filial (14:1a)",
+              "«Hijos sois de YHWH vuestro Dios».",
+              "La identidad del pueblo precede y enmarca las prohibiciones."
+            ],
+            [
+              "Primera prohibición (14:1b)",
+              "No hacerse incisiones o sajaduras.",
+              "La raíz גדד se interpreta como acción corporal de duelo en este contexto."
+            ],
+            [
+              "Segunda prohibición (14:1c)",
+              "No colocar calvicie entre los ojos por el muerto.",
+              "La raíz קרח se refiere a una zona rapada o calva en la parte frontal de la cabeza."
+            ],
+            [
+              "Motivo (14:2)",
+              "Israel es pueblo santo, elegido y posesión especial de YHWH.",
+              "La santidad y elección explican la identidad diferenciada que enmarca la conducta."
+            ],
+            [
+              "Relación con el tatuaje",
+              "El pasaje no contiene כתבת קעקע ni el sustantivo שרט.",
+              "No constituye una prohibición textual directa de tatuajes contemporáneos."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Alcance sintáctico de «para el muerto»",
+          "text": "La expresión לָמֵת aparece al final de Deuteronomio 14:1. Las traducciones y los comentarios consultados la entienden como complemento de las dos acciones: hacerse incisiones y colocar calvicie. La Vulgata también sitúa super mortuo al final de ambas prohibiciones. Por tanto, el vínculo funerario es explícito para las dos prácticas del versículo."
+        },
+        {
+          "kind": "text",
+          "label": "Resultado exegético de la comparación con Levítico 19:28 y 21:5",
+          "text": "Deuteronomio 14:1 aporta evidencia directa de que determinadas incisiones corporales y modificaciones del cabello se asociaban con el duelo por los muertos. Comparte con Levítico 21:5 el término קרחה y el marco de santidad, mientras que Levítico 19:28 utiliza otra raíz para la sajadura (שרט) y añade una cláusula diferente sobre כתבת קעקע. Deuteronomio 14:1 refuerza el contexto de duelo de las incisiones, pero no demuestra que la marca de Levítico 19:28 sea una práctica funeraria ni define el alcance de los tatuajes."
         }
 ],
       "hermeneutics": [
@@ -581,8 +865,18 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Referencias de trabajo pendientes",
           "text": "Las conexiones existentes con Mateo 5:17-20, Hechos 15:19-29, Romanos 14, 1 Corintios 6:12-20, 1 Corintios 10:23-33 y Gálatas 5:13-26 permanecen como referencias preliminares. Cada una requiere análisis contextual antes de utilizarse como fundamento de una aplicación contemporánea."
+        },
+        {
+          "kind": "text",
+          "label": "Comentario de David Guzik sobre Deuteronomio 14:1-2",
+          "text": "Guzik interpreta las incisiones y el rasurado de la frente como prácticas de duelo presentes en culturas paganas del entorno de Israel y las vincula con rituales funerarios. En el versículo 2 entiende la santidad como separación para Dios y la elección como condición especial del pueblo. Su comentario aplica estos principios a los cristianos mediante 1 Tesalonicenses 4:13, 1 Pedro 2:9 y Efesios 1:18. Esta aplicación es homilética y teológica: no sustituye el análisis lingüístico ni demuestra que el mandato ritual se traslade literalmente a la Iglesia."
+        },
+        {
+          "kind": "text",
+          "label": "Alcance de la aplicación cristiana",
+          "text": "La referencia de Guzik a 1 Tesalonicenses 4:13 no prohíbe el duelo ni la expresión de tristeza; el propio comentario reconoce que los creyentes pueden llorar la muerte de sus seres queridos, pero con esperanza. La aplicación debe limitarse a la diferencia entre una esperanza cristiana y una práctica ritual de duelo, sin convertir el texto en una condena general de las costumbres funerarias actuales. Las referencias a 1 Pedro 2:9 y Efesios 1:18 son conexiones teológicas posteriores, no equivalencias léxicas con Deuteronomio 14:2."
         }
-      ],
+],
       "positions": [
         {
           "kind": "table",
@@ -660,6 +954,42 @@ window.SN_STUDIES = {
               "Confirma una recepción judía antigua de la relación normativa entre ambos pasajes, sin resolver por sí sola el origen histórico del rito."
             ]
           ]
+        },
+        {
+          "kind": "table",
+          "label": "Interpretaciones de Deuteronomio 14:1-2",
+          "headers": [
+            "Fuente",
+            "Interpretación",
+            "Valor y límite"
+          ],
+          "rows": [
+            [
+              "David Guzik",
+              "Lee las incisiones y el rasurado como ritos funerarios paganos; aplica la identidad de hijos y pueblo santo a la conducta cristiana y al modo de afrontar la muerte.",
+              "Aporta una lectura evangélica y homilética; su aplicación no determina por sí sola la continuidad normativa del precepto."
+            ],
+            [
+              "J. A. Thompson, citado por Guzik",
+              "Describe las incisiones y el rasurado como ritos de duelo del antiguo Cercano Oriente y menciona prácticas de mutilación corporal en otros pueblos.",
+              "La cita se conserva como referencia indirecta de Guzik; la obra original y su página deben verificarse antes de usarla como fuente primaria."
+            ],
+            [
+              "Saul M. Olyan",
+              "Relaciona las prohibiciones con la permanencia de las marcas corporales y la posible tensión entre duelo y celebración.",
+              "Hipótesis histórico-ritual que explica el contexto, no una causa declarada en el versículo."
+            ],
+            [
+              "Eckart Otto y Jan Gertz",
+              "Relacionan el rasurado entre los ojos con Deuteronomio 6:8 y la integridad corporal o el tabú de sangre.",
+              "Propuesta alternativa que debe mantenerse diferenciada."
+            ],
+            [
+              "Peter Altmann",
+              "Considera más persuasiva la explicación de Olyan para el contexto de Deuteronomio 14, aunque no excluye la conexión con Deuteronomio 6:8.",
+              "Evaluación académica de una hipótesis, no consenso definitivo."
+            ]
+          ]
         }
 ],
       "evidence": [
@@ -697,8 +1027,49 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Alcance de la valoración",
           "text": "El grado 5/5 se aplica exclusivamente a la afirmación textual de que el versículo contiene prohibiciones expresas. No se transfiere a la reconstrucción histórica del rito ni a la aplicación de la norma a los tatuajes contemporáneos. Las demás afirmaciones permanecen sin grado hasta contar con evidencias suficientes."
+        },
+        {
+          "kind": "table",
+          "label": "Evaluación provisional de las afirmaciones sobre Deuteronomio 14:1-2",
+          "headers": [
+            "Afirmación",
+            "Respaldo textual",
+            "Estado y límite"
+          ],
+          "rows": [
+            [
+              "Deuteronomio 14:1 prohíbe hacerse incisiones y colocar una calvicie por el muerto.",
+              "Hebreo masorético y Vulgata; contexto de la frase final לָמֵת.",
+              "Sostenido en el nivel textual."
+            ],
+            [
+              "La primera prohibición se relaciona con la raíz גדד y la acción de hacerse incisiones.",
+              "Interlineal hebreo, H1413 y paralelos bíblicos; la Septuaginta presenta una lectura griega inusual.",
+              "Sostenido contextualmente; el alcance lexicográfico y la historia textual de la LXX requieren cautela."
+            ],
+            [
+              "La Septuaginta traduce inequívocamente la primera prohibición como «cortarse».",
+              "La lectura φοιβήσετε es rara y discutida; se proponen sentidos relacionados con purificación o prácticas oraculares.",
+              "No sostenido como traducción inequívoca."
+            ],
+            [
+              "La Peshitta ofrece una traducción siríaca propia para las dos acciones.",
+              "Texto siríaco de Deuteronomio 14:1; el término תתערדון cuenta con un estudio especializado de David Talshir.",
+              "Sostenido en cuanto al texto; el análisis semántico siríaco detallado queda pendiente."
+            ],
+            [
+              "Deuteronomio 14:2 vincula la conducta con la identidad santa y la elección de Israel.",
+              "Hebreo, Septuaginta, Vulgata y Peshitta.",
+              "Sostenido en el nivel textual."
+            ],
+            [
+              "Deuteronomio 14:1 prohíbe todos los tatuajes contemporáneos.",
+              "El pasaje no menciona כתבת קעקע ni desarrolla una norma general sobre tatuajes.",
+              "No demostrado por este pasaje."
+            ]
+          ]
         }
-      ],
+],
       "conclusions": [
         {
           "kind": "table",
@@ -776,6 +1147,47 @@ window.SN_STUDIES = {
               "Pendiente de investigación histórica y hermenéutica."
             ]
           ]
+        },
+        {
+          "kind": "table",
+          "label": "Hallazgos provisionales de Deuteronomio 14:1-2",
+          "headers": [
+            "Hallazgo",
+            "Fundamento",
+            "Estado"
+          ],
+          "rows": [
+            [
+              "Las dos acciones de Deuteronomio 14:1 se vinculan expresamente con el muerto.",
+              "La expresión final לָמֵת y su alcance sobre las dos prohibiciones.",
+              "Sostenido en el nivel textual."
+            ],
+            [
+              "La primera acción se interpreta como incisiones de duelo, aunque la Septuaginta conserva una lectura griega difícil.",
+              "Hebreo גדד, Vulgata incidetis, Peshitta תתערדון y lectura LXX φοιβήσετε.",
+              "Sostenido contextualmente; la historia de la traducción griega y el sentido siríaco requieren estudio especializado."
+            ],
+            [
+              "La segunda acción se refiere a una forma de calvicie o rasurado frontal.",
+              "Hebreo קרחה בין עיניכם, LXX φαλάκρωμα y Vulgata calvitium.",
+              "Sostenido en el nivel textual."
+            ],
+            [
+              "La motivación del pasaje se relaciona con la identidad de Israel como pueblo santo y elegido.",
+              "Deuteronomio 14:1-2; la Peshitta expresa סגולה mediante una fórmula de pueblo amado.",
+              "Sostenido en el nivel textual, con diferencias de traducción."
+            ],
+            [
+              "El pasaje no establece una prohibición directa de todos los tatuajes actuales.",
+              "No contiene la expresión כְּתֹבֶת קַעֲקַע ni regula las modalidades contemporáneas de tatuaje.",
+              "No determinado por este pasaje."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Conclusión de la unidad",
+          "text": "Deuteronomio 14:1-2 prohíbe dos prácticas corporales vinculadas expresamente al duelo por los muertos y fundamenta esa separación en la identidad de Israel como pueblo de YHWH, santo y elegido. El pasaje aporta contexto para comprender las prácticas de incisión y rasurado del antiguo Israel. No define la marca de Levítico 19:28 ni resuelve por sí solo la cuestión de los tatuajes contemporáneos."
         }
 ],
       "sources": [
@@ -946,6 +1358,127 @@ window.SN_STUDIES = {
               "url": "https://www.sefaria.org/Rashi_on_Leviticus.21.5"
             }
           ]
+        },
+        {
+          "kind": "table",
+          "label": "Fuentes utilizadas para Deuteronomio 14:1-2",
+          "headers": [
+            "Fuente",
+            "Material utilizado",
+            "Identificación y límite"
+          ],
+          "rows": [
+            [
+              "Interlineal hebreo de Logos",
+              "Texto masorético, transliteración, morfología y Strong H1413, H7144, H5459 y términos relacionados.",
+              "Capturas aportadas por el usuario; la edición exacta de Logos no está identificada."
+            ],
+            [
+              "Septuaginta de Logos",
+              "Texto griego y morfología de Deuteronomio 14:1-2; lectura οὐ φοιβήσετε.",
+              "Captura aportada por el usuario; cotejada con Rahlfs/Wevers y estudios académicos."
+            ],
+            [
+              "Vulgata de Logos",
+              "Texto latino de Deuteronomio 14:1-2.",
+              "Captura aportada por el usuario; la edición digital exacta no está identificada."
+            ],
+            [
+              "Peshitta",
+              "Texto siríaco de Deuteronomio 14:1-2.",
+              "Texto consultado en Peshitta.eu; la identificación de la edición concreta requiere cotejo con el Peshitta Institute Leiden y las ediciones críticas."
+            ],
+            [
+              "David Guzik, Deuteronomy 14, Enduring Word",
+              "Comentario sobre las prácticas funerarias, la santidad de Israel y la aplicación cristiana.",
+              "Comentario expositivo y homilético; se registran por separado las citas indirectas de Thompson y Morgan."
+            ],
+            [
+              "Peter Altmann, “A Deeper Look at Deut 14:4–20 in the Context of Deuteronomy” (2024), pp. 67-98",
+              "Análisis del marco literario de Deuteronomio 14:1-2, los ritos de duelo, la santidad y las propuestas de Olyan, Otto y Gertz.",
+              "Capítulo académico en To Eat or Not to Eat: Studies on the Biblical Dietary Prohibitions, Mohr Siebeck, 2024."
+            ],
+            [
+              "Saul M. Olyan, Biblical Mourning: Ritual and Social Dimensions (Oxford University Press, 2004), pp. 121-122",
+              "Hipótesis sobre la permanencia de las marcas corporales y la relación entre duelo y celebración.",
+              "Fuente académica citada y discutida por Altmann."
+            ],
+            [
+              "John William Wevers, Notes on the Greek Text of Deuteronomy (Atlanta: Scholars Press, 1995), p. 240",
+              "Discusión del término griego φοιβήσετε y su posible relación con ritos purificatorios.",
+              "Referencia consultada indirectamente a través de Altmann; consulta directa pendiente."
+            ],
+            [
+              "Johan Lust, ed., Greek-English Lexicon of the Septuagint, rev. ed. (2003), p. 651; Takamitsu Muraoka, A Greek-English Lexicon of the Septuagint (2009), p. 718",
+              "Propuestas lexicográficas para φοιβήσετε.",
+              "Referencias discutidas por Altmann; no se presentan como consulta directa de las obras."
+            ],
+            [
+              "David Talshir, “תתערדון in the Peshitta”, Tarbiẕ 49 (1980), pp. 81-101",
+              "Estudio específico de la expresión siríaca תתערדון en Deuteronomio 14:1 y su relación con traducciones y tradiciones midrásicas.",
+              "Se ha verificado la referencia bibliográfica; el texto completo debe consultarse antes de atribuirle conclusiones."
+            ],
+            [
+              "George Anton Kiraz y Joseph Bali, eds., The Syriac Peshiṭta Bible with English Translation: Deuteronomy, trad. Carmel McCarthy (Gorgias Press, 2013)",
+              "Referencia bibliográfica para una edición siríaca de Deuteronomio.",
+              "Identificada en el catálogo Syriaca; no se ha consultado directamente el volumen."
+            ]
+          ]
+        },
+        {
+          "kind": "links",
+          "label": "Enlaces de consulta de Deuteronomio 14:1-2",
+          "items": [
+            {
+              "title": "David Guzik, Deuteronomy 14 (Enduring Word)",
+              "url": "https://enduringword.com/bible-commentary/deuteronomy-14/"
+            },
+            {
+              "title": "Peshitta, Deuteronomy 14 (texto siríaco)",
+              "url": "https://www.peshitta.eu/ot/deuteronomy/14.html"
+            },
+            {
+              "title": "Fontes, Peshitta Old Testament: Deuteronomy y datos de edición",
+              "url": "https://fontes.page/texts/peshitta-deuteronomy/"
+            },
+            {
+              "title": "Syriaca, Deuteronomy (Peshitta version): bibliografía de ediciones",
+              "url": "https://syriaca.org/work/5"
+            },
+            {
+              "title": "Peter Altmann, To Eat or Not to Eat (2024), capítulo sobre Deuteronomio 14",
+              "url": "https://www.academia.edu/123703899/To_Eat_or_Not_to_Eat_Studies_on_the_Biblical_Dietary_Prohibitions"
+            },
+            {
+              "title": "David Talshir, תתערדון in the Peshitta, Tarbiẕ 49 (1980)",
+              "url": "https://www.jstor.org/stable/23595075"
+            },
+            {
+              "title": "Septuaginta, Deuteronomy 14 (texto griego)",
+              "url": "https://monitoring.biblindex.org/en/bible/septuaginta/dt-14"
+            },
+            {
+              "title": "Hebreo interlineal, Deuteronomy 14:1",
+              "url": "https://fellowshipbook.org/en/deuteronomy/14/1"
+            },
+            {
+              "title": "Vulgata, Deuteronomy 14",
+              "url": "https://www.biblegateway.com/passage/?search=Deuteronomium+14&version=VULGATE"
+            },
+            {
+              "title": "J. A. Thompson y comentarios de Deuteronomy 14 citados por Guzik",
+              "url": "https://www.preceptaustin.org/deuteronomy-14-commentary"
+            },
+            {
+              "title": "Notas de traducción UBS, Deuteronomy 14:1",
+              "url": "https://tips.translation.bible/tip_verse/deut-14-1/"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Criterio de atribución para Deuteronomio 14",
+          "text": "Las capturas del interlineal hebreo, la Septuaginta y la Vulgata se registran como materiales aportados por el usuario. El texto siríaco se consultó en una edición digital externa. Las interpretaciones de Guzik se clasifican como comentario expositivo; las citas que Guzik atribuye a Thompson y Morgan permanecen como referencias indirectas hasta consultar las obras originales. Las propuestas académicas de Olyan, Otto, Gertz y Altmann se distinguen de lo que afirma directamente el texto bíblico."
         }
 ]
     }
