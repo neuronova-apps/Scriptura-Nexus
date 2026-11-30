@@ -353,6 +353,35 @@ window.SN_STUDIES = {
           "kind": "text",
           "label": "Nota textual masorética",
           "text": "En el primer verbo del versículo se registra una variante de lectura escrita y lectura tradicional (Qere/Ketiv), relacionada con la forma de «hacer calva». La variante pertenece a la primera restricción y no modifica la secuencia יִשְׂרְטוּ שָׂרָטֶת, que constituye el punto principal de comparación con Levítico 19:28."
+        },
+        {
+          "kind": "table",
+          "label": "Correspondencia en la Septuaginta y la Vulgata",
+          "headers": [
+            "Pasaje",
+            "Septuaginta",
+            "Vulgata",
+            "Observación"
+          ],
+          "rows": [
+            [
+              "Levítico 19:28",
+              "ἐντομίδας ἐπὶ ψυχῇ",
+              "super mortuo non incidetis carnem",
+              "La incisión se vincula expresamente con el muerto en la primera cláusula."
+            ],
+            [
+              "Levítico 21:5",
+              "οὐ κατατεμοῦσιν ἐντομίδας",
+              "in carnibus suis facient incisuras",
+              "Se conserva el vocabulario de incisión, pero no se expresa la referencia al muerto en la cláusula final."
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "label": "Valor de la correspondencia griega",
+          "text": "La Septuaginta emplea ἐντομίδας tanto en Levítico 19:28 como en Levítico 21:5 para las incisiones. Esto refuerza la relación textual entre las dos prohibiciones de sajaduras. No obstante, la expresión ἐπὶ ψυχῇ de Levítico 19:28 y la expresión ἐπὶ νεκρῷ de Levítico 21:5 aparecen en segmentos diferentes: en 21:5 esta última acompaña la prohibición de rapar la cabeza, no la cláusula final sobre las incisiones."
         }
 ],
       "historical": [
