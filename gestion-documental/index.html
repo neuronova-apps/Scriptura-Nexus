@@ -196,9 +196,68 @@ body.sidebar-collapsed .brand{padding-bottom:24px}
   :root:not([data-theme]) .feature-icon{color:#e3c98f}
   :root:not([data-theme]) .mobile-bottom a.active{color:var(--gold)}
 }
+
+.auth-gate{min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--paper)}
+.auth-card{width:min(440px,100%);padding:34px;border:1px solid var(--line);border-radius:22px;background:var(--surface);box-shadow:var(--shadow)}
+.auth-brand{display:flex;align-items:center;gap:13px;margin-bottom:26px}
+.auth-brand-mark{width:46px;height:46px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:14px;color:var(--gold);font-family:Georgia,serif;font-size:21px}
+.auth-brand strong{display:block;font-family:Georgia,serif;font-size:19px;font-weight:500}
+.auth-brand span{display:block;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.auth-card h1{margin:0 0 8px;font-size:30px}
+.auth-card p{color:var(--muted);font-size:13px}
+.auth-form{display:grid;gap:13px;margin-top:22px}
+.auth-form label,.upload-label{display:grid;gap:6px;color:var(--ink);font-size:12px;font-weight:700}
+.auth-form input{width:100%;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit}
+.auth-submit,.upload-submit,.signout-button{min-height:42px;padding:0 15px;border:0;border-radius:10px;background:var(--navy);color:#fff;font-size:12px;font-weight:750;cursor:pointer}
+.auth-submit:disabled,.upload-submit:disabled{opacity:.55;cursor:wait}
+.auth-message,.upload-message{min-height:20px;margin:5px 0 0;color:var(--muted);font-size:12px}
+.auth-note{margin-top:18px;padding-top:15px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}
+body:not(.authenticated) .app-shell,body:not(.authenticated) .mobile-bottom{display:none}
+body.authenticated #authGate{display:none}
+.session-controls{display:flex;align-items:center;gap:9px}
+.session-email{max-width:190px;overflow:hidden;color:var(--muted);font-size:11px;text-overflow:ellipsis;white-space:nowrap}
+.signout-button{min-height:36px;padding:0 11px;background:var(--paper-2);border:1px solid var(--line);color:var(--ink)}
+.upload-panel{display:grid;gap:12px;margin-top:15px;padding:14px;border:1px dashed var(--gold);border-radius:13px;background:var(--paper)}
+.upload-panel p{margin:0;color:var(--muted);font-size:11px}
+.upload-submit{justify-self:start;background:var(--navy-2)}
+.upload-list{display:grid;gap:5px;color:var(--muted);font-size:11px}
+.documents-panel{margin-top:25px;padding:20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.documents-panel h2{margin:0 0 5px;font-family:Georgia,serif;font-size:22px;font-weight:500}
+.documents-panel>p{margin:0 0 14px;color:var(--muted);font-size:12px}
+.documents-table-wrap{overflow-x:auto}
+.documents-table{width:100%;border-collapse:collapse;font-size:12px}
+.documents-table th,.documents-table td{padding:10px 9px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.documents-table th{color:var(--muted);font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.document-status{color:var(--muted);font-weight:700}
+.document-empty{padding:18px 8px;color:var(--muted);font-size:12px;text-align:center}
+@media(max-width:680px){.auth-card{padding:25px}.session-email{display:none}.documents-panel{padding:15px}.upload-submit{width:100%}}
+
 </style>
 </head>
 <body>
+
+<div class="auth-gate" id="authGate">
+  <section class="auth-card" aria-labelledby="authTitle">
+    <div class="auth-brand">
+      <div class="auth-brand-mark" aria-hidden="true">SN</div>
+      <div><strong>Scriptura Nexus</strong><span>Entorno privado · SNP</span></div>
+    </div>
+    <h1 id="authTitle">Acceso privado</h1>
+    <p>Inicia sesión para acceder a la recepción documental de Scriptura Nexus Privado.</p>
+    <form class="auth-form" id="loginForm">
+      <label for="loginEmail">Correo electrónico
+        <input id="loginEmail" type="email" autocomplete="username" required>
+      </label>
+      <label for="loginPassword">Contraseña
+        <input id="loginPassword" type="password" autocomplete="current-password" required>
+      </label>
+      <button class="auth-submit" id="loginButton" type="submit">Iniciar sesión</button>
+      <p class="auth-message" id="loginMessage" role="status" aria-live="polite"></p>
+    </form>
+    <div class="auth-note">Acceso por invitación. No hay registro público desde esta página.</div>
+  </section>
+</div>
+
 <div class="app-shell" id="inicio">
   <aside class="sidebar" id="sidebar" aria-label="Navegación principal">
     <div class="brand">
@@ -229,6 +288,11 @@ body.sidebar-collapsed .brand{padding-bottom:24px}
       <div class="breadcrumb"><span>Scriptura Nexus</span><span aria-hidden="true">/</span><strong>Gestión documental</strong></div>
       <div class="top-actions">
         <a class="return-link" href="../"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m14 18-6-6 6-6"/><path d="M20 12H8"/></svg>Volver a SN</a>
+
+        <div class="session-controls" id="sessionControls" hidden>
+          <span class="session-email" id="sessionEmail"></span>
+          <button class="signout-button" id="signOutButton" type="button">Cerrar sesión</button>
+        </div>
         <button class="icon-button" id="themeToggle" type="button" aria-label="Cambiar tema" title="Cambiar tema">
           <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
         </button>
@@ -274,8 +338,19 @@ body.sidebar-collapsed .brand{padding-bottom:24px}
             <span class="feature-number">01</span>
           </div>
           <h3>Cargar documentos</h3>
-          <p>Recepción individual o por lotes, identificación de archivos, metadatos y cálculo de huellas SHA-256.</p>
-          <span class="card-state">Pendiente de implementación</span>
+
+          <p>Recepción individual o por lotes. Se registran metadatos y huellas SHA-256; los originales se conservan sin modificaciones.</p>
+          <div class="upload-panel">
+            <label class="upload-label" for="documentFiles">Seleccionar documentos
+              <input id="documentFiles" type="file" multiple accept=".pdf,.json,.md,.markdown,.docx,.doc,.html,.htm,.xml,.usfx,.txt,.csv,.tsv,.epub,.sqlite,.db,.xlsx,.zip">
+            </label>
+            <p>Formatos documentales y bibliográficos. Máximo 50 MiB por archivo; el almacenamiento total del proyecto tiene una cuota independiente.</p>
+            <div class="upload-list" id="selectedFiles">No hay archivos seleccionados.</div>
+            <button class="upload-submit" id="uploadButton" type="button" disabled>Subir documentos</button>
+            <p class="upload-message" id="uploadMessage" role="status" aria-live="polite">La recepción se habilita al iniciar sesión. El procesamiento Python se conectará en una etapa posterior.</p>
+          </div>
+          <span class="card-state">Recepción documental · Procesamiento pendiente</span>
+
         </article>
         <article class="feature-card" id="procesamiento">
           <div class="feature-top">
@@ -304,6 +379,18 @@ body.sidebar-collapsed .brand{padding-bottom:24px}
           <p>Consulta de trabajos anteriores, informes de procesamiento y paquetes de resultados autorizados.</p>
           <span class="card-state">Pendiente de implementación</span>
         </article>
+      </section>
+
+
+      <section class="documents-panel" aria-labelledby="documentsTitle">
+        <h2 id="documentsTitle">Documentos recibidos</h2>
+        <p>Registro de los originales incorporados a tu espacio privado.</p>
+        <div class="documents-table-wrap">
+          <table class="documents-table">
+            <thead><tr><th>Documento</th><th>Formato</th><th>Tamaño</th><th>Estado</th><th>Recepción</th></tr></thead>
+            <tbody id="documentsBody"><tr><td class="document-empty" colspan="5">Inicia sesión para consultar tus documentos.</td></tr></tbody>
+          </table>
+        </div>
       </section>
 
       <div class="section-heading">
@@ -363,5 +450,191 @@ body.sidebar-collapsed .brand{padding-bottom:24px}
   });
 })();
 </script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(function(){
+  const SUPABASE_URL = "https://okcfqprunrbfuficjcxz.supabase.co";
+  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_3YW1TbO3o3KJGMLKETgm6Q_LLXgea0N";
+  const BUCKET = "snp-source-documents";
+  const MAX_FILE_BYTES = 50 * 1024 * 1024;
+  const allowedExtensions = new Set(["pdf","json","md","markdown","docx","doc","html","htm","xml","usfx","txt","csv","tsv","epub","sqlite","db","xlsx","zip"]);
+  const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+
+  const byId = id => document.getElementById(id);
+  const loginForm = byId("loginForm");
+  const loginButton = byId("loginButton");
+  const loginMessage = byId("loginMessage");
+  const sessionControls = byId("sessionControls");
+  const sessionEmail = byId("sessionEmail");
+  const signOutButton = byId("signOutButton");
+  const fileInput = byId("documentFiles");
+  const selectedFiles = byId("selectedFiles");
+  const uploadButton = byId("uploadButton");
+  const uploadMessage = byId("uploadMessage");
+  const documentsBody = byId("documentsBody");
+  let currentUser = null;
+  let queuedFiles = [];
+
+  function formatBytes(bytes){
+    if(bytes < 1024) return bytes + " B";
+    if(bytes < 1024*1024) return (bytes/1024).toFixed(1) + " KB";
+    return (bytes/(1024*1024)).toFixed(2) + " MB";
+  }
+  function safeName(name){
+    return name.normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^A-Za-z0-9._-]+/g,"_").replace(/^\.+/,"").slice(-120) || "documento";
+  }
+  function extensionOf(name){
+    const i=name.lastIndexOf(".");
+    return i>=0 ? name.slice(i+1).toLowerCase() : "";
+  }
+  async function sha256(file){
+    const digest=await crypto.subtle.digest("SHA-256", await file.arrayBuffer());
+    return Array.from(new Uint8Array(digest)).map(b=>b.toString(16).padStart(2,"0")).join("");
+  }
+  function showFiles(){
+    selectedFiles.replaceChildren();
+    if(!queuedFiles.length){
+      selectedFiles.textContent="No hay archivos seleccionados.";
+      uploadButton.disabled=true;
+      return;
+    }
+    queuedFiles.forEach(file=>{
+      const row=document.createElement("div");
+      row.textContent=file.name+" · "+formatBytes(file.size)+(file.size>MAX_FILE_BYTES?" · supera 50 MiB":"");
+      selectedFiles.appendChild(row);
+    });
+    uploadButton.disabled=!currentUser || queuedFiles.every(f=>f.size>MAX_FILE_BYTES || !allowedExtensions.has(extensionOf(f.name)));
+  }
+  function setAuthenticated(user){
+    currentUser=user||null;
+    document.body.classList.toggle("authenticated",!!user);
+    sessionControls.hidden=!user;
+    sessionEmail.textContent=user ? user.email : "";
+    if(user){
+      loginMessage.textContent="";
+      refreshDocuments();
+    }else{
+      documentsBody.innerHTML='<tr><td class="document-empty" colspan="5">Inicia sesión para consultar tus documentos.</td></tr>';
+    }
+    showFiles();
+  }
+  function showUploadStatus(message){ uploadMessage.textContent=message; }
+  async function refreshDocuments(){
+    if(!currentUser) return;
+    const {data,error}=await client.from("snp_documents")
+      .select("id,original_name,extension,size_bytes,status,created_at")
+      .order("created_at",{ascending:false}).limit(50);
+    if(error){
+      documentsBody.innerHTML='<tr><td class="document-empty" colspan="5">No se pudo consultar el registro: '+String(error.message).replace(/[<>&"]/g,"")+'</td></tr>';
+      return;
+    }
+    documentsBody.replaceChildren();
+    if(!data || !data.length){
+      const tr=document.createElement("tr"),td=document.createElement("td");
+      td.colSpan=5;td.className="document-empty";td.textContent="Todavía no hay documentos recibidos.";
+      tr.appendChild(td);documentsBody.appendChild(tr);return;
+    }
+    data.forEach(doc=>{
+      const tr=document.createElement("tr");
+      const values=[
+        doc.original_name,
+        (doc.extension||"").toUpperCase(),
+        formatBytes(Number(doc.size_bytes)),
+        doc.status,
+        new Date(doc.created_at).toLocaleString("es-PE")
+      ];
+      values.forEach((value,index)=>{
+        const td=document.createElement("td");
+        td.textContent=value||"—";
+        if(index===3) td.className="document-status";
+        tr.appendChild(td);
+      });
+      documentsBody.appendChild(tr);
+    });
+  }
+  loginForm.addEventListener("submit",async event=>{
+    event.preventDefault();
+    loginButton.disabled=true;loginMessage.textContent="Verificando acceso…";
+    const email=byId("loginEmail").value.trim();
+    const password=byId("loginPassword").value;
+    const {data,error}=await client.auth.signInWithPassword({email,password});
+    loginButton.disabled=false;
+    if(error){loginMessage.textContent="No se pudo iniciar sesión. Verifica tus credenciales.";return;}
+    setAuthenticated(data.user);
+  });
+  signOutButton.addEventListener("click",async()=>{
+    signOutButton.disabled=true;
+    const {error}=await client.auth.signOut();
+    signOutButton.disabled=false;
+    if(error){showUploadStatus("No se pudo cerrar la sesión: "+error.message);return;}
+    setAuthenticated(null);
+  });
+  fileInput.addEventListener("change",()=>{
+    queuedFiles=Array.from(fileInput.files||[]);
+    showFiles();
+    if(queuedFiles.some(f=>f.size>MAX_FILE_BYTES)) showUploadStatus("Hay archivos que superan el máximo de 50 MiB y no se subirán.");
+    else showUploadStatus("Archivos seleccionados. La carga se realizará uno por uno.");
+  });
+  uploadButton.addEventListener("click",async()=>{
+    if(!currentUser || !queuedFiles.length) return;
+    const batchId=crypto.randomUUID();
+    const files=queuedFiles.slice();
+    uploadButton.disabled=true;
+    let completed=0,failed=0;
+    for(const file of files){
+      const ext=extensionOf(file.name);
+      if(file.size>MAX_FILE_BYTES || !allowedExtensions.has(ext)){
+        failed++;
+        showUploadStatus("Omitido: "+file.name+" (formato no admitido o supera 50 MiB).");
+        continue;
+      }
+      const path=currentUser.id+"/"+crypto.randomUUID()+"-"+safeName(file.name);
+      showUploadStatus("Subiendo "+file.name+"…");
+      const {error:storageError}=await client.storage.from(BUCKET).upload(path,file,{
+        cacheControl:"3600",upsert:false,contentType:file.type||"application/octet-stream"
+      });
+      if(storageError){
+        failed++;
+        showUploadStatus("Error al subir "+file.name+": "+storageError.message);
+        continue;
+      }
+      let digest;
+      try{digest=await sha256(file);}catch(e){digest=null;}
+      const {error:recordError}=await client.from("snp_documents").insert({
+        owner_id:currentUser.id,
+        original_name:file.name,
+        storage_bucket:BUCKET,
+        storage_path:path,
+        extension:ext,
+        mime_type:file.type||null,
+        size_bytes:file.size,
+        sha256:digest,
+        document_category:"unclassified",
+        status:"received",
+        metadata:{upload_source:"snp-web",upload_batch_id:batchId}
+      });
+      if(recordError){
+        failed++;
+        showUploadStatus("El archivo quedó almacenado, pero no se pudo registrar su ficha: "+recordError.message);
+        continue;
+      }
+      completed++;
+      showUploadStatus("Recibido: "+file.name+" ("+completed+"/"+files.length+").");
+    }
+    queuedFiles=[];fileInput.value="";showFiles();
+    await refreshDocuments();
+    showUploadStatus("Carga terminada. Recibidos: "+completed+". Con incidencias: "+failed+". El procesamiento automático aún no está conectado.");
+  });
+  client.auth.getSession().then(({data,error})=>{
+    if(error){loginMessage.textContent="No se pudo comprobar la sesión.";return;}
+    setAuthenticated(data.session?.user||null);
+  });
+  client.auth.onAuthStateChange((_event,session)=>{
+    setAuthenticated(session?.user||null);
+  });
+})();
+</script>
+
 </body>
 </html>
