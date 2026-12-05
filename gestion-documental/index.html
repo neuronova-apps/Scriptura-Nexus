@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Acceso de Gestión documental de Scriptura Nexus Privado.">
+<title>Gestión documental SNP | Scriptura Nexus</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f3ee;--paper:#fffefa;--ink:#252c2c;--muted:#54635e;--accent:#285c50;--line:#d7dfd8;--soft:#e9f0e9;--header:#173c35}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--accent);text-underline-offset:3px}
+.hero{background:var(--header);color:#fff;padding:2.2rem max(1rem,calc((100% - 1000px)/2))}
+.hero a{color:#fff}
+.brand{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#c8ded3;margin:0 0 .6rem}
+h1{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:500;line-height:1.12;margin:.35rem 0 .7rem}
+.subtitle{color:#e2eee8;max-width:700px;margin:0}
+.wrap{max-width:1000px;margin:auto;padding:2rem 1.2rem 3rem}
+.back{display:inline-block;margin-bottom:1.3rem}
+.status{display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);border-radius:999px;background:var(--paper);padding:.35rem .75rem;color:var(--muted);font-size:.85rem}
+.status::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:#b7791f}
+.intro{max-width:780px;margin:1rem 0 1.5rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:1.1rem}
+.card h2{font-size:1.05rem;margin:0 0 .35rem}
+.card p{color:var(--muted);margin:0;font-size:.94rem}
+.notice{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:1rem;margin-top:1.5rem}
+.notice h2{font-size:1rem;margin:0 0 .4rem}
+.notice p{margin:0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:1.4rem 1rem;text-align:center;color:var(--muted);font-size:.88rem}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.wrap{padding:1.4rem .9rem 2rem}.hero{padding:1.8rem 1rem}}
+@media(prefers-color-scheme:dark){:root{--bg:#161d1b;--paper:#202a26;--ink:#ecf1eb;--muted:#b6c5ba;--accent:#99c7b2;--line:#3a4b43;--soft:#293a32;--header:#102a24}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <p class="brand">Scriptura Nexus · SNP</p>
+  <h1>Gestión documental</h1>
+  <p class="subtitle">Espacio para recibir, procesar, validar y organizar documentos mediante los servicios de Scriptura Nexus Privado.</p>
+</header>
+<main class="wrap">
+  <a class="back" href="../">← Volver a Scriptura Nexus</a>
+  <p><span class="status">Acceso creado · Módulo en preparación</span></p>
+  <p class="intro">Este módulo será el punto de entrada web para la gestión documental de SNP. Permitirá cargar documentos individualmente o por lotes, consultar el avance de cada procesamiento, revisar los resultados y descargar informes o paquetes de intercambio.</p>
+  <section class="grid" aria-label="Funciones previstas">
+    <article class="card">
+      <h2>1. Cargar documentos</h2>
+      <p>Recepción de archivos compatibles, identificación, metadatos y registro de huellas SHA-256.</p>
+    </article>
+    <article class="card">
+      <h2>2. Procesamiento</h2>
+      <p>Seguimiento de trabajos, extracción de contenido, normalización e indexación documental.</p>
+    </article>
+    <article class="card">
+      <h2>3. Resultados y validación</h2>
+      <p>Consulta de resultados, incidencias, observaciones y comprobaciones documentales.</p>
+    </article>
+    <article class="card">
+      <h2>4. Historial y exportaciones</h2>
+      <p>Acceso a trabajos anteriores, informes y paquetes de resultados autorizados.</p>
+    </article>
+  </section>
+  <aside class="notice">
+    <h2>Disponibilidad del procesamiento</h2>
+    <p>La carga de archivos y el procesamiento todavía no están habilitados. Se activarán cuando se implemente y conecte el servicio de procesamiento y autenticación. La página pública no expondrá los documentos cargados, los resultados privados ni el código fuente del servicio.</p>
+  </aside>
+</main>
+<footer>Scriptura Nexus · Gestión documental SNP</footer>
+</body>
+</html>
