@@ -3,68 +3,365 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Acceso de Gestión documental de Scriptura Nexus Privado.">
+<meta name="theme-color" content="#14233d">
+<meta name="description" content="Gestión documental de Scriptura Nexus Privado: recepción, procesamiento, validación e historial de documentos.">
 <title>Gestión documental SNP | Scriptura Nexus</title>
 <style>
-:root{color-scheme:light dark;--bg:#f5f3ee;--paper:#fffefa;--ink:#252c2c;--muted:#54635e;--accent:#285c50;--line:#d7dfd8;--soft:#e9f0e9;--header:#173c35}
+:root{
+  color-scheme:light;
+  --navy:#14233d;
+  --navy-2:#1d3151;
+  --navy-3:#263d60;
+  --gold:#c5a66a;
+  --gold-soft:#e8d9b7;
+  --paper:#fbf8f1;
+  --paper-2:#f3eee3;
+  --surface:#fffdf8;
+  --ink:#202b3b;
+  --muted:#687181;
+  --line:#e4ddcf;
+  --soft-blue:#e9edf3;
+  --shadow:0 12px 34px rgba(20,35,61,.07);
+  --sidebar-width:264px;
+  --radius:18px;
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --navy:#0c1729;
+  --navy-2:#14233b;
+  --navy-3:#1b2d49;
+  --gold:#d4b77d;
+  --gold-soft:#705d3b;
+  --paper:#111b2a;
+  --paper-2:#172438;
+  --surface:#1a2940;
+  --ink:#edf0f4;
+  --muted:#aab4c2;
+  --line:#2d3c52;
+  --soft-blue:#22334b;
+  --shadow:0 12px 34px rgba(0,0,0,.18);
+}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-a{color:var(--accent);text-underline-offset:3px}
-.hero{background:var(--header);color:#fff;padding:2.2rem max(1rem,calc((100% - 1000px)/2))}
-.hero a{color:#fff}
-.brand{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#c8ded3;margin:0 0 .6rem}
-h1{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:500;line-height:1.12;margin:.35rem 0 .7rem}
-.subtitle{color:#e2eee8;max-width:700px;margin:0}
-.wrap{max-width:1000px;margin:auto;padding:2rem 1.2rem 3rem}
-.back{display:inline-block;margin-bottom:1.3rem}
-.status{display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);border-radius:999px;background:var(--paper);padding:.35rem .75rem;color:var(--muted);font-size:.85rem}
-.status::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:#b7791f}
-.intro{max-width:780px;margin:1rem 0 1.5rem}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:1.1rem}
-.card h2{font-size:1.05rem;margin:0 0 .35rem}
-.card p{color:var(--muted);margin:0;font-size:.94rem}
-.notice{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:1rem;margin-top:1.5rem}
-.notice h2{font-size:1rem;margin:0 0 .4rem}
-.notice p{margin:0;color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:1.4rem 1rem;text-align:center;color:var(--muted);font-size:.88rem}
-@media(max-width:620px){.grid{grid-template-columns:1fr}.wrap{padding:1.4rem .9rem 2rem}.hero{padding:1.8rem 1rem}}
-@media(prefers-color-scheme:dark){:root{--bg:#161d1b;--paper:#202a26;--ink:#ecf1eb;--muted:#b6c5ba;--accent:#99c7b2;--line:#3a4b43;--soft:#293a32;--header:#102a24}}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:15px;line-height:1.55}
+button,a{font:inherit}
+a{color:inherit;text-decoration:none}
+button{color:inherit}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.app-shell{min-height:100vh}
+.sidebar{position:fixed;inset:0 auto 0 0;z-index:30;width:var(--sidebar-width);display:flex;flex-direction:column;background:var(--navy);color:#f7f4ed;padding:24px 16px 18px;transition:width .22s ease,transform .22s ease;overflow:hidden}
+.brand{display:flex;align-items:center;gap:12px;padding:2px 10px 26px;border-bottom:1px solid rgba(255,255,255,.12);min-width:220px}
+.brand-mark{width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(197,166,106,.65);border-radius:13px;color:var(--gold);font-family:Georgia,serif;font-size:21px;letter-spacing:-2px;flex:none}
+.brand-copy{min-width:0}
+.brand-copy strong{display:block;font-family:Georgia,serif;font-size:17px;font-weight:500;letter-spacing:.02em;white-space:nowrap}
+.brand-copy span{display:block;margin-top:2px;color:#c6cbd3;font-size:9px;letter-spacing:.19em;text-transform:uppercase;white-space:nowrap}
+.nav-label{padding:24px 12px 9px;color:#aeb8c8;font-size:9px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;white-space:nowrap}
+.side-nav{display:grid;gap:5px}
+.nav-link{display:flex;align-items:center;gap:13px;min-height:46px;padding:0 12px;border:1px solid transparent;border-radius:12px;color:#d6dce5;white-space:nowrap;transition:background .18s ease,border-color .18s ease,color .18s ease}
+.nav-link svg{width:19px;height:19px;flex:none;stroke:currentColor}
+.nav-link:hover{background:rgba(255,255,255,.07);color:#fff}
+.nav-link.active{background:rgba(197,166,106,.14);border-color:rgba(197,166,106,.28);color:#f4dfb5}
+.nav-link span{font-size:13px;font-weight:550}
+.sidebar-bottom{margin-top:auto;padding:15px 10px 0;border-top:1px solid rgba(255,255,255,.12);color:#aeb8c8;font-size:11px;line-height:1.6}
+.sidebar-bottom strong{display:block;color:#e7dfcf;font-weight:600}
+.sidebar-collapse{position:absolute;top:25px;right:13px;width:30px;height:30px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.16);border-radius:9px;background:transparent;color:#e8eaf0;cursor:pointer}
+.sidebar-collapse svg{width:15px;height:15px;stroke:currentColor}
+.main-shell{min-height:100vh;margin-left:var(--sidebar-width);transition:margin-left .22s ease}
+.topbar{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:0 clamp(22px,4vw,54px);border-bottom:1px solid var(--line);background:var(--surface)}
+.breadcrumb{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:12px}
+.breadcrumb strong{color:var(--ink);font-weight:650}
+.top-actions{display:flex;align-items:center;gap:9px}
+.icon-button{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:11px;background:var(--surface);cursor:pointer;transition:background .18s ease,border-color .18s ease}
+.icon-button:hover{background:var(--paper-2);border-color:var(--gold)}
+.icon-button svg{width:17px;height:17px;stroke:currentColor}
+.return-link{display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 13px;border:1px solid var(--line);border-radius:11px;color:var(--muted);font-size:12px;font-weight:600}
+.return-link:hover{border-color:var(--gold);color:var(--ink)}
+.return-link svg{width:15px;height:15px;stroke:currentColor}
+.content{width:min(1180px,100%);margin:0 auto;padding:34px clamp(22px,4vw,54px) 76px}
+.page-kicker{display:flex;align-items:center;gap:9px;margin:0 0 9px;color:var(--gold);font-size:10px;font-weight:750;letter-spacing:.19em;text-transform:uppercase}
+.page-kicker:before{content:"";width:22px;height:1px;background:var(--gold)}
+.page-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:24px}
+h1,h2,h3,p{margin-top:0}
+h1{margin-bottom:8px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(32px,4vw,43px);font-weight:500;line-height:1.12;letter-spacing:-.025em;color:var(--navy)}
+:root[data-theme="dark"] h1{color:#f1e9d8}
+.page-description{max-width:680px;margin:0;color:var(--muted);font-size:14px}
+.phase-pill{display:inline-flex;align-items:center;gap:8px;flex:none;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font-size:10px;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+.phase-pill:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.hero-panel{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(220px,.65fr);gap:26px;align-items:center;min-height:230px;padding:30px 34px;border:1px solid rgba(197,166,106,.24);border-radius:22px;background:linear-gradient(118deg,var(--navy) 0%,#1b3151 72%,#263c5d 100%);color:#f8f5ee;box-shadow:var(--shadow)}
+.hero-panel:before,.hero-panel:after{position:absolute;z-index:-1;content:"";border:1px solid rgba(197,166,106,.19);border-radius:50%;pointer-events:none}
+.hero-panel:before{width:360px;height:360px;right:-90px;top:-210px}
+.hero-panel:after{width:260px;height:260px;right:-35px;top:-160px}
+.hero-copy{max-width:640px}
+.hero-eyebrow{margin-bottom:12px;color:#e1c895;font-size:10px;font-weight:750;letter-spacing:.2em;text-transform:uppercase}
+.hero-panel h2{max-width:580px;margin:0 0 10px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(26px,3.2vw,36px);font-weight:500;line-height:1.15}
+.hero-panel p{max-width:570px;margin:0;color:#d4dce7;font-size:13px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:21px}
+.primary-link,.secondary-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 14px;border-radius:10px;font-size:12px;font-weight:700}
+.primary-link{background:var(--gold);color:#17243a}
+.primary-link:hover{background:#d8bd87}
+.secondary-link{border:1px solid rgba(255,255,255,.25);color:#f6f2e9}
+.secondary-link:hover{background:rgba(255,255,255,.08)}
+.primary-link svg,.secondary-link svg{width:15px;height:15px;stroke:currentColor}
+.hero-emblem{justify-self:center;width:150px;height:150px;display:grid;place-items:center;border:1px solid rgba(197,166,106,.42);border-radius:50%;background:radial-gradient(circle,rgba(197,166,106,.12),rgba(197,166,106,.025) 62%,transparent 63%)}
+.hero-emblem-inner{width:104px;height:104px;display:grid;place-items:center;border:1px solid rgba(197,166,106,.6);border-radius:50%;color:#e3c98f}
+.hero-emblem svg{width:50px;height:50px;stroke:currentColor;stroke-width:1.25}
+.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin:34px 0 15px}
+.section-heading h2{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:500;color:var(--ink)}
+.section-heading p{margin:4px 0 0;color:var(--muted);font-size:12px}
+.section-note{color:var(--muted);font-size:11px}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.feature-card{position:relative;min-height:174px;padding:21px 22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:0 5px 20px rgba(20,35,61,.025);scroll-margin-top:90px}
+.feature-card:hover{border-color:rgba(197,166,106,.75);box-shadow:var(--shadow)}
+.feature-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px}
+.feature-icon{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:12px;background:var(--paper-2);color:var(--navy-2)}
+:root[data-theme="dark"] .feature-icon{color:#e3c98f}
+.feature-icon svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.7}
+.feature-number{color:var(--gold);font-family:Georgia,serif;font-size:21px}
+.feature-card h3{margin:0 0 6px;font-family:Georgia,"Times New Roman",serif;font-size:19px;font-weight:500}
+.feature-card p{max-width:470px;margin:0;color:var(--muted);font-size:12px}
+.card-state{display:inline-flex;align-items:center;gap:6px;margin-top:15px;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.card-state:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.workflow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:17px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow:hidden}
+.workflow-step{position:relative;min-height:118px;padding:19px 18px}
+.workflow-step+.workflow-step{border-left:1px solid var(--line)}
+.workflow-index{display:block;margin-bottom:10px;color:var(--gold);font-family:Georgia,serif;font-size:22px}
+.workflow-step strong{display:block;margin-bottom:4px;font-size:12px;font-weight:700}
+.workflow-step span{display:block;color:var(--muted);font-size:11px}
+.privacy-panel{display:flex;align-items:flex-start;gap:14px;margin-top:22px;padding:18px 20px;border:1px solid rgba(197,166,106,.45);border-radius:15px;background:linear-gradient(110deg,var(--paper-2),var(--surface))}
+.privacy-icon{width:36px;height:36px;display:grid;place-items:center;flex:none;border-radius:11px;background:var(--navy);color:var(--gold)}
+.privacy-icon svg{width:18px;height:18px;stroke:currentColor}
+.privacy-panel h3{margin:1px 0 4px;font-family:Georgia,serif;font-size:17px;font-weight:500}
+.privacy-panel p{margin:0;color:var(--muted);font-size:12px}
+.page-footer{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:32px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:10px}
+.page-footer strong{color:var(--ink);font-weight:650}
+.mobile-bottom{display:none}
+body.sidebar-collapsed{--sidebar-width:82px}
+body.sidebar-collapsed .sidebar{padding-inline:12px}
+body.sidebar-collapsed .brand{min-width:0;justify-content:center;padding-inline:0}
+body.sidebar-collapsed .brand-copy,body.sidebar-collapsed .nav-label,body.sidebar-collapsed .nav-link span,body.sidebar-collapsed .sidebar-bottom{display:none}
+body.sidebar-collapsed .nav-link{justify-content:center;padding:0}
+body.sidebar-collapsed .sidebar-collapse{right:8px;top:76px}
+body.sidebar-collapsed .brand{padding-bottom:24px}
+@media(max-width:900px){
+  .hero-panel{grid-template-columns:minmax(0,1fr) 150px;padding:26px}
+  .workflow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .workflow-step:nth-child(3){border-left:0;border-top:1px solid var(--line)}
+  .workflow-step:nth-child(4){border-top:1px solid var(--line)}
+}
+@media(max-width:680px){
+  html{scroll-padding-top:78px}
+  .sidebar{width:min(290px,86vw);transform:translateX(-102%);box-shadow:var(--shadow)}
+  body.mobile-menu-open .sidebar{transform:translateX(0)}
+  .main-shell,body.sidebar-collapsed .main-shell{margin-left:0}
+  .topbar{height:62px;padding:0 16px}
+  .breadcrumb{font-size:11px}
+  .return-link{display:none}
+  .content{padding:25px 16px 100px}
+  .page-heading{display:block;margin-bottom:19px}
+  .phase-pill{margin-top:15px}
+  h1{font-size:34px}
+  .hero-panel{grid-template-columns:1fr;min-height:0;padding:24px 22px}
+  .hero-emblem{display:none}
+  .hero-panel h2{font-size:29px}
+  .hero-panel p{font-size:12px}
+  .section-heading{align-items:flex-start;margin-top:28px}
+  .section-heading h2{font-size:22px}
+  .section-note{display:none}
+  .feature-grid{grid-template-columns:1fr;gap:10px}
+  .feature-card{min-height:0;padding:17px}
+  .feature-top{margin-bottom:12px}
+  .workflow{grid-template-columns:1fr 1fr}
+  .workflow-step{min-height:104px;padding:15px}
+  .workflow-step:nth-child(2){border-left:1px solid var(--line)}
+  .workflow-step:nth-child(3){border-left:0;border-top:1px solid var(--line)}
+  .workflow-step:nth-child(4){border-top:1px solid var(--line)}
+  .privacy-panel{padding:15px}
+  .page-footer{display:block;line-height:1.8}
+  .mobile-bottom{position:fixed;z-index:25;inset:auto 0 0;display:grid;grid-template-columns:repeat(5,1fr);padding:8px 5px max(8px,env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--surface);box-shadow:0 -8px 24px rgba(20,35,61,.07)}
+  .mobile-bottom a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:48px;color:var(--muted);font-size:9px;font-weight:650}
+  .mobile-bottom a.active{color:var(--navy-2)}
+  :root[data-theme="dark"] .mobile-bottom a.active{color:var(--gold)}
+  .mobile-bottom svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.8}
+  .sidebar-collapse{display:none}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme]){
+    color-scheme:dark;
+    --navy:#0c1729;--navy-2:#14233b;--navy-3:#1b2d49;--gold:#d4b77d;--gold-soft:#705d3b;
+    --paper:#111b2a;--paper-2:#172438;--surface:#1a2940;--ink:#edf0f4;--muted:#aab4c2;--line:#2d3c52;--soft-blue:#22334b;
+    --shadow:0 12px 34px rgba(0,0,0,.18)
+  }
+  :root:not([data-theme]) h1{color:#f1e9d8}
+  :root:not([data-theme]) .feature-icon{color:#e3c98f}
+  :root:not([data-theme]) .mobile-bottom a.active{color:var(--gold)}
+}
 </style>
 </head>
 <body>
-<header class="hero">
-  <p class="brand">Scriptura Nexus · SNP</p>
-  <h1>Gestión documental</h1>
-  <p class="subtitle">Espacio para recibir, procesar, validar y organizar documentos mediante los servicios de Scriptura Nexus Privado.</p>
-</header>
-<main class="wrap">
-  <a class="back" href="../">← Volver a Scriptura Nexus</a>
-  <p><span class="status">Acceso creado · Módulo en preparación</span></p>
-  <p class="intro">Este módulo será el punto de entrada web para la gestión documental de SNP. Permitirá cargar documentos individualmente o por lotes, consultar el avance de cada procesamiento, revisar los resultados y descargar informes o paquetes de intercambio.</p>
-  <section class="grid" aria-label="Funciones previstas">
-    <article class="card">
-      <h2>1. Cargar documentos</h2>
-      <p>Recepción de archivos compatibles, identificación, metadatos y registro de huellas SHA-256.</p>
-    </article>
-    <article class="card">
-      <h2>2. Procesamiento</h2>
-      <p>Seguimiento de trabajos, extracción de contenido, normalización e indexación documental.</p>
-    </article>
-    <article class="card">
-      <h2>3. Resultados y validación</h2>
-      <p>Consulta de resultados, incidencias, observaciones y comprobaciones documentales.</p>
-    </article>
-    <article class="card">
-      <h2>4. Historial y exportaciones</h2>
-      <p>Acceso a trabajos anteriores, informes y paquetes de resultados autorizados.</p>
-    </article>
-  </section>
-  <aside class="notice">
-    <h2>Disponibilidad del procesamiento</h2>
-    <p>La carga de archivos y el procesamiento todavía no están habilitados. Se activarán cuando se implemente y conecte el servicio de procesamiento y autenticación. La página pública no expondrá los documentos cargados, los resultados privados ni el código fuente del servicio.</p>
+<div class="app-shell" id="inicio">
+  <aside class="sidebar" id="sidebar" aria-label="Navegación principal">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">SN</div>
+      <div class="brand-copy"><strong>Scriptura Nexus</strong><span>Entorno privado · SNP</span></div>
+    </div>
+    <button class="sidebar-collapse" id="sidebarToggle" type="button" aria-label="Contraer menú lateral" aria-expanded="true" title="Contraer menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5 8 12l7 7"/><path d="M20 5v14"/></svg>
+    </button>
+    <div class="nav-label">Espacio de trabajo</div>
+    <nav class="side-nav">
+      <a class="nav-link active" href="#inicio" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Resumen</span>
+      </a>
+    </nav>
+    <div class="nav-label">Gestión documental</div>
+    <nav class="side-nav">
+      <a class="nav-link" href="#carga"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m-4 4 4-4 4 4"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span>Cargar documentos</span></a>
+      <a class="nav-link" href="#procesamiento"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Procesamiento</span></a>
+      <a class="nav-link" href="#validacion"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m8 12 3 3 5-6"/><path d="M20 12a8 8 0 1 1-4.7-7.3"/></svg><span>Resultados y validación</span></a>
+      <a class="nav-link" href="#historial"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5v5h5"/><path d="M5.5 15a7 7 0 1 0 .2-6"/><path d="M12 8v4l3 2"/></svg><span>Historial y exportaciones</span></a>
+    </nav>
+    <div class="sidebar-bottom"><strong>Scriptura Nexus Privado</strong>Gestión documental web<br>Interfaz en preparación</div>
   </aside>
-</main>
-<footer>Scriptura Nexus · Gestión documental SNP</footer>
+
+  <div class="main-shell">
+    <header class="topbar">
+      <div class="breadcrumb"><span>Scriptura Nexus</span><span aria-hidden="true">/</span><strong>Gestión documental</strong></div>
+      <div class="top-actions">
+        <a class="return-link" href="../"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m14 18-6-6 6-6"/><path d="M20 12H8"/></svg>Volver a SN</a>
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Cambiar tema" title="Cambiar tema">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="content">
+      <div class="page-kicker">Scriptura Nexus Privado · Plataforma web</div>
+      <div class="page-heading">
+        <div>
+          <h1>Gestión documental</h1>
+          <p class="page-description">Un espacio de trabajo para recibir, procesar, revisar y organizar los documentos de investigación de SNP.</p>
+        </div>
+        <span class="phase-pill">Interfaz inicial publicada</span>
+      </div>
+
+      <section class="hero-panel" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">Centro de gestión documental</div>
+          <h2 id="hero-title">Cada documento, con su origen y trazabilidad.</h2>
+          <p>Prepara tus archivos para un flujo controlado de recepción, procesamiento y validación. Los originales se conservarán separados de los resultados derivados.</p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#carga">Conocer el flujo de carga <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="secondary-link" href="../">Volver a Scriptura Nexus</a>
+          </div>
+        </div>
+        <div class="hero-emblem" aria-hidden="true">
+          <div class="hero-emblem-inner">
+            <svg viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5h14l8 8v29H14a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z"/><path d="M28 5v9h8M17 23h12M17 29h12M17 35h8"/><path d="M6 13v27a4 4 0 0 0 4 4"/></svg>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-heading">
+        <div><h2>Áreas de trabajo</h2><p>Componentes previstos para la gestión documental web.</p></div>
+        <span class="section-note">Módulos de SNP Web</span>
+      </div>
+
+      <section class="feature-grid" aria-label="Áreas de gestión documental">
+        <article class="feature-card" id="carga">
+          <div class="feature-top">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m-4 4 4-4 4 4"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></div>
+            <span class="feature-number">01</span>
+          </div>
+          <h3>Cargar documentos</h3>
+          <p>Recepción individual o por lotes, identificación de archivos, metadatos y cálculo de huellas SHA-256.</p>
+          <span class="card-state">Pendiente de implementación</span>
+        </article>
+        <article class="feature-card" id="procesamiento">
+          <div class="feature-top">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <span class="feature-number">02</span>
+          </div>
+          <h3>Procesamiento</h3>
+          <p>Extracción, normalización, organización e indexación mediante el servicio de procesamiento web.</p>
+          <span class="card-state">Servicio por conectar</span>
+        </article>
+        <article class="feature-card" id="validacion">
+          <div class="feature-top">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m8 12 3 3 5-6"/><path d="M20 12a8 8 0 1 1-4.7-7.3"/></svg></div>
+            <span class="feature-number">03</span>
+          </div>
+          <h3>Resultados y validación</h3>
+          <p>Revisión de resultados, incidencias, observaciones y comprobaciones documentales antes de aprobar.</p>
+          <span class="card-state">Pendiente de implementación</span>
+        </article>
+        <article class="feature-card" id="historial">
+          <div class="feature-top">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5v5h5"/><path d="M5.5 15a7 7 0 1 0 .2-6"/><path d="M12 8v4l3 2"/></svg></div>
+            <span class="feature-number">04</span>
+          </div>
+          <h3>Historial y exportaciones</h3>
+          <p>Consulta de trabajos anteriores, informes de procesamiento y paquetes de resultados autorizados.</p>
+          <span class="card-state">Pendiente de implementación</span>
+        </article>
+      </section>
+
+      <div class="section-heading">
+        <div><h2>Flujo de trabajo previsto</h2><p>La secuencia que seguirá cada documento dentro de SNP Web.</p></div>
+      </div>
+      <section class="workflow" aria-label="Flujo de procesamiento documental">
+        <div class="workflow-step"><span class="workflow-index">01</span><strong>Recepción</strong><span>Original y metadatos</span></div>
+        <div class="workflow-step"><span class="workflow-index">02</span><strong>Procesamiento</strong><span>Extracción y normalización</span></div>
+        <div class="workflow-step"><span class="workflow-index">03</span><strong>Validación</strong><span>Comprobaciones y revisión</span></div>
+        <div class="workflow-step"><span class="workflow-index">04</span><strong>Exportación</strong><span>Resultados autorizados</span></div>
+      </section>
+
+      <aside class="privacy-panel">
+        <div class="privacy-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <div><h3>Privacidad y conservación documental</h3><p>Esta página presenta la interfaz inicial. La carga de archivos, la autenticación, el almacenamiento privado y el procesamiento todavía no están habilitados. Cuando se implementen, los originales se conservarán separados de los resultados y no se publicarán en el repositorio de SN.</p></div>
+      </aside>
+
+      <footer class="page-footer"><span><strong>Scriptura Nexus Privado</strong> · Gestión documental</span><span>Interfaz web · Versión inicial</span></footer>
+    </main>
+  </div>
+</div>
+
+<nav class="mobile-bottom" aria-label="Navegación móvil">
+  <a class="active" href="#inicio" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a>
+  <a href="#carga"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m-4 4 4-4 4 4"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span>Carga</span></a>
+  <a href="#procesamiento"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Proceso</span></a>
+  <a href="#validacion"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m8 12 3 3 5-6"/><path d="M20 12a8 8 0 1 1-4.7-7.3"/></svg><span>Validación</span></a>
+  <a href="#historial"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5v5h5"/><path d="M5.5 15a7 7 0 1 0 .2-6"/><path d="M12 8v4l3 2"/></svg><span>Historial</span></a>
+</nav>
+
+<script>
+(function(){
+  const root=document.documentElement;
+  const themeButton=document.getElementById("themeToggle");
+  const sidebarButton=document.getElementById("sidebarToggle");
+  const sidebarLinks=Array.from(document.querySelectorAll(".side-nav a, .mobile-bottom a"));
+  const savedTheme=localStorage.getItem("snp-web-theme");
+  if(savedTheme==="light"||savedTheme==="dark") root.dataset.theme=savedTheme;
+  themeButton.addEventListener("click",function(){
+    const current=root.dataset.theme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+    const next=current==="dark"?"light":"dark";
+    root.dataset.theme=next;
+    localStorage.setItem("snp-web-theme",next);
+  });
+  sidebarButton.addEventListener("click",function(){
+    const collapsed=document.body.classList.toggle("sidebar-collapsed");
+    sidebarButton.setAttribute("aria-expanded",String(!collapsed));
+    sidebarButton.setAttribute("aria-label",collapsed?"Expandir menú lateral":"Contraer menú lateral");
+    sidebarButton.title=collapsed?"Expandir menú":"Contraer menú";
+  });
+  sidebarLinks.forEach(function(link){
+    link.addEventListener("click",function(){
+      sidebarLinks.forEach(function(item){item.classList.remove("active");item.removeAttribute("aria-current");});
+      document.querySelectorAll('a[href="'+link.getAttribute("href")+'"]').forEach(function(item){item.classList.add("active");item.setAttribute("aria-current","page");});
+      document.body.classList.remove("mobile-menu-open");
+    });
+  });
+})();
+</script>
 </body>
 </html>
