@@ -482,7 +482,7 @@ body.authenticated #authGate{display:none}
     return (bytes/(1024*1024)).toFixed(2) + " MB";
   }
   function safeName(name){
-    return name.normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^A-Za-z0-9._-]+/g,"_").replace(/^\.+/,"").slice(-120) || "documento";
+    return name.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^A-Za-z0-9._-]+/g,"_").replace(/^\.+/,"").slice(-120) || "documento";
   }
   function extensionOf(name){
     const i=name.lastIndexOf(".");
